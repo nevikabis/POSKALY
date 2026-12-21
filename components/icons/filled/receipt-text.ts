@@ -1,0 +1,4 @@
+/** ReceiptText: Tabler's IconFileInvoice and IconFileInvoiceFilled (MIT), written by tooling/codemods/tabler-icons.mjs from manifest.json. Outline, or the solid twin when drawn `filled`. */
+import { icon } from "../create-icon";
+
+export const ReceiptText = /*#__PURE__*/ icon("file-invoice", ["M14 3v4a1 1 0 0 0 1 1h4", "M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2", "M9 7l1 0", "M9 13l6 0", "M13 17l2 0"], ["M12 2l.117 .007a1 1 0 0 1 .876 .876l.007 .117v4l.005 .15a2 2 0 0 0 1.838 1.844l.157 .006h4l.117 .007a1 1 0 0 1 .876 .876l.007 .117v9a3 3 0 0 1 -2.824 2.995l-.176 .005h-10a3 3 0 0 1 -2.995 -2.824l-.005 -.176v-14a3 3 0 0 1 2.824 -2.995l.176 -.005zm4 15h-2a1 1 0 0 0 0 2h2a1 1 0 0 0 0 -2m0 -4h-8a1 1 0 0 0 0 2h8a1 1 0 0 0 0 -2m-7 -7h-1a1 1 0 1 0 0 2h1a1 1 0 1 0 0 -2", "M19 7h-4l-.001 -4.001z"], "ReceiptText");

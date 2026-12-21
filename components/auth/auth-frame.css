@@ -1,0 +1,115 @@
+/*
+ * The sign-in pages' frame (components/auth/auth-sheet-frame.tsx, components/auth/auth-showcase-panel.tsx): a white sheet
+ * with large rounded corners on a grey page, the picture panel (only when the business set pictures) in its start half and
+ * the form centred in the other, or in the whole sheet.
+ * The form's cards sit on the sheet without a second card around them; its fields are soft grey wells.
+ * Imported by app/[locale]/(auth)/layout.tsx.
+ */
+@media (min-width: 64rem) {
+  .auth-page {
+    background: color-mix(in oklab, var(--muted) 70%, var(--background));
+  }
+  .auth-shell {
+    background: var(--card);
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.04);
+  }
+}
+/*
+ * The slides (components/auth/auth-showcase-panel.tsx): each picture fills the panel; only the one up and the one leaving
+ * are drawn. "slide" pushes the next in from the end side (from the start side when a dot goes back); "fade" lays it over.
+ */
+.auth-slide {
+  position: absolute;
+  inset: 0;
+  z-index: -10;
+  visibility: hidden;
+  --auth-slide-side: 1;
+  --auth-slide-ease: cubic-bezier(0.65, 0, 0.35, 1);
+  --auth-slide-ms: 900ms;
+}
+.auth-slide:is([data-state="on"], [data-state="leaving"]) {
+  visibility: visible;
+}
+.auth-slide[data-state="on"] {
+  z-index: -9;
+}
+[data-motion="slide"] .auth-slide[data-state="on"][data-entrance="next"] {
+  animation: auth-slide-in-end var(--auth-slide-ms) var(--auth-slide-ease) both;
+}
+[data-motion="slide"] .auth-slide[data-state="leaving"][data-entrance="next"] {
+  animation: auth-slide-out-start var(--auth-slide-ms) var(--auth-slide-ease) both;
+}
+[data-motion="slide"] .auth-slide[data-state="on"][data-entrance="back"] {
+  animation: auth-slide-in-start var(--auth-slide-ms) var(--auth-slide-ease) both;
+}
+[data-motion="slide"] .auth-slide[data-state="leaving"][data-entrance="back"] {
+  animation: auth-slide-out-end var(--auth-slide-ms) var(--auth-slide-ease) both;
+}
+[data-motion="fade"] .auth-slide[data-state="on"]:not([data-entrance="none"]) {
+  animation: auth-slide-fade-in var(--auth-slide-ms) ease-in-out both;
+}
+[data-motion="fade"] .auth-slide[data-state="leaving"] {
+  animation: auth-slide-fade-out var(--auth-slide-ms) ease-in-out both;
+}
+@keyframes auth-slide-in-end { from { translate: calc(100% * var(--auth-slide-side)) 0; } to { translate: 0 0; } }
+@keyframes auth-slide-out-start { from { translate: 0 0; } to { translate: calc(-100% * var(--auth-slide-side)) 0; } }
+@keyframes auth-slide-in-start { from { translate: calc(-100% * var(--auth-slide-side)) 0; } to { translate: 0 0; } }
+@keyframes auth-slide-out-end { from { translate: 0 0; } to { translate: calc(100% * var(--auth-slide-side)) 0; } }
+@keyframes auth-slide-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes auth-slide-fade-out { from { opacity: 1; } to { opacity: 0; } }
+/* Right to left: the end side is the left, so the slides travel the other way. */
+[dir="rtl"] .auth-slide { --auth-slide-side: -1; }
+@media (prefers-reduced-motion: reduce) {
+  .auth-slide { animation: none !important; }
+  .auth-slide[data-state="leaving"] { visibility: hidden; }
+}
+[data-auth-frame] .auth-sheet .auth-stage [data-slot="card"] {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  padding: 0;
+}
+[data-auth-frame] .auth-sheet .auth-stage :is([data-slot="card-header"], [data-slot="card-content"], [data-slot="card-footer"]) {
+  padding-inline: 0;
+}
+[data-auth-frame] .auth-sheet .auth-stage [data-slot="card-footer"] {
+  background: transparent;
+}
+[data-auth-frame] .auth-sheet .auth-stage [data-slot="input"] {
+  background: #f6f6f6;
+  border-color: transparent;
+  border-radius: 13px;
+  box-shadow: none;
+}
+@media (min-width: 64rem) {
+  [data-auth-frame] .auth-sheet .auth-stage [data-slot="input"] {
+    font-size: 13px;
+  }
+}
+.dark [data-auth-frame] .auth-sheet .auth-stage [data-slot="input"] {
+  background: var(--muted);
+}
+/*
+ * A browser's autofill paints its own fill (pale yellow in Chrome) over the field. Keep the field's own fill and text colour:
+ * an inset shadow covers the browser's fill, the text fill and the caret take the page's ink.
+ */
+[data-auth-frame] .auth-sheet .auth-stage [data-slot="input"] {
+  --auth-field-fill: #f6f6f6;
+}
+.dark [data-auth-frame] .auth-sheet .auth-stage [data-slot="input"] {
+  --auth-field-fill: var(--muted);
+}
+[data-auth-frame] .auth-sheet .auth-stage [data-slot="input"]:is(:-webkit-autofill, :-webkit-autofill:hover, :-webkit-autofill:focus, :-webkit-autofill:active, :autofill) {
+  -webkit-box-shadow: 0 0 0 100rem var(--auth-field-fill) inset;
+  box-shadow: 0 0 0 100rem var(--auth-field-fill) inset;
+  -webkit-text-fill-color: var(--foreground);
+  caret-color: var(--foreground);
+  transition: background-color 600000s 0s;
+}
+[data-auth-frame] .auth-sheet .auth-stage [data-slot="label"] {
+  font-size: 1rem;
+  font-weight: 600;
+}
+[data-auth-frame] .auth-sheet .auth-stage [data-slot="button"][data-size="default"]:not([data-variant="link"]) {
+  border-radius: 13px;
+}

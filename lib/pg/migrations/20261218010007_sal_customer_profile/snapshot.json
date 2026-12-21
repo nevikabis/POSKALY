@@ -1,0 +1,76 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "bc7e3508-1ebc-40fc-bd8c-47aa1f4cfccb",
+  "prevIds": [
+    "02ebb2ee-a14d-476f-b582-9336e6a1ae01"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "profile"
+      ],
+      "writes": [
+        "s|col|public.customers.profile",
+        "n|col|public.customers.profile",
+        "e|col|public.customers.profile"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "customers"
+      ],
+      "writes": [
+        "s|ck|public.customers.customers_profile_check",
+        "n|ck|public.customers.customers_profile_check",
+        "e|ck|public.customers.customers_profile_check",
+        "n|con|public.customers.customers_profile_check"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.customers.profile"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "profile",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "customers_profile_check",
+        "value": "\"profile\" is null or jsonb_typeof(\"profile\") = 'object'",
+        "entityType": "checks"
+      }
+    }
+  ]
+}

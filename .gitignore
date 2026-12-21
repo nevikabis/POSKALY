@@ -1,0 +1,47 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+/.pnpm-store/
+
+# testing
+/coverage
+
+# next.js
+/.next/
+# NEXT_DIST_DIR moves the build output (a second dev server, a screenshot run)
+/.next-*/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.swp
+*.pem
+.worktrees/
+# A session's local rig: its mongod data, logs, screenshots
+.rig/
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files
+.env*
+# …but always ship the template
+!.env.example
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Agent tooling artifacts — local to whoever uses the tool, never shipped
+.agents/
+.trae/
+.superpowers/
+/CLAUDE.md
+/.claude/

@@ -1,0 +1,21 @@
+# Remplacez YOUR_DOMAIN et YOUR_CRON_SECRET puis installez avec `crontab -e`
+CRON_SECRET=YOUR_CRON_SECRET
+APP_URL=https://YOUR_DOMAIN
+
+*/5 * * * *   curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/email-deliveries" > /dev/null
+*/15 * * * *  curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/store-credit" > /dev/null
+10 * * * *    curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/recurring-expenses" > /dev/null
+5 * * * *     curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/notification-digests" > /dev/null
+20 * * * *    curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/register-watch" > /dev/null
+40 3 * * *    curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/housekeeping" > /dev/null
+15 2 * * *    curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/accounting-reconcile" > /dev/null
+*/15 * * * *  curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/accounting-recoveries" > /dev/null
+0 4 * * *     curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/gift-card-expiry" > /dev/null
+25 * * * *    curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/staff-access" > /dev/null
+30 * * * *    curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/hr-attendance" > /dev/null
+50 2 * * *    curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/hr-leave" > /dev/null
+35 * * * *    curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/hr-notices" > /dev/null
+55 3 * * *    curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/hr-housekeeping" > /dev/null
+* * * * *     curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/marketing-send" > /dev/null
+0 * * * *     curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/report-schedules" > /dev/null
+*/5 * * * *   curl -fsS -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/port-jobs" > /dev/null

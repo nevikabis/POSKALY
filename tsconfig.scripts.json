@@ -1,0 +1,15 @@
+// For the scripts that run the app's services in a plain Node process
+// (pnpm db:seed, pnpm db:seed:audit): the setup vitest uses — React's client
+// build (next-intl's providers load in Node) and the server-only guard
+// stubbed (vitest.config.ts does the same). Never used by the build or the
+// typecheck.
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./*"],
+      "server-only": ["./tests/stubs/server-only.ts"]
+    }
+  },
+  "include": ["scripts/**/*.mjs"]
+}

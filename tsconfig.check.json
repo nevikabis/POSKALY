@@ -1,0 +1,6 @@
+{
+  "//": "The type gate on a machine that runs out of heap: `NODE_OPTIONS=--max-old-space-size=8192 ./node_modules/.bin/tsc --noEmit -p tsconfig.check.json`. Not incremental (no .tsbuildinfo to grow) and never sweeps the linked worktrees, their build output or the rig.",
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "incremental": false },
+  "exclude": ["node_modules", ".worktrees", ".claude", ".rig", ".next", ".next-*"]
+}

@@ -1,0 +1,5185 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "97c726ce-82b2-4874-a32c-b53aa769d50f",
+  "prevIds": [
+    "d8de1244-a04b-4b71-ae13-1439d7befb60"
+  ],
+  "footprints": [
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_bookings"
+      ],
+      "writes": [
+        "s|tbl|public.rst_bookings",
+        "n|tbl|public.rst_bookings",
+        "e|tbl|public.rst_bookings",
+        "n|rel|public.rst_bookings",
+        "n|type|public.rst_bookings",
+        "n|rel|public.rst_bookings_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_deliveries"
+      ],
+      "writes": [
+        "s|tbl|public.rst_deliveries",
+        "n|tbl|public.rst_deliveries",
+        "e|tbl|public.rst_deliveries",
+        "n|rel|public.rst_deliveries",
+        "n|type|public.rst_deliveries",
+        "n|rel|public.rst_deliveries_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tab_parts"
+      ],
+      "writes": [
+        "s|tbl|public.rst_tab_parts",
+        "n|tbl|public.rst_tab_parts",
+        "e|tbl|public.rst_tab_parts",
+        "n|rel|public.rst_tab_parts",
+        "n|type|public.rst_tab_parts",
+        "n|rel|public.rst_tab_parts_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tip_payouts"
+      ],
+      "writes": [
+        "s|tbl|public.rst_tip_payouts",
+        "n|tbl|public.rst_tip_payouts",
+        "e|tbl|public.rst_tip_payouts",
+        "n|rel|public.rst_tip_payouts",
+        "n|type|public.rst_tip_payouts",
+        "n|rel|public.rst_tip_payouts_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tips"
+      ],
+      "writes": [
+        "s|tbl|public.rst_tips",
+        "n|tbl|public.rst_tips",
+        "e|tbl|public.rst_tips",
+        "n|rel|public.rst_tips",
+        "n|type|public.rst_tips",
+        "n|rel|public.rst_tips_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_waitlist"
+      ],
+      "writes": [
+        "s|tbl|public.rst_waitlist",
+        "n|tbl|public.rst_waitlist",
+        "e|tbl|public.rst_waitlist",
+        "n|rel|public.rst_waitlist",
+        "n|type|public.rst_waitlist",
+        "n|rel|public.rst_waitlist_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "products",
+        "allergens"
+      ],
+      "writes": [
+        "s|col|public.products.allergens",
+        "n|col|public.products.allergens",
+        "e|col|public.products.allergens"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "products",
+        "prep_instructions"
+      ],
+      "writes": [
+        "s|col|public.products.prep_instructions",
+        "n|col|public.products.prep_instructions",
+        "e|col|public.products.prep_instructions"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "products",
+        "allergen_note"
+      ],
+      "writes": [
+        "s|col|public.products.allergen_note",
+        "n|col|public.products.allergen_note",
+        "e|col|public.products.allergen_note"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "products",
+        "dietary"
+      ],
+      "writes": [
+        "s|col|public.products.dietary",
+        "n|col|public.products.dietary",
+        "e|col|public.products.dietary"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_bookings",
+        "rst_bookings_location_starts_idx"
+      ],
+      "writes": [
+        "s|idx|public.rst_bookings_location_starts_idx",
+        "n|idx|public.rst_bookings_location_starts_idx",
+        "e|idx|public.rst_bookings_location_starts_idx",
+        "n|rel|public.rst_bookings_location_starts_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rst_bookings",
+        "n|sch|public",
+        "n|col|public.rst_bookings.location_id",
+        "n|col|public.rst_bookings.starts_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_bookings",
+        "rst_bookings_deposit_receipt_key"
+      ],
+      "writes": [
+        "s|idx|public.rst_bookings_deposit_receipt_key",
+        "n|idx|public.rst_bookings_deposit_receipt_key",
+        "e|idx|public.rst_bookings_deposit_receipt_key",
+        "n|rel|public.rst_bookings_deposit_receipt_key"
+      ],
+      "reads": [
+        "n|tbl|public.rst_bookings",
+        "n|sch|public",
+        "n|col|public.rst_bookings.deposit_receipt_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_bookings",
+        "rst_bookings_table_starts_idx"
+      ],
+      "writes": [
+        "s|idx|public.rst_bookings_table_starts_idx",
+        "n|idx|public.rst_bookings_table_starts_idx",
+        "e|idx|public.rst_bookings_table_starts_idx",
+        "n|rel|public.rst_bookings_table_starts_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rst_bookings",
+        "n|sch|public",
+        "n|col|public.rst_bookings.table_id",
+        "n|col|public.rst_bookings.starts_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_bookings",
+        "rst_bookings_tab_key"
+      ],
+      "writes": [
+        "s|idx|public.rst_bookings_tab_key",
+        "n|idx|public.rst_bookings_tab_key",
+        "e|idx|public.rst_bookings_tab_key",
+        "n|rel|public.rst_bookings_tab_key"
+      ],
+      "reads": [
+        "n|tbl|public.rst_bookings",
+        "n|sch|public",
+        "n|col|public.rst_bookings.tab_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_deliveries",
+        "rst_deliveries_location_status_idx"
+      ],
+      "writes": [
+        "s|idx|public.rst_deliveries_location_status_idx",
+        "n|idx|public.rst_deliveries_location_status_idx",
+        "e|idx|public.rst_deliveries_location_status_idx",
+        "n|rel|public.rst_deliveries_location_status_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rst_deliveries",
+        "n|sch|public",
+        "n|col|public.rst_deliveries.location_id",
+        "n|col|public.rst_deliveries.status",
+        "n|col|public.rst_deliveries.created_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_deliveries",
+        "rst_deliveries_rider_idx"
+      ],
+      "writes": [
+        "s|idx|public.rst_deliveries_rider_idx",
+        "n|idx|public.rst_deliveries_rider_idx",
+        "e|idx|public.rst_deliveries_rider_idx",
+        "n|rel|public.rst_deliveries_rider_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rst_deliveries",
+        "n|sch|public",
+        "n|col|public.rst_deliveries.rider_id",
+        "n|col|public.rst_deliveries.status"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_deliveries",
+        "rst_deliveries_fire_idx"
+      ],
+      "writes": [
+        "s|idx|public.rst_deliveries_fire_idx",
+        "n|idx|public.rst_deliveries_fire_idx",
+        "e|idx|public.rst_deliveries_fire_idx",
+        "n|rel|public.rst_deliveries_fire_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rst_deliveries",
+        "n|sch|public",
+        "n|col|public.rst_deliveries.fire_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_deliveries",
+        "rst_deliveries_customer_idx"
+      ],
+      "writes": [
+        "s|idx|public.rst_deliveries_customer_idx",
+        "n|idx|public.rst_deliveries_customer_idx",
+        "e|idx|public.rst_deliveries_customer_idx",
+        "n|rel|public.rst_deliveries_customer_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rst_deliveries",
+        "n|sch|public",
+        "n|col|public.rst_deliveries.customer_id",
+        "n|col|public.rst_deliveries.created_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_deliveries",
+        "rst_deliveries_sale_key"
+      ],
+      "writes": [
+        "s|idx|public.rst_deliveries_sale_key",
+        "n|idx|public.rst_deliveries_sale_key",
+        "e|idx|public.rst_deliveries_sale_key",
+        "n|rel|public.rst_deliveries_sale_key"
+      ],
+      "reads": [
+        "n|tbl|public.rst_deliveries",
+        "n|sch|public",
+        "n|col|public.rst_deliveries.sale_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_tab_parts",
+        "rst_tab_parts_request_key"
+      ],
+      "writes": [
+        "s|idx|public.rst_tab_parts_request_key",
+        "n|idx|public.rst_tab_parts_request_key",
+        "e|idx|public.rst_tab_parts_request_key",
+        "n|rel|public.rst_tab_parts_request_key"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tab_parts",
+        "n|sch|public",
+        "n|col|public.rst_tab_parts.draft_id",
+        "n|col|public.rst_tab_parts.request_key"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_tab_parts",
+        "rst_tab_parts_number_key"
+      ],
+      "writes": [
+        "s|idx|public.rst_tab_parts_number_key",
+        "n|idx|public.rst_tab_parts_number_key",
+        "e|idx|public.rst_tab_parts_number_key",
+        "n|rel|public.rst_tab_parts_number_key"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tab_parts",
+        "n|sch|public",
+        "n|col|public.rst_tab_parts.draft_id",
+        "n|col|public.rst_tab_parts.number"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_tab_parts",
+        "rst_tab_parts_sale_idx"
+      ],
+      "writes": [
+        "s|idx|public.rst_tab_parts_sale_idx",
+        "n|idx|public.rst_tab_parts_sale_idx",
+        "e|idx|public.rst_tab_parts_sale_idx",
+        "n|rel|public.rst_tab_parts_sale_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tab_parts",
+        "n|sch|public",
+        "n|col|public.rst_tab_parts.sale_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_tip_payouts",
+        "rst_tip_payouts_client_request_id_key"
+      ],
+      "writes": [
+        "s|idx|public.rst_tip_payouts_client_request_id_key",
+        "n|idx|public.rst_tip_payouts_client_request_id_key",
+        "e|idx|public.rst_tip_payouts_client_request_id_key",
+        "n|rel|public.rst_tip_payouts_client_request_id_key"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tip_payouts",
+        "n|sch|public",
+        "n|col|public.rst_tip_payouts.client_request_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_tip_payouts",
+        "rst_tip_payouts_staff_paid_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.rst_tip_payouts_staff_paid_at_idx",
+        "n|idx|public.rst_tip_payouts_staff_paid_at_idx",
+        "e|idx|public.rst_tip_payouts_staff_paid_at_idx",
+        "n|rel|public.rst_tip_payouts_staff_paid_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tip_payouts",
+        "n|sch|public",
+        "n|col|public.rst_tip_payouts.staff_id",
+        "n|col|public.rst_tip_payouts.paid_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_tip_payouts",
+        "rst_tip_payouts_location_paid_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.rst_tip_payouts_location_paid_at_idx",
+        "n|idx|public.rst_tip_payouts_location_paid_at_idx",
+        "e|idx|public.rst_tip_payouts_location_paid_at_idx",
+        "n|rel|public.rst_tip_payouts_location_paid_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tip_payouts",
+        "n|sch|public",
+        "n|col|public.rst_tip_payouts.location_id",
+        "n|col|public.rst_tip_payouts.paid_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_tips",
+        "rst_tips_sale_key"
+      ],
+      "writes": [
+        "s|idx|public.rst_tips_sale_key",
+        "n|idx|public.rst_tips_sale_key",
+        "e|idx|public.rst_tips_sale_key",
+        "n|rel|public.rst_tips_sale_key"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tips",
+        "n|sch|public",
+        "n|col|public.rst_tips.sale_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_tips",
+        "rst_tips_staff_idx"
+      ],
+      "writes": [
+        "s|idx|public.rst_tips_staff_idx",
+        "n|idx|public.rst_tips_staff_idx",
+        "e|idx|public.rst_tips_staff_idx",
+        "n|rel|public.rst_tips_staff_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tips",
+        "n|sch|public",
+        "n|col|public.rst_tips.staff_id",
+        "n|col|public.rst_tips.created_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_tips",
+        "rst_tips_location_idx"
+      ],
+      "writes": [
+        "s|idx|public.rst_tips_location_idx",
+        "n|idx|public.rst_tips_location_idx",
+        "e|idx|public.rst_tips_location_idx",
+        "n|rel|public.rst_tips_location_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tips",
+        "n|sch|public",
+        "n|col|public.rst_tips.location_id",
+        "n|col|public.rst_tips.created_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_waitlist",
+        "rst_waitlist_location_status_idx"
+      ],
+      "writes": [
+        "s|idx|public.rst_waitlist_location_status_idx",
+        "n|idx|public.rst_waitlist_location_status_idx",
+        "e|idx|public.rst_waitlist_location_status_idx",
+        "n|rel|public.rst_waitlist_location_status_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rst_waitlist",
+        "n|sch|public",
+        "n|col|public.rst_waitlist.location_id",
+        "n|col|public.rst_waitlist.status",
+        "n|col|public.rst_waitlist.created_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_waitlist",
+        "rst_waitlist_tab_key"
+      ],
+      "writes": [
+        "s|idx|public.rst_waitlist_tab_key",
+        "n|idx|public.rst_waitlist_tab_key",
+        "e|idx|public.rst_waitlist_tab_key",
+        "n|rel|public.rst_waitlist_tab_key"
+      ],
+      "reads": [
+        "n|tbl|public.rst_waitlist",
+        "n|sch|public",
+        "n|col|public.rst_waitlist.tab_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_bookings"
+      ],
+      "writes": [
+        "s|fk|public.rst_bookings.rst_bookings_location_id_fkey",
+        "n|fk|public.rst_bookings.rst_bookings_location_id_fkey",
+        "e|fk|public.rst_bookings.rst_bookings_location_id_fkey",
+        "n|con|public.rst_bookings.rst_bookings_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_bookings",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.rst_bookings.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_bookings"
+      ],
+      "writes": [
+        "s|fk|public.rst_bookings.rst_bookings_table_id_fkey",
+        "n|fk|public.rst_bookings.rst_bookings_table_id_fkey",
+        "e|fk|public.rst_bookings.rst_bookings_table_id_fkey",
+        "n|con|public.rst_bookings.rst_bookings_table_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_bookings",
+        "n|sch|public",
+        "n|tbl|public.rst_tables",
+        "n|sch|public",
+        "n|col|public.rst_bookings.table_id",
+        "n|col|public.rst_tables.id",
+        "e|uniqueness|public.rst_tables.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_bookings"
+      ],
+      "writes": [
+        "s|fk|public.rst_bookings.rst_bookings_customer_id_fkey",
+        "n|fk|public.rst_bookings.rst_bookings_customer_id_fkey",
+        "e|fk|public.rst_bookings.rst_bookings_customer_id_fkey",
+        "n|con|public.rst_bookings.rst_bookings_customer_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_bookings",
+        "n|sch|public",
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.rst_bookings.customer_id",
+        "n|col|public.customers.id",
+        "e|uniqueness|public.customers.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_bookings"
+      ],
+      "writes": [
+        "s|fk|public.rst_bookings.rst_bookings_tab_id_fkey",
+        "n|fk|public.rst_bookings.rst_bookings_tab_id_fkey",
+        "e|fk|public.rst_bookings.rst_bookings_tab_id_fkey",
+        "n|con|public.rst_bookings.rst_bookings_tab_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_bookings",
+        "n|sch|public",
+        "n|tbl|public.sale_drafts",
+        "n|sch|public",
+        "n|col|public.rst_bookings.tab_id",
+        "n|col|public.sale_drafts.id",
+        "e|uniqueness|public.sale_drafts.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_bookings"
+      ],
+      "writes": [
+        "s|fk|public.rst_bookings.rst_bookings_deposit_receipt_id_fkey",
+        "n|fk|public.rst_bookings.rst_bookings_deposit_receipt_id_fkey",
+        "e|fk|public.rst_bookings.rst_bookings_deposit_receipt_id_fkey",
+        "n|con|public.rst_bookings.rst_bookings_deposit_receipt_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_bookings",
+        "n|sch|public",
+        "n|tbl|public.customer_receipts",
+        "n|sch|public",
+        "n|col|public.rst_bookings.deposit_receipt_id",
+        "n|col|public.customer_receipts.id",
+        "e|uniqueness|public.customer_receipts.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_bookings"
+      ],
+      "writes": [
+        "s|fk|public.rst_bookings.rst_bookings_deposit_sale_id_fkey",
+        "n|fk|public.rst_bookings.rst_bookings_deposit_sale_id_fkey",
+        "e|fk|public.rst_bookings.rst_bookings_deposit_sale_id_fkey",
+        "n|con|public.rst_bookings.rst_bookings_deposit_sale_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_bookings",
+        "n|sch|public",
+        "n|tbl|public.sales",
+        "n|sch|public",
+        "n|col|public.rst_bookings.deposit_sale_id",
+        "n|col|public.sales.id",
+        "e|uniqueness|public.sales.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_deliveries"
+      ],
+      "writes": [
+        "s|fk|public.rst_deliveries.rst_deliveries_draft_id_fkey",
+        "n|fk|public.rst_deliveries.rst_deliveries_draft_id_fkey",
+        "e|fk|public.rst_deliveries.rst_deliveries_draft_id_fkey",
+        "n|con|public.rst_deliveries.rst_deliveries_draft_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_deliveries",
+        "n|sch|public",
+        "n|tbl|public.sale_drafts",
+        "n|sch|public",
+        "n|col|public.rst_deliveries.draft_id",
+        "n|col|public.sale_drafts.id",
+        "e|uniqueness|public.sale_drafts.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_deliveries"
+      ],
+      "writes": [
+        "s|fk|public.rst_deliveries.rst_deliveries_location_id_fkey",
+        "n|fk|public.rst_deliveries.rst_deliveries_location_id_fkey",
+        "e|fk|public.rst_deliveries.rst_deliveries_location_id_fkey",
+        "n|con|public.rst_deliveries.rst_deliveries_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_deliveries",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.rst_deliveries.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_deliveries"
+      ],
+      "writes": [
+        "s|fk|public.rst_deliveries.rst_deliveries_customer_id_fkey",
+        "n|fk|public.rst_deliveries.rst_deliveries_customer_id_fkey",
+        "e|fk|public.rst_deliveries.rst_deliveries_customer_id_fkey",
+        "n|con|public.rst_deliveries.rst_deliveries_customer_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_deliveries",
+        "n|sch|public",
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.rst_deliveries.customer_id",
+        "n|col|public.customers.id",
+        "e|uniqueness|public.customers.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_deliveries"
+      ],
+      "writes": [
+        "s|fk|public.rst_deliveries.rst_deliveries_rider_id_fkey",
+        "n|fk|public.rst_deliveries.rst_deliveries_rider_id_fkey",
+        "e|fk|public.rst_deliveries.rst_deliveries_rider_id_fkey",
+        "n|con|public.rst_deliveries.rst_deliveries_rider_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_deliveries",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.rst_deliveries.rider_id",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_deliveries"
+      ],
+      "writes": [
+        "s|fk|public.rst_deliveries.rst_deliveries_sale_id_fkey",
+        "n|fk|public.rst_deliveries.rst_deliveries_sale_id_fkey",
+        "e|fk|public.rst_deliveries.rst_deliveries_sale_id_fkey",
+        "n|con|public.rst_deliveries.rst_deliveries_sale_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_deliveries",
+        "n|sch|public",
+        "n|tbl|public.sales",
+        "n|sch|public",
+        "n|col|public.rst_deliveries.sale_id",
+        "n|col|public.sales.id",
+        "e|uniqueness|public.sales.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_deliveries"
+      ],
+      "writes": [
+        "s|fk|public.rst_deliveries.rst_deliveries_handed_in_by_fkey",
+        "n|fk|public.rst_deliveries.rst_deliveries_handed_in_by_fkey",
+        "e|fk|public.rst_deliveries.rst_deliveries_handed_in_by_fkey",
+        "n|con|public.rst_deliveries.rst_deliveries_handed_in_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_deliveries",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.rst_deliveries.handed_in_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_deliveries"
+      ],
+      "writes": [
+        "s|fk|public.rst_deliveries.rst_deliveries_handed_in_register_id_fkey",
+        "n|fk|public.rst_deliveries.rst_deliveries_handed_in_register_id_fkey",
+        "e|fk|public.rst_deliveries.rst_deliveries_handed_in_register_id_fkey",
+        "n|con|public.rst_deliveries.rst_deliveries_handed_in_register_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_deliveries",
+        "n|sch|public",
+        "n|tbl|public.registers",
+        "n|sch|public",
+        "n|col|public.rst_deliveries.handed_in_register_id",
+        "n|col|public.registers.id",
+        "e|uniqueness|public.registers.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tab_parts"
+      ],
+      "writes": [
+        "s|fk|public.rst_tab_parts.rst_tab_parts_draft_id_fkey",
+        "n|fk|public.rst_tab_parts.rst_tab_parts_draft_id_fkey",
+        "e|fk|public.rst_tab_parts.rst_tab_parts_draft_id_fkey",
+        "n|con|public.rst_tab_parts.rst_tab_parts_draft_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tab_parts",
+        "n|sch|public",
+        "n|tbl|public.sale_drafts",
+        "n|sch|public",
+        "n|col|public.rst_tab_parts.draft_id",
+        "n|col|public.sale_drafts.id",
+        "e|uniqueness|public.sale_drafts.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tab_parts"
+      ],
+      "writes": [
+        "s|fk|public.rst_tab_parts.rst_tab_parts_location_id_fkey",
+        "n|fk|public.rst_tab_parts.rst_tab_parts_location_id_fkey",
+        "e|fk|public.rst_tab_parts.rst_tab_parts_location_id_fkey",
+        "n|con|public.rst_tab_parts.rst_tab_parts_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tab_parts",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.rst_tab_parts.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tab_parts"
+      ],
+      "writes": [
+        "s|fk|public.rst_tab_parts.rst_tab_parts_register_id_fkey",
+        "n|fk|public.rst_tab_parts.rst_tab_parts_register_id_fkey",
+        "e|fk|public.rst_tab_parts.rst_tab_parts_register_id_fkey",
+        "n|con|public.rst_tab_parts.rst_tab_parts_register_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tab_parts",
+        "n|sch|public",
+        "n|tbl|public.registers",
+        "n|sch|public",
+        "n|col|public.rst_tab_parts.register_id",
+        "n|col|public.registers.id",
+        "e|uniqueness|public.registers.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tab_parts"
+      ],
+      "writes": [
+        "s|fk|public.rst_tab_parts.rst_tab_parts_register_session_id_fkey",
+        "n|fk|public.rst_tab_parts.rst_tab_parts_register_session_id_fkey",
+        "e|fk|public.rst_tab_parts.rst_tab_parts_register_session_id_fkey",
+        "n|con|public.rst_tab_parts.rst_tab_parts_register_session_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tab_parts",
+        "n|sch|public",
+        "n|tbl|public.register_sessions",
+        "n|sch|public",
+        "n|col|public.rst_tab_parts.register_session_id",
+        "n|col|public.register_sessions.id",
+        "e|uniqueness|public.register_sessions.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tab_parts"
+      ],
+      "writes": [
+        "s|fk|public.rst_tab_parts.rst_tab_parts_taken_by_fkey",
+        "n|fk|public.rst_tab_parts.rst_tab_parts_taken_by_fkey",
+        "e|fk|public.rst_tab_parts.rst_tab_parts_taken_by_fkey",
+        "n|con|public.rst_tab_parts.rst_tab_parts_taken_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tab_parts",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.rst_tab_parts.taken_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tab_parts"
+      ],
+      "writes": [
+        "s|fk|public.rst_tab_parts.rst_tab_parts_voided_by_fkey",
+        "n|fk|public.rst_tab_parts.rst_tab_parts_voided_by_fkey",
+        "e|fk|public.rst_tab_parts.rst_tab_parts_voided_by_fkey",
+        "n|con|public.rst_tab_parts.rst_tab_parts_voided_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tab_parts",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.rst_tab_parts.voided_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tab_parts"
+      ],
+      "writes": [
+        "s|fk|public.rst_tab_parts.rst_tab_parts_sale_id_fkey",
+        "n|fk|public.rst_tab_parts.rst_tab_parts_sale_id_fkey",
+        "e|fk|public.rst_tab_parts.rst_tab_parts_sale_id_fkey",
+        "n|con|public.rst_tab_parts.rst_tab_parts_sale_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tab_parts",
+        "n|sch|public",
+        "n|tbl|public.sales",
+        "n|sch|public",
+        "n|col|public.rst_tab_parts.sale_id",
+        "n|col|public.sales.id",
+        "e|uniqueness|public.sales.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tip_payouts"
+      ],
+      "writes": [
+        "s|fk|public.rst_tip_payouts.rst_tip_payouts_location_id_fkey",
+        "n|fk|public.rst_tip_payouts.rst_tip_payouts_location_id_fkey",
+        "e|fk|public.rst_tip_payouts.rst_tip_payouts_location_id_fkey",
+        "n|con|public.rst_tip_payouts.rst_tip_payouts_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tip_payouts",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.rst_tip_payouts.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tip_payouts"
+      ],
+      "writes": [
+        "s|fk|public.rst_tip_payouts.rst_tip_payouts_staff_id_fkey",
+        "n|fk|public.rst_tip_payouts.rst_tip_payouts_staff_id_fkey",
+        "e|fk|public.rst_tip_payouts.rst_tip_payouts_staff_id_fkey",
+        "n|con|public.rst_tip_payouts.rst_tip_payouts_staff_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tip_payouts",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.rst_tip_payouts.staff_id",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tip_payouts"
+      ],
+      "writes": [
+        "s|fk|public.rst_tip_payouts.rst_tip_payouts_register_session_id_fkey",
+        "n|fk|public.rst_tip_payouts.rst_tip_payouts_register_session_id_fkey",
+        "e|fk|public.rst_tip_payouts.rst_tip_payouts_register_session_id_fkey",
+        "n|con|public.rst_tip_payouts.rst_tip_payouts_register_session_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tip_payouts",
+        "n|sch|public",
+        "n|tbl|public.register_sessions",
+        "n|sch|public",
+        "n|col|public.rst_tip_payouts.register_session_id",
+        "n|col|public.register_sessions.id",
+        "e|uniqueness|public.register_sessions.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tip_payouts"
+      ],
+      "writes": [
+        "s|fk|public.rst_tip_payouts.rst_tip_payouts_paid_by_fkey",
+        "n|fk|public.rst_tip_payouts.rst_tip_payouts_paid_by_fkey",
+        "e|fk|public.rst_tip_payouts.rst_tip_payouts_paid_by_fkey",
+        "n|con|public.rst_tip_payouts.rst_tip_payouts_paid_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tip_payouts",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.rst_tip_payouts.paid_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tip_payouts"
+      ],
+      "writes": [
+        "s|fk|public.rst_tip_payouts.rst_tip_payouts_voided_by_fkey",
+        "n|fk|public.rst_tip_payouts.rst_tip_payouts_voided_by_fkey",
+        "e|fk|public.rst_tip_payouts.rst_tip_payouts_voided_by_fkey",
+        "n|con|public.rst_tip_payouts.rst_tip_payouts_voided_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tip_payouts",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.rst_tip_payouts.voided_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tips"
+      ],
+      "writes": [
+        "s|fk|public.rst_tips.rst_tips_sale_id_fkey",
+        "n|fk|public.rst_tips.rst_tips_sale_id_fkey",
+        "e|fk|public.rst_tips.rst_tips_sale_id_fkey",
+        "n|con|public.rst_tips.rst_tips_sale_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tips",
+        "n|sch|public",
+        "n|tbl|public.sales",
+        "n|sch|public",
+        "n|col|public.rst_tips.sale_id",
+        "n|col|public.sales.id",
+        "e|uniqueness|public.sales.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tips"
+      ],
+      "writes": [
+        "s|fk|public.rst_tips.rst_tips_location_id_fkey",
+        "n|fk|public.rst_tips.rst_tips_location_id_fkey",
+        "e|fk|public.rst_tips.rst_tips_location_id_fkey",
+        "n|con|public.rst_tips.rst_tips_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tips",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.rst_tips.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tips"
+      ],
+      "writes": [
+        "s|fk|public.rst_tips.rst_tips_staff_id_fkey",
+        "n|fk|public.rst_tips.rst_tips_staff_id_fkey",
+        "e|fk|public.rst_tips.rst_tips_staff_id_fkey",
+        "n|con|public.rst_tips.rst_tips_staff_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tips",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.rst_tips.staff_id",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_tips"
+      ],
+      "writes": [
+        "s|fk|public.rst_tips.rst_tips_register_session_id_fkey",
+        "n|fk|public.rst_tips.rst_tips_register_session_id_fkey",
+        "e|fk|public.rst_tips.rst_tips_register_session_id_fkey",
+        "n|con|public.rst_tips.rst_tips_register_session_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tips",
+        "n|sch|public",
+        "n|tbl|public.register_sessions",
+        "n|sch|public",
+        "n|col|public.rst_tips.register_session_id",
+        "n|col|public.register_sessions.id",
+        "e|uniqueness|public.register_sessions.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_waitlist"
+      ],
+      "writes": [
+        "s|fk|public.rst_waitlist.rst_waitlist_location_id_fkey",
+        "n|fk|public.rst_waitlist.rst_waitlist_location_id_fkey",
+        "e|fk|public.rst_waitlist.rst_waitlist_location_id_fkey",
+        "n|con|public.rst_waitlist.rst_waitlist_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_waitlist",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.rst_waitlist.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_waitlist"
+      ],
+      "writes": [
+        "s|fk|public.rst_waitlist.rst_waitlist_customer_id_fkey",
+        "n|fk|public.rst_waitlist.rst_waitlist_customer_id_fkey",
+        "e|fk|public.rst_waitlist.rst_waitlist_customer_id_fkey",
+        "n|con|public.rst_waitlist.rst_waitlist_customer_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_waitlist",
+        "n|sch|public",
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.rst_waitlist.customer_id",
+        "n|col|public.customers.id",
+        "e|uniqueness|public.customers.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_waitlist"
+      ],
+      "writes": [
+        "s|fk|public.rst_waitlist.rst_waitlist_table_id_fkey",
+        "n|fk|public.rst_waitlist.rst_waitlist_table_id_fkey",
+        "e|fk|public.rst_waitlist.rst_waitlist_table_id_fkey",
+        "n|con|public.rst_waitlist.rst_waitlist_table_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_waitlist",
+        "n|sch|public",
+        "n|tbl|public.rst_tables",
+        "n|sch|public",
+        "n|col|public.rst_waitlist.table_id",
+        "n|col|public.rst_tables.id",
+        "e|uniqueness|public.rst_tables.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rst_waitlist"
+      ],
+      "writes": [
+        "s|fk|public.rst_waitlist.rst_waitlist_tab_id_fkey",
+        "n|fk|public.rst_waitlist.rst_waitlist_tab_id_fkey",
+        "e|fk|public.rst_waitlist.rst_waitlist_tab_id_fkey",
+        "n|con|public.rst_waitlist.rst_waitlist_tab_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rst_waitlist",
+        "n|sch|public",
+        "n|tbl|public.sale_drafts",
+        "n|sch|public",
+        "n|col|public.rst_waitlist.tab_id",
+        "n|col|public.sale_drafts.id",
+        "e|uniqueness|public.sale_drafts.id"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "products"
+      ],
+      "writes": [
+        "s|ck|public.products.products_allergens_check",
+        "n|ck|public.products.products_allergens_check",
+        "e|ck|public.products.products_allergens_check",
+        "n|con|public.products.products_allergens_check"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.products.allergens"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "products"
+      ],
+      "writes": [
+        "s|ck|public.products.products_dietary_check",
+        "n|ck|public.products.products_dietary_check",
+        "e|ck|public.products.products_dietary_check",
+        "n|con|public.products.products_dietary_check"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.products.dietary"
+      ]
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "audit_logs"
+      ],
+      "writes": [
+        "s|ck|public.audit_logs.audit_logs_resource_check"
+      ],
+      "reads": [
+        "n|tbl|public.audit_logs",
+        "n|sch|public",
+        "n|col|public.audit_logs.resource",
+        "e|col|public.audit_logs.resource"
+      ],
+      "sqlHash": "9f47f4ca0deea833"
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "journal_lines"
+      ],
+      "writes": [
+        "s|ck|public.journal_lines.journal_lines_system_key_check"
+      ],
+      "reads": [
+        "n|tbl|public.journal_lines",
+        "n|sch|public",
+        "n|col|public.journal_lines.system_key",
+        "e|col|public.journal_lines.system_key"
+      ],
+      "sqlHash": "9536f7cc43cb087e"
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "ledger_accounts"
+      ],
+      "writes": [
+        "s|ck|public.ledger_accounts.ledger_accounts_system_key_check"
+      ],
+      "reads": [
+        "n|tbl|public.ledger_accounts",
+        "n|sch|public",
+        "n|col|public.ledger_accounts.system_key",
+        "e|col|public.ledger_accounts.system_key"
+      ],
+      "sqlHash": "a487cd9b7b706c58"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "rst_bookings",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "rst_deliveries",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "rst_tab_parts",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "rst_tip_payouts",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "rst_tips",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "rst_waitlist",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "allergens",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 1,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "prep_instructions",
+        "type": "varchar(200)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "allergen_note",
+        "type": "varchar(200)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "dietary",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 1,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "table_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "name",
+        "type": "varchar(80)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "phone",
+        "type": "varchar(30)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "customer_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "party_size",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "starts_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "duration_minutes",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "90",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'booked'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "note",
+        "type": "varchar(1000)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "tab_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "created_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "created_by_kind",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "seated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "cancelled_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "no_show_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "deposit_amount",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "deposit_receipt_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "deposit_status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "deposit_sale_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "deposit_settled_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "draft_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "kind",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'received'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "customer_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "name",
+        "type": "varchar(80)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "phone",
+        "type": "varchar(30)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "address",
+        "type": "varchar(500)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "landmark",
+        "type": "varchar(200)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "note",
+        "type": "varchar(500)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "scheduled_for",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "fire_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "fired_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rider_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "assigned_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "ready_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "out_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "delivered_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "failed_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "fail_reason",
+        "type": "varchar(300)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "cancelled_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "cancel_reason",
+        "type": "varchar(300)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "sale_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "collected_method",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "collected_amount",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "handed_in_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "handed_in_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "handed_in_register_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "version",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "1",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "created_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "created_by_kind",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "draft_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "number",
+        "type": "smallint",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "amount",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "tip",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'0'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "bill_total",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "seat",
+        "type": "smallint",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "tenders",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "register_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "register_session_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "request_key",
+        "type": "varchar(64)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'paid'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "taken_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "taken_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "voided_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "voided_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "void_reason",
+        "type": "varchar(500)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "sale_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "staff_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "amount",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "register_session_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "note",
+        "type": "varchar(300)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'paid'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "paid_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "paid_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "client_request_id",
+        "type": "varchar(64)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "voided_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "voided_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "void_reason",
+        "type": "varchar(300)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "sale_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "draft_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "staff_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "amount",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "method",
+        "type": "varchar(40)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "register_session_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "voided_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "name",
+        "type": "varchar(80)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "phone",
+        "type": "varchar(30)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "customer_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "party_size",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "quoted_minutes",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "note",
+        "type": "varchar(1000)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'waiting'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "table_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "tab_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "created_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "created_by_kind",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "seated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "left_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "cancelled_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_location_starts_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "starts_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_deposit_receipt_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "deposit_receipt_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"deposit_receipt_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_table_starts_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "table_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "starts_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"table_id\" is not null and \"status\" in ('booked', 'seated')",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_tab_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "tab_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"tab_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_location_status_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_rider_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "rider_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"rider_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_fire_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "fire_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"fire_at\" is not null and \"fired_at\" is null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_customer_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "customer_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"customer_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_sale_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "sale_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"sale_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "rst_tab_parts_request_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "draft_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "request_key",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "rst_tab_parts_number_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "draft_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "number",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "rst_tab_parts_sale_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "sale_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"sale_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "rst_tip_payouts_client_request_id_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "client_request_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "rst_tip_payouts_staff_paid_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "staff_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "paid_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "rst_tip_payouts_location_paid_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "paid_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "rst_tips_sale_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "sale_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "rst_tips_staff_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "staff_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "rst_tips_location_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "rst_waitlist_location_status_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "rst_waitlist_tab_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "tab_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"tab_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_table_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "table_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "rst_tables",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_customer_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "customer_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_tab_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "tab_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sale_drafts",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_deposit_receipt_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "deposit_receipt_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customer_receipts",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_deposit_sale_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "deposit_sale_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sales",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_draft_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "draft_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sale_drafts",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_customer_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "customer_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_rider_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "rider_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_sale_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "sale_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sales",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_handed_in_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "handed_in_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_handed_in_register_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "handed_in_register_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "registers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "rst_tab_parts_draft_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "draft_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sale_drafts",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "rst_tab_parts_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "rst_tab_parts_register_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "register_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "registers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "rst_tab_parts_register_session_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "register_session_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "register_sessions",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "rst_tab_parts_taken_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "taken_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "SET NULL",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "rst_tab_parts_voided_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "voided_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "SET NULL",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "rst_tab_parts_sale_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "sale_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sales",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "rst_tip_payouts_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "rst_tip_payouts_staff_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "staff_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "rst_tip_payouts_register_session_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "register_session_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "register_sessions",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "rst_tip_payouts_paid_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "paid_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "rst_tip_payouts_voided_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "voided_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "rst_tips_sale_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "sale_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sales",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "rst_tips_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "rst_tips_staff_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "staff_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "rst_tips_register_session_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "register_session_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "register_sessions",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "rst_waitlist_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "rst_waitlist_customer_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "customer_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "rst_waitlist_table_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "table_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "rst_tables",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "rst_waitlist_tab_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "tab_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sale_drafts",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_pkey",
+        "columns": [
+          "draft_id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "rst_tab_parts_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "rst_tip_payouts_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "rst_tips_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "rst_waitlist_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "products_allergens_check",
+        "value": "\"allergens\" <@ array['gluten', 'crustaceans', 'eggs', 'fish', 'peanuts', 'soybeans', 'milk', 'nuts', 'celery', 'mustard', 'sesame', 'sulphites', 'lupin', 'molluscs']::text[]",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "products_dietary_check",
+        "value": "\"dietary\" <@ array['vegetarian', 'vegan', 'halal', 'gluten_free', 'spicy']::text[]",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_deposit_status_check",
+        "value": "\"deposit_status\" in ('held', 'applied', 'kept', 'owed', 'refunded')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_deposit_check",
+        "value": "(\"deposit_status\" is null) = (\"deposit_receipt_id\" is null) and (\"deposit_status\" is null) = (\"deposit_amount\" is null) and (\"deposit_amount\" is null or \"deposit_amount\" > 0)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_deposit_sale_check",
+        "value": "\"deposit_status\" is distinct from 'applied' or \"deposit_sale_id\" is not null",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_status_check",
+        "value": "\"status\" in ('booked', 'seated', 'cancelled', 'no_show')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_party_size_check",
+        "value": "\"party_size\" between 1 and 500",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_duration_check",
+        "value": "\"duration_minutes\" between 15 and 720",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_seated_check",
+        "value": "\"status\" <> 'seated' or \"tab_id\" is not null",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_bookings",
+        "name": "rst_bookings_created_by_kind_check",
+        "value": "\"created_by_kind\" in ('member', 'operator', 'device', 'customer', 'api_key', 'webhook', 'system')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_kind_check",
+        "value": "\"kind\" in ('delivery', 'pickup')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_status_check",
+        "value": "\"status\" in ('received', 'preparing', 'ready', 'out_for_delivery', 'delivered', 'failed', 'cancelled')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_address_check",
+        "value": "\"kind\" <> 'delivery' or \"address\" is not null",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_pickup_check",
+        "value": "\"kind\" = 'delivery' or (\"status\" not in ('out_for_delivery', 'failed') and \"rider_id\" is null)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_out_check",
+        "value": "\"status\" not in ('out_for_delivery', 'failed') or \"rider_id\" is not null",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_failed_check",
+        "value": "\"status\" <> 'failed' or \"fail_reason\" is not null",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_cancelled_check",
+        "value": "(\"status\" = 'cancelled') = (\"cancelled_at\" is not null)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_schedule_check",
+        "value": "(\"scheduled_for\" is null) = (\"fire_at\" is null)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_collected_check",
+        "value": "(\"collected_method\" is null) = (\"collected_amount\" is null) and (\"collected_amount\" is null or \"collected_amount\" >= 0)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_handed_in_check",
+        "value": "\"handed_in_at\" is null or (\"sale_id\" is not null and \"collected_method\" is not null)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_version_check",
+        "value": "\"version\" >= 1",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_deliveries",
+        "name": "rst_deliveries_created_by_kind_check",
+        "value": "\"created_by_kind\" is null or \"created_by_kind\" in ('member', 'operator', 'device', 'customer', 'api_key', 'webhook', 'system')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "rst_tab_parts_number_check",
+        "value": "\"number\" between 1 and 500",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "rst_tab_parts_amounts_check",
+        "value": "\"amount\" > 0 and \"tip\" >= 0 and \"bill_total\" >= 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tab_parts",
+        "name": "rst_tab_parts_status_check",
+        "value": "\"status\" in ('paid', 'void')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "rst_tip_payouts_status_check",
+        "value": "\"status\" in ('paid', 'void')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tip_payouts",
+        "name": "rst_tip_payouts_amount_check",
+        "value": "\"amount\" > 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tips",
+        "name": "rst_tips_amount_check",
+        "value": "\"amount\" > 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "rst_waitlist_status_check",
+        "value": "\"status\" in ('waiting', 'seated', 'left', 'cancelled')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "rst_waitlist_party_size_check",
+        "value": "\"party_size\" between 1 and 500",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "rst_waitlist_quoted_check",
+        "value": "\"quoted_minutes\" is null or \"quoted_minutes\" between 0 and 600",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "rst_waitlist_seated_check",
+        "value": "\"status\" <> 'seated' or \"tab_id\" is not null",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_waitlist",
+        "name": "rst_waitlist_created_by_kind_check",
+        "value": "\"created_by_kind\" in ('member', 'operator', 'device', 'customer', 'api_key', 'webhook', 'system')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"audit_logs\",\"audit_logs_resource_check\"]",
+      "set": {
+        "value": "\"resource\" in ('user', 'role', 'settings', 'session', 'location', 'register', 'unit', 'media', 'notification', 'product', 'category', 'sale', 'purchase', 'customer', 'supplier', 'inventory', 'transfer', 'payment', 'refund', 'expense', 'journal', 'account', 'fiscalPeriod', 'report', 'brand', 'taxRate', 'taxGroup', 'customerGroup', 'storeCredit', 'saleReturn', 'registerSession', 'loyalty', 'giftCard', 'customerReceipt', 'fundTransfer', 'openingBalance', 'openingDue', 'invoiceTemplate', 'fixedAsset', 'ownerMoney', 'loan', 'taxSettlement', 'quotation', 'employee', 'hrDepartment', 'employeeDocument', 'employeeNote', 'timeEntry', 'timesheet', 'hrShift', 'shiftTemplate', 'shiftSwap', 'leaveType', 'leaveRequest', 'leaveBalance', 'holiday', 'employeePay', 'payTemplate', 'commissionRule', 'payRun', 'payRunPayment', 'payrollLiabilityPayment', 'employeeAdvance', 'hrApproval', 'attendanceWaiver', 'variablePayType', 'variablePayEntry', 'bonusTemplate', 'taxYear', 'taxDeclaration', 'providentFund', 'gratuity', 'payChange', 'letterTemplate', 'employeeLetter', 'appraisalForm', 'appraisalCycle', 'appraisal', 'training', 'employeeTraining', 'jobOpening', 'candidate', 'openShift', 'availability', 'expenseClaim', 'campaign', 'messageTemplate', 'segment', 'automation', 'coupon', 'promotion', 'customerTask', 'customerFeedback', 'reportSchedule', 'stockSerial', 'restaurantFloor', 'kitchenStation', 'modifierGroup', 'menuWindow', 'restaurantTab', 'kitchenTicket', 'restaurantBooking', 'restaurantWaitlist', 'restaurantChannels', 'restaurantDelivery', 'restaurantQrOrder', 'restaurantTableCall', 'appointment', 'priceList', 'salesOrder', 'salesDelivery', 'supplierItem', 'serviceJob', 'serviceJobSettings', 'warrantyClaim', 'installmentPlan', 'installmentApplication', 'installmentContract', 'installmentPayment', 'customerContract', 'digitalItem', 'codePool', 'codeImport', 'fulfilment', 'membershipPlan', 'membershipHolding', 'laundryGarment', 'laundryBatch', 'laundryPackage', 'laundryComplaint', 'laundryRoute', 'laundrySettings', 'laundryMachine', 'laundryRider', 'laundryErrand', 'laundryRiderCash', 'laundryRunOrder', 'gymGate', 'hotelStay', 'hotelFolio', 'hotelDeposit', 'hotelNightAudit', 'hotelHousekeepingTask', 'hotelRoomChecklist', 'hotelLostItem', 'hotelAgent', 'hotelChannel', 'hotelBillingSettings', 'hotelBillCorrection', 'hotelGuest', 'hotelStaySettlement', 'hotelMinibar', 'hotelAuditReview', 'cateringEvent', 'cateringPackage', 'cateringPayment', 'cateringProduction', 'cateringEquipment')"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"journal_lines\",\"journal_lines_system_key_check\"]",
+      "set": {
+        "value": "\"system_key\" is null or \"system_key\" in ('cash_on_hand', 'cash_in_transit', 'bank', 'accounts_receivable', 'installment_receivable', 'supplier_scheme_receivable', 'inventory', 'input_tax_receivable', 'supplier_advances', 'employee_advances', 'inter_branch', 'fixed_assets', 'accumulated_depreciation', 'accounts_payable', 'goods_received_not_billed', 'output_tax_payable', 'withholding_tax_payable', 'store_credit_payable', 'gift_card_liability', 'loyalty_liability', 'customer_advances', 'installment_deposits', 'loans_payable', 'salaries_payable', 'payroll_liabilities', 'income_tax_payable', 'provident_fund_payable', 'gratuity_provision', 'owner_equity', 'opening_balance_equity', 'retained_earnings', 'owner_drawings', 'sales_revenue', 'sales_returns', 'discounts_given', 'installment_fee_income', 'other_income', 'supplier_scheme_income', 'gift_card_breakage', 'asset_disposal', 'cost_of_goods', 'catering_food_cost', 'inventory_adjustment', 'purchase_price_variance', 'operating_expense', 'loyalty_expense', 'goodwill_expense', 'gift_card_giveaway', 'bank_charges', 'depreciation_expense', 'bad_debts', 'register_over_short', 'rounding_difference', 'interest_expense', 'member_deposit_liability', 'member_deposits_kept', 'deposits_kept', 'repairs_maintenance', 'guest_deposit_liability', 'ota_receivable', 'agent_commission_payable', 'agent_commission_expense', 'tips_payable', 'service_charge_income')"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"ledger_accounts\",\"ledger_accounts_system_key_check\"]",
+      "set": {
+        "value": "\"system_key\" is null or \"system_key\" in ('cash_on_hand', 'cash_in_transit', 'bank', 'accounts_receivable', 'installment_receivable', 'supplier_scheme_receivable', 'inventory', 'input_tax_receivable', 'supplier_advances', 'employee_advances', 'inter_branch', 'fixed_assets', 'accumulated_depreciation', 'accounts_payable', 'goods_received_not_billed', 'output_tax_payable', 'withholding_tax_payable', 'store_credit_payable', 'gift_card_liability', 'loyalty_liability', 'customer_advances', 'installment_deposits', 'loans_payable', 'salaries_payable', 'payroll_liabilities', 'income_tax_payable', 'provident_fund_payable', 'gratuity_provision', 'owner_equity', 'opening_balance_equity', 'retained_earnings', 'owner_drawings', 'sales_revenue', 'sales_returns', 'discounts_given', 'installment_fee_income', 'other_income', 'supplier_scheme_income', 'gift_card_breakage', 'asset_disposal', 'cost_of_goods', 'catering_food_cost', 'inventory_adjustment', 'purchase_price_variance', 'operating_expense', 'loyalty_expense', 'goodwill_expense', 'gift_card_giveaway', 'bank_charges', 'depreciation_expense', 'bad_debts', 'register_over_short', 'rounding_difference', 'interest_expense', 'member_deposit_liability', 'member_deposits_kept', 'deposits_kept', 'repairs_maintenance', 'guest_deposit_liability', 'ota_receivable', 'agent_commission_payable', 'agent_commission_expense', 'tips_payable', 'service_charge_income')"
+      }
+    }
+  ]
+}

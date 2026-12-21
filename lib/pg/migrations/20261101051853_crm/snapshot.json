@@ -1,0 +1,5514 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "a4dd1b3f-f1fa-4c31-820b-71c2266348fc",
+  "prevIds": [
+    "faf4fd1a-f1e4-441e-9e2a-03a0889d1789"
+  ],
+  "footprints": [
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_branch_stats"
+      ],
+      "writes": [
+        "s|tbl|public.customer_branch_stats",
+        "n|tbl|public.customer_branch_stats",
+        "e|tbl|public.customer_branch_stats",
+        "n|rel|public.customer_branch_stats",
+        "n|type|public.customer_branch_stats",
+        "n|rel|public.customer_branch_stats_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_consent_events"
+      ],
+      "writes": [
+        "s|tbl|public.customer_consent_events",
+        "n|tbl|public.customer_consent_events",
+        "e|tbl|public.customer_consent_events",
+        "n|rel|public.customer_consent_events",
+        "n|type|public.customer_consent_events",
+        "n|rel|public.customer_consent_events_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "campaign_recipients"
+      ],
+      "writes": [
+        "s|tbl|public.campaign_recipients",
+        "n|tbl|public.campaign_recipients",
+        "e|tbl|public.campaign_recipients",
+        "n|rel|public.campaign_recipients",
+        "n|type|public.campaign_recipients",
+        "n|rel|public.campaign_recipients_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "campaigns"
+      ],
+      "writes": [
+        "s|tbl|public.campaigns",
+        "n|tbl|public.campaigns",
+        "e|tbl|public.campaigns",
+        "n|rel|public.campaigns",
+        "n|type|public.campaigns",
+        "n|rel|public.campaigns_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "coupon_codes"
+      ],
+      "writes": [
+        "s|tbl|public.coupon_codes",
+        "n|tbl|public.coupon_codes",
+        "e|tbl|public.coupon_codes",
+        "n|rel|public.coupon_codes",
+        "n|type|public.coupon_codes",
+        "n|rel|public.coupon_codes_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "coupon_redemptions"
+      ],
+      "writes": [
+        "s|tbl|public.coupon_redemptions",
+        "n|tbl|public.coupon_redemptions",
+        "e|tbl|public.coupon_redemptions",
+        "n|rel|public.coupon_redemptions",
+        "n|type|public.coupon_redemptions",
+        "n|rel|public.coupon_redemptions_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "coupons"
+      ],
+      "writes": [
+        "s|tbl|public.coupons",
+        "n|tbl|public.coupons",
+        "e|tbl|public.coupons",
+        "n|rel|public.coupons",
+        "n|type|public.coupons",
+        "n|rel|public.coupons_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_messages"
+      ],
+      "writes": [
+        "s|tbl|public.customer_messages",
+        "n|tbl|public.customer_messages",
+        "e|tbl|public.customer_messages",
+        "n|rel|public.customer_messages",
+        "n|type|public.customer_messages",
+        "n|rel|public.customer_messages_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_segments"
+      ],
+      "writes": [
+        "s|tbl|public.customer_segments",
+        "n|tbl|public.customer_segments",
+        "e|tbl|public.customer_segments",
+        "n|rel|public.customer_segments",
+        "n|type|public.customer_segments",
+        "n|rel|public.customer_segments_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "marketing_automations"
+      ],
+      "writes": [
+        "s|tbl|public.marketing_automations",
+        "n|tbl|public.marketing_automations",
+        "e|tbl|public.marketing_automations",
+        "n|rel|public.marketing_automations",
+        "n|type|public.marketing_automations",
+        "n|rel|public.marketing_automations_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "message_templates"
+      ],
+      "writes": [
+        "s|tbl|public.message_templates",
+        "n|tbl|public.message_templates",
+        "e|tbl|public.message_templates",
+        "n|rel|public.message_templates",
+        "n|type|public.message_templates",
+        "n|rel|public.message_templates_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "email_deliveries",
+        "customer_message_id"
+      ],
+      "writes": [
+        "s|col|public.email_deliveries.customer_message_id",
+        "n|col|public.email_deliveries.customer_message_id",
+        "e|col|public.email_deliveries.customer_message_id"
+      ],
+      "reads": [
+        "n|tbl|public.email_deliveries",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "settings",
+        "marketing"
+      ],
+      "writes": [
+        "s|col|public.settings.marketing",
+        "n|col|public.settings.marketing",
+        "e|col|public.settings.marketing"
+      ],
+      "reads": [
+        "n|tbl|public.settings",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "sms_deliveries",
+        "customer_message_id"
+      ],
+      "writes": [
+        "s|col|public.sms_deliveries.customer_message_id",
+        "n|col|public.sms_deliveries.customer_message_id",
+        "e|col|public.sms_deliveries.customer_message_id"
+      ],
+      "reads": [
+        "n|tbl|public.sms_deliveries",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customer_groups",
+        "colour"
+      ],
+      "writes": [
+        "s|col|public.customer_groups.colour",
+        "n|col|public.customer_groups.colour",
+        "e|col|public.customer_groups.colour"
+      ],
+      "reads": [
+        "n|tbl|public.customer_groups",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "sms_consent"
+      ],
+      "writes": [
+        "s|col|public.customers.sms_consent",
+        "n|col|public.customers.sms_consent",
+        "e|col|public.customers.sms_consent"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "sms_consent_at"
+      ],
+      "writes": [
+        "s|col|public.customers.sms_consent_at",
+        "n|col|public.customers.sms_consent_at",
+        "e|col|public.customers.sms_consent_at"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "email_consent"
+      ],
+      "writes": [
+        "s|col|public.customers.email_consent",
+        "n|col|public.customers.email_consent",
+        "e|col|public.customers.email_consent"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "email_consent_at"
+      ],
+      "writes": [
+        "s|col|public.customers.email_consent_at",
+        "n|col|public.customers.email_consent_at",
+        "e|col|public.customers.email_consent_at"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "birthday_month"
+      ],
+      "writes": [
+        "s|col|public.customers.birthday_month",
+        "n|col|public.customers.birthday_month",
+        "e|col|public.customers.birthday_month"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "birthday_day"
+      ],
+      "writes": [
+        "s|col|public.customers.birthday_day",
+        "n|col|public.customers.birthday_day",
+        "e|col|public.customers.birthday_day"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "birth_year"
+      ],
+      "writes": [
+        "s|col|public.customers.birth_year",
+        "n|col|public.customers.birth_year",
+        "e|col|public.customers.birth_year"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "language"
+      ],
+      "writes": [
+        "s|col|public.customers.language",
+        "n|col|public.customers.language",
+        "e|col|public.customers.language"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "loyalty_lifetime_points"
+      ],
+      "writes": [
+        "s|col|public.customers.loyalty_lifetime_points",
+        "n|col|public.customers.loyalty_lifetime_points",
+        "e|col|public.customers.loyalty_lifetime_points"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customer_branch_stats",
+        "customer_branch_stats_location_id_last_sale_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.customer_branch_stats_location_id_last_sale_at_idx",
+        "n|idx|public.customer_branch_stats_location_id_last_sale_at_idx",
+        "e|idx|public.customer_branch_stats_location_id_last_sale_at_idx",
+        "n|rel|public.customer_branch_stats_location_id_last_sale_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customer_branch_stats",
+        "n|sch|public",
+        "n|col|public.customer_branch_stats.location_id",
+        "n|col|public.customer_branch_stats.last_sale_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customer_branch_stats",
+        "customer_branch_stats_location_id_sales_total_idx"
+      ],
+      "writes": [
+        "s|idx|public.customer_branch_stats_location_id_sales_total_idx",
+        "n|idx|public.customer_branch_stats_location_id_sales_total_idx",
+        "e|idx|public.customer_branch_stats_location_id_sales_total_idx",
+        "n|rel|public.customer_branch_stats_location_id_sales_total_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customer_branch_stats",
+        "n|sch|public",
+        "n|col|public.customer_branch_stats.location_id",
+        "n|col|public.customer_branch_stats.sales_total"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customer_consent_events",
+        "customer_consent_events_customer_id_at_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.customer_consent_events_customer_id_at_id_idx",
+        "n|idx|public.customer_consent_events_customer_id_at_id_idx",
+        "e|idx|public.customer_consent_events_customer_id_at_id_idx",
+        "n|rel|public.customer_consent_events_customer_id_at_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customer_consent_events",
+        "n|sch|public",
+        "n|col|public.customer_consent_events.customer_id",
+        "n|col|public.customer_consent_events.at",
+        "n|col|public.customer_consent_events.id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customers",
+        "customers_loyalty_lifetime_points_idx"
+      ],
+      "writes": [
+        "s|idx|public.customers_loyalty_lifetime_points_idx",
+        "n|idx|public.customers_loyalty_lifetime_points_idx",
+        "e|idx|public.customers_loyalty_lifetime_points_idx",
+        "n|rel|public.customers_loyalty_lifetime_points_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.customers.loyalty_lifetime_points"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customers",
+        "customers_birthday_idx"
+      ],
+      "writes": [
+        "s|idx|public.customers_birthday_idx",
+        "n|idx|public.customers_birthday_idx",
+        "e|idx|public.customers_birthday_idx",
+        "n|rel|public.customers_birthday_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.customers.birthday_month",
+        "n|col|public.customers.birthday_day"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "campaign_recipients",
+        "campaign_recipients_campaign_id_status_idx"
+      ],
+      "writes": [
+        "s|idx|public.campaign_recipients_campaign_id_status_idx",
+        "n|idx|public.campaign_recipients_campaign_id_status_idx",
+        "e|idx|public.campaign_recipients_campaign_id_status_idx",
+        "n|rel|public.campaign_recipients_campaign_id_status_idx"
+      ],
+      "reads": [
+        "n|tbl|public.campaign_recipients",
+        "n|sch|public",
+        "n|col|public.campaign_recipients.campaign_id",
+        "n|col|public.campaign_recipients.status"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "campaign_recipients",
+        "campaign_recipients_customer_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.campaign_recipients_customer_id_idx",
+        "n|idx|public.campaign_recipients_customer_id_idx",
+        "e|idx|public.campaign_recipients_customer_id_idx",
+        "n|rel|public.campaign_recipients_customer_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.campaign_recipients",
+        "n|sch|public",
+        "n|col|public.campaign_recipients.customer_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "campaign_recipients",
+        "campaign_recipients_customer_message_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.campaign_recipients_customer_message_id_idx",
+        "n|idx|public.campaign_recipients_customer_message_id_idx",
+        "e|idx|public.campaign_recipients_customer_message_id_idx",
+        "n|rel|public.campaign_recipients_customer_message_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.campaign_recipients",
+        "n|sch|public",
+        "n|col|public.campaign_recipients.customer_message_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "campaigns",
+        "campaigns_status_scheduled_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.campaigns_status_scheduled_at_idx",
+        "n|idx|public.campaigns_status_scheduled_at_idx",
+        "e|idx|public.campaigns_status_scheduled_at_idx",
+        "n|rel|public.campaigns_status_scheduled_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.campaigns",
+        "n|sch|public",
+        "n|col|public.campaigns.status",
+        "n|col|public.campaigns.scheduled_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "campaigns",
+        "campaigns_kind_created_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.campaigns_kind_created_at_idx",
+        "n|idx|public.campaigns_kind_created_at_idx",
+        "e|idx|public.campaigns_kind_created_at_idx",
+        "n|rel|public.campaigns_kind_created_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.campaigns",
+        "n|sch|public",
+        "n|col|public.campaigns.kind",
+        "n|col|public.campaigns.created_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "coupon_codes",
+        "coupon_codes_coupon_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.coupon_codes_coupon_id_idx",
+        "n|idx|public.coupon_codes_coupon_id_idx",
+        "e|idx|public.coupon_codes_coupon_id_idx",
+        "n|rel|public.coupon_codes_coupon_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.coupon_codes",
+        "n|sch|public",
+        "n|col|public.coupon_codes.coupon_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "coupon_codes",
+        "coupon_codes_customer_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.coupon_codes_customer_id_idx",
+        "n|idx|public.coupon_codes_customer_id_idx",
+        "e|idx|public.coupon_codes_customer_id_idx",
+        "n|rel|public.coupon_codes_customer_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.coupon_codes",
+        "n|sch|public",
+        "n|col|public.coupon_codes.customer_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "coupon_codes",
+        "coupon_codes_campaign_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.coupon_codes_campaign_id_idx",
+        "n|idx|public.coupon_codes_campaign_id_idx",
+        "e|idx|public.coupon_codes_campaign_id_idx",
+        "n|rel|public.coupon_codes_campaign_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.coupon_codes",
+        "n|sch|public",
+        "n|col|public.coupon_codes.campaign_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "coupon_redemptions",
+        "coupon_redemptions_sale_id_key"
+      ],
+      "writes": [
+        "s|idx|public.coupon_redemptions_sale_id_key",
+        "n|idx|public.coupon_redemptions_sale_id_key",
+        "e|idx|public.coupon_redemptions_sale_id_key",
+        "n|rel|public.coupon_redemptions_sale_id_key"
+      ],
+      "reads": [
+        "n|tbl|public.coupon_redemptions",
+        "n|sch|public",
+        "n|col|public.coupon_redemptions.sale_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "coupon_redemptions",
+        "coupon_redemptions_coupon_id_customer_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.coupon_redemptions_coupon_id_customer_id_idx",
+        "n|idx|public.coupon_redemptions_coupon_id_customer_id_idx",
+        "e|idx|public.coupon_redemptions_coupon_id_customer_id_idx",
+        "n|rel|public.coupon_redemptions_coupon_id_customer_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.coupon_redemptions",
+        "n|sch|public",
+        "n|col|public.coupon_redemptions.coupon_id",
+        "n|col|public.coupon_redemptions.customer_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "coupon_redemptions",
+        "coupon_redemptions_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.coupon_redemptions_at_idx",
+        "n|idx|public.coupon_redemptions_at_idx",
+        "e|idx|public.coupon_redemptions_at_idx",
+        "n|rel|public.coupon_redemptions_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.coupon_redemptions",
+        "n|sch|public",
+        "n|col|public.coupon_redemptions.at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "coupon_redemptions",
+        "coupon_redemptions_customer_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.coupon_redemptions_customer_id_idx",
+        "n|idx|public.coupon_redemptions_customer_id_idx",
+        "e|idx|public.coupon_redemptions_customer_id_idx",
+        "n|rel|public.coupon_redemptions_customer_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.coupon_redemptions",
+        "n|sch|public",
+        "n|col|public.coupon_redemptions.customer_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "coupons",
+        "coupons_code_key"
+      ],
+      "writes": [
+        "s|idx|public.coupons_code_key",
+        "n|idx|public.coupons_code_key",
+        "e|idx|public.coupons_code_key",
+        "n|rel|public.coupons_code_key"
+      ],
+      "reads": [
+        "n|tbl|public.coupons",
+        "n|sch|public",
+        "n|col|public.coupons.code"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "coupons",
+        "coupons_is_active_created_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.coupons_is_active_created_at_idx",
+        "n|idx|public.coupons_is_active_created_at_idx",
+        "e|idx|public.coupons_is_active_created_at_idx",
+        "n|rel|public.coupons_is_active_created_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.coupons",
+        "n|sch|public",
+        "n|col|public.coupons.is_active",
+        "n|col|public.coupons.created_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customer_messages",
+        "customer_messages_customer_id_created_at_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.customer_messages_customer_id_created_at_id_idx",
+        "n|idx|public.customer_messages_customer_id_created_at_id_idx",
+        "e|idx|public.customer_messages_customer_id_created_at_id_idx",
+        "n|rel|public.customer_messages_customer_id_created_at_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customer_messages",
+        "n|sch|public",
+        "n|col|public.customer_messages.customer_id",
+        "n|col|public.customer_messages.created_at",
+        "n|col|public.customer_messages.id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customer_messages",
+        "customer_messages_campaign_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.customer_messages_campaign_id_idx",
+        "n|idx|public.customer_messages_campaign_id_idx",
+        "e|idx|public.customer_messages_campaign_id_idx",
+        "n|rel|public.customer_messages_campaign_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customer_messages",
+        "n|sch|public",
+        "n|col|public.customer_messages.campaign_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customer_messages",
+        "customer_messages_created_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.customer_messages_created_at_idx",
+        "n|idx|public.customer_messages_created_at_idx",
+        "e|idx|public.customer_messages_created_at_idx",
+        "n|rel|public.customer_messages_created_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customer_messages",
+        "n|sch|public",
+        "n|col|public.customer_messages.created_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customer_segments",
+        "customer_segments_created_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.customer_segments_created_at_idx",
+        "n|idx|public.customer_segments_created_at_idx",
+        "e|idx|public.customer_segments_created_at_idx",
+        "n|rel|public.customer_segments_created_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customer_segments",
+        "n|sch|public",
+        "n|col|public.customer_segments.created_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "message_templates",
+        "message_templates_event_key"
+      ],
+      "writes": [
+        "s|idx|public.message_templates_event_key",
+        "n|idx|public.message_templates_event_key",
+        "e|idx|public.message_templates_event_key",
+        "n|rel|public.message_templates_event_key"
+      ],
+      "reads": [
+        "n|tbl|public.message_templates",
+        "n|sch|public",
+        "n|col|public.message_templates.event"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "message_templates",
+        "message_templates_kind_created_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.message_templates_kind_created_at_idx",
+        "n|idx|public.message_templates_kind_created_at_idx",
+        "e|idx|public.message_templates_kind_created_at_idx",
+        "n|rel|public.message_templates_kind_created_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.message_templates",
+        "n|sch|public",
+        "n|col|public.message_templates.kind",
+        "n|col|public.message_templates.created_at"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_branch_stats"
+      ],
+      "writes": [
+        "s|fk|public.customer_branch_stats.customer_branch_stats_customer_id_fkey",
+        "n|fk|public.customer_branch_stats.customer_branch_stats_customer_id_fkey",
+        "e|fk|public.customer_branch_stats.customer_branch_stats_customer_id_fkey",
+        "n|con|public.customer_branch_stats.customer_branch_stats_customer_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_branch_stats",
+        "n|sch|public",
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.customer_branch_stats.customer_id",
+        "n|col|public.customers.id",
+        "e|uniqueness|public.customers.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_branch_stats"
+      ],
+      "writes": [
+        "s|fk|public.customer_branch_stats.customer_branch_stats_location_id_fkey",
+        "n|fk|public.customer_branch_stats.customer_branch_stats_location_id_fkey",
+        "e|fk|public.customer_branch_stats.customer_branch_stats_location_id_fkey",
+        "n|con|public.customer_branch_stats.customer_branch_stats_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_branch_stats",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.customer_branch_stats.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_consent_events"
+      ],
+      "writes": [
+        "s|fk|public.customer_consent_events.customer_consent_events_customer_id_fkey",
+        "n|fk|public.customer_consent_events.customer_consent_events_customer_id_fkey",
+        "e|fk|public.customer_consent_events.customer_consent_events_customer_id_fkey",
+        "n|con|public.customer_consent_events.customer_consent_events_customer_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_consent_events",
+        "n|sch|public",
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.customer_consent_events.customer_id",
+        "n|col|public.customers.id",
+        "e|uniqueness|public.customers.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_consent_events"
+      ],
+      "writes": [
+        "s|fk|public.customer_consent_events.customer_consent_events_by_user_id_fkey",
+        "n|fk|public.customer_consent_events.customer_consent_events_by_user_id_fkey",
+        "e|fk|public.customer_consent_events.customer_consent_events_by_user_id_fkey",
+        "n|con|public.customer_consent_events.customer_consent_events_by_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_consent_events",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.customer_consent_events.by_user_id",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "campaign_recipients"
+      ],
+      "writes": [
+        "s|fk|public.campaign_recipients.campaign_recipients_campaign_id_fkey",
+        "n|fk|public.campaign_recipients.campaign_recipients_campaign_id_fkey",
+        "e|fk|public.campaign_recipients.campaign_recipients_campaign_id_fkey",
+        "n|con|public.campaign_recipients.campaign_recipients_campaign_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.campaign_recipients",
+        "n|sch|public",
+        "n|tbl|public.campaigns",
+        "n|sch|public",
+        "n|col|public.campaign_recipients.campaign_id",
+        "n|col|public.campaigns.id",
+        "e|uniqueness|public.campaigns.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "campaign_recipients"
+      ],
+      "writes": [
+        "s|fk|public.campaign_recipients.campaign_recipients_customer_id_fkey",
+        "n|fk|public.campaign_recipients.campaign_recipients_customer_id_fkey",
+        "e|fk|public.campaign_recipients.campaign_recipients_customer_id_fkey",
+        "n|con|public.campaign_recipients.campaign_recipients_customer_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.campaign_recipients",
+        "n|sch|public",
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.campaign_recipients.customer_id",
+        "n|col|public.customers.id",
+        "e|uniqueness|public.customers.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "campaign_recipients"
+      ],
+      "writes": [
+        "s|fk|public.campaign_recipients.campaign_recipients_customer_message_id_fkey",
+        "n|fk|public.campaign_recipients.campaign_recipients_customer_message_id_fkey",
+        "e|fk|public.campaign_recipients.campaign_recipients_customer_message_id_fkey",
+        "n|con|public.campaign_recipients.campaign_recipients_customer_message_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.campaign_recipients",
+        "n|sch|public",
+        "n|tbl|public.customer_messages",
+        "n|sch|public",
+        "n|col|public.campaign_recipients.customer_message_id",
+        "n|col|public.customer_messages.id",
+        "e|uniqueness|public.customer_messages.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "campaigns"
+      ],
+      "writes": [
+        "s|fk|public.campaigns.campaigns_template_id_fkey",
+        "n|fk|public.campaigns.campaigns_template_id_fkey",
+        "e|fk|public.campaigns.campaigns_template_id_fkey",
+        "n|con|public.campaigns.campaigns_template_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.campaigns",
+        "n|sch|public",
+        "n|tbl|public.message_templates",
+        "n|sch|public",
+        "n|col|public.campaigns.template_id",
+        "n|col|public.message_templates.id",
+        "e|uniqueness|public.message_templates.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "campaigns"
+      ],
+      "writes": [
+        "s|fk|public.campaigns.campaigns_created_by_fkey",
+        "n|fk|public.campaigns.campaigns_created_by_fkey",
+        "e|fk|public.campaigns.campaigns_created_by_fkey",
+        "n|con|public.campaigns.campaigns_created_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.campaigns",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.campaigns.created_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "coupon_codes"
+      ],
+      "writes": [
+        "s|fk|public.coupon_codes.coupon_codes_coupon_id_fkey",
+        "n|fk|public.coupon_codes.coupon_codes_coupon_id_fkey",
+        "e|fk|public.coupon_codes.coupon_codes_coupon_id_fkey",
+        "n|con|public.coupon_codes.coupon_codes_coupon_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.coupon_codes",
+        "n|sch|public",
+        "n|tbl|public.coupons",
+        "n|sch|public",
+        "n|col|public.coupon_codes.coupon_id",
+        "n|col|public.coupons.id",
+        "e|uniqueness|public.coupons.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "coupon_codes"
+      ],
+      "writes": [
+        "s|fk|public.coupon_codes.coupon_codes_customer_id_fkey",
+        "n|fk|public.coupon_codes.coupon_codes_customer_id_fkey",
+        "e|fk|public.coupon_codes.coupon_codes_customer_id_fkey",
+        "n|con|public.coupon_codes.coupon_codes_customer_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.coupon_codes",
+        "n|sch|public",
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.coupon_codes.customer_id",
+        "n|col|public.customers.id",
+        "e|uniqueness|public.customers.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "coupon_codes"
+      ],
+      "writes": [
+        "s|fk|public.coupon_codes.coupon_codes_campaign_id_fkey",
+        "n|fk|public.coupon_codes.coupon_codes_campaign_id_fkey",
+        "e|fk|public.coupon_codes.coupon_codes_campaign_id_fkey",
+        "n|con|public.coupon_codes.coupon_codes_campaign_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.coupon_codes",
+        "n|sch|public",
+        "n|tbl|public.campaigns",
+        "n|sch|public",
+        "n|col|public.coupon_codes.campaign_id",
+        "n|col|public.campaigns.id",
+        "e|uniqueness|public.campaigns.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "coupon_redemptions"
+      ],
+      "writes": [
+        "s|fk|public.coupon_redemptions.coupon_redemptions_coupon_id_fkey",
+        "n|fk|public.coupon_redemptions.coupon_redemptions_coupon_id_fkey",
+        "e|fk|public.coupon_redemptions.coupon_redemptions_coupon_id_fkey",
+        "n|con|public.coupon_redemptions.coupon_redemptions_coupon_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.coupon_redemptions",
+        "n|sch|public",
+        "n|tbl|public.coupons",
+        "n|sch|public",
+        "n|col|public.coupon_redemptions.coupon_id",
+        "n|col|public.coupons.id",
+        "e|uniqueness|public.coupons.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "coupon_redemptions"
+      ],
+      "writes": [
+        "s|fk|public.coupon_redemptions.coupon_redemptions_sale_id_fkey",
+        "n|fk|public.coupon_redemptions.coupon_redemptions_sale_id_fkey",
+        "e|fk|public.coupon_redemptions.coupon_redemptions_sale_id_fkey",
+        "n|con|public.coupon_redemptions.coupon_redemptions_sale_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.coupon_redemptions",
+        "n|sch|public",
+        "n|tbl|public.sales",
+        "n|sch|public",
+        "n|col|public.coupon_redemptions.sale_id",
+        "n|col|public.sales.id",
+        "e|uniqueness|public.sales.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "coupon_redemptions"
+      ],
+      "writes": [
+        "s|fk|public.coupon_redemptions.coupon_redemptions_customer_id_fkey",
+        "n|fk|public.coupon_redemptions.coupon_redemptions_customer_id_fkey",
+        "e|fk|public.coupon_redemptions.coupon_redemptions_customer_id_fkey",
+        "n|con|public.coupon_redemptions.coupon_redemptions_customer_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.coupon_redemptions",
+        "n|sch|public",
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.coupon_redemptions.customer_id",
+        "n|col|public.customers.id",
+        "e|uniqueness|public.customers.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "coupon_redemptions"
+      ],
+      "writes": [
+        "s|fk|public.coupon_redemptions.coupon_redemptions_location_id_fkey",
+        "n|fk|public.coupon_redemptions.coupon_redemptions_location_id_fkey",
+        "e|fk|public.coupon_redemptions.coupon_redemptions_location_id_fkey",
+        "n|con|public.coupon_redemptions.coupon_redemptions_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.coupon_redemptions",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.coupon_redemptions.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "coupons"
+      ],
+      "writes": [
+        "s|fk|public.coupons.coupons_created_by_fkey",
+        "n|fk|public.coupons.coupons_created_by_fkey",
+        "e|fk|public.coupons.coupons_created_by_fkey",
+        "n|con|public.coupons.coupons_created_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.coupons",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.coupons.created_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_messages"
+      ],
+      "writes": [
+        "s|fk|public.customer_messages.customer_messages_customer_id_fkey",
+        "n|fk|public.customer_messages.customer_messages_customer_id_fkey",
+        "e|fk|public.customer_messages.customer_messages_customer_id_fkey",
+        "n|con|public.customer_messages.customer_messages_customer_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_messages",
+        "n|sch|public",
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.customer_messages.customer_id",
+        "n|col|public.customers.id",
+        "e|uniqueness|public.customers.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_messages"
+      ],
+      "writes": [
+        "s|fk|public.customer_messages.customer_messages_campaign_id_fkey",
+        "n|fk|public.customer_messages.customer_messages_campaign_id_fkey",
+        "e|fk|public.customer_messages.customer_messages_campaign_id_fkey",
+        "n|con|public.customer_messages.customer_messages_campaign_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_messages",
+        "n|sch|public",
+        "n|tbl|public.campaigns",
+        "n|sch|public",
+        "n|col|public.customer_messages.campaign_id",
+        "n|col|public.campaigns.id",
+        "e|uniqueness|public.campaigns.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_messages"
+      ],
+      "writes": [
+        "s|fk|public.customer_messages.customer_messages_template_id_fkey",
+        "n|fk|public.customer_messages.customer_messages_template_id_fkey",
+        "e|fk|public.customer_messages.customer_messages_template_id_fkey",
+        "n|con|public.customer_messages.customer_messages_template_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_messages",
+        "n|sch|public",
+        "n|tbl|public.message_templates",
+        "n|sch|public",
+        "n|col|public.customer_messages.template_id",
+        "n|col|public.message_templates.id",
+        "e|uniqueness|public.message_templates.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_messages"
+      ],
+      "writes": [
+        "s|fk|public.customer_messages.customer_messages_sent_by_fkey",
+        "n|fk|public.customer_messages.customer_messages_sent_by_fkey",
+        "e|fk|public.customer_messages.customer_messages_sent_by_fkey",
+        "n|con|public.customer_messages.customer_messages_sent_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_messages",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.customer_messages.sent_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_segments"
+      ],
+      "writes": [
+        "s|fk|public.customer_segments.customer_segments_created_by_fkey",
+        "n|fk|public.customer_segments.customer_segments_created_by_fkey",
+        "e|fk|public.customer_segments.customer_segments_created_by_fkey",
+        "n|con|public.customer_segments.customer_segments_created_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_segments",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.customer_segments.created_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "marketing_automations"
+      ],
+      "writes": [
+        "s|fk|public.marketing_automations.marketing_automations_template_id_fkey",
+        "n|fk|public.marketing_automations.marketing_automations_template_id_fkey",
+        "e|fk|public.marketing_automations.marketing_automations_template_id_fkey",
+        "n|con|public.marketing_automations.marketing_automations_template_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.marketing_automations",
+        "n|sch|public",
+        "n|tbl|public.message_templates",
+        "n|sch|public",
+        "n|col|public.marketing_automations.template_id",
+        "n|col|public.message_templates.id",
+        "e|uniqueness|public.message_templates.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "marketing_automations"
+      ],
+      "writes": [
+        "s|fk|public.marketing_automations.marketing_automations_segment_id_fkey",
+        "n|fk|public.marketing_automations.marketing_automations_segment_id_fkey",
+        "e|fk|public.marketing_automations.marketing_automations_segment_id_fkey",
+        "n|con|public.marketing_automations.marketing_automations_segment_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.marketing_automations",
+        "n|sch|public",
+        "n|tbl|public.customer_segments",
+        "n|sch|public",
+        "n|col|public.marketing_automations.segment_id",
+        "n|col|public.customer_segments.id",
+        "e|uniqueness|public.customer_segments.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "marketing_automations"
+      ],
+      "writes": [
+        "s|fk|public.marketing_automations.marketing_automations_campaign_id_fkey",
+        "n|fk|public.marketing_automations.marketing_automations_campaign_id_fkey",
+        "e|fk|public.marketing_automations.marketing_automations_campaign_id_fkey",
+        "n|con|public.marketing_automations.marketing_automations_campaign_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.marketing_automations",
+        "n|sch|public",
+        "n|tbl|public.campaigns",
+        "n|sch|public",
+        "n|col|public.marketing_automations.campaign_id",
+        "n|col|public.campaigns.id",
+        "e|uniqueness|public.campaigns.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "marketing_automations"
+      ],
+      "writes": [
+        "s|fk|public.marketing_automations.marketing_automations_coupon_id_fkey",
+        "n|fk|public.marketing_automations.marketing_automations_coupon_id_fkey",
+        "e|fk|public.marketing_automations.marketing_automations_coupon_id_fkey",
+        "n|con|public.marketing_automations.marketing_automations_coupon_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.marketing_automations",
+        "n|sch|public",
+        "n|tbl|public.coupons",
+        "n|sch|public",
+        "n|col|public.marketing_automations.coupon_id",
+        "n|col|public.coupons.id",
+        "e|uniqueness|public.coupons.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "message_templates"
+      ],
+      "writes": [
+        "s|fk|public.message_templates.message_templates_created_by_fkey",
+        "n|fk|public.message_templates.message_templates_created_by_fkey",
+        "e|fk|public.message_templates.message_templates_created_by_fkey",
+        "n|con|public.message_templates.message_templates_created_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.message_templates",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.message_templates.created_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_groups"
+      ],
+      "writes": [
+        "s|ck|public.customer_groups.customer_groups_colour_check",
+        "n|ck|public.customer_groups.customer_groups_colour_check",
+        "e|ck|public.customer_groups.customer_groups_colour_check",
+        "n|con|public.customer_groups.customer_groups_colour_check"
+      ],
+      "reads": [
+        "n|tbl|public.customer_groups",
+        "n|sch|public",
+        "n|col|public.customer_groups.colour"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "customers"
+      ],
+      "writes": [
+        "s|ck|public.customers.customers_sms_consent_check",
+        "n|ck|public.customers.customers_sms_consent_check",
+        "e|ck|public.customers.customers_sms_consent_check",
+        "n|con|public.customers.customers_sms_consent_check"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.customers.sms_consent"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "customers"
+      ],
+      "writes": [
+        "s|ck|public.customers.customers_email_consent_check",
+        "n|ck|public.customers.customers_email_consent_check",
+        "e|ck|public.customers.customers_email_consent_check",
+        "n|con|public.customers.customers_email_consent_check"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.customers.email_consent"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "customers"
+      ],
+      "writes": [
+        "s|ck|public.customers.customers_birthday_check",
+        "n|ck|public.customers.customers_birthday_check",
+        "e|ck|public.customers.customers_birthday_check",
+        "n|con|public.customers.customers_birthday_check"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.customers.birthday_month",
+        "n|col|public.customers.birthday_day",
+        "n|col|public.customers.birth_year"
+      ]
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "audit_logs"
+      ],
+      "writes": [
+        "s|ck|public.audit_logs.audit_logs_resource_check"
+      ],
+      "reads": [
+        "n|tbl|public.audit_logs",
+        "n|sch|public",
+        "n|col|public.audit_logs.resource",
+        "e|col|public.audit_logs.resource"
+      ],
+      "sqlHash": "ac039dd9d1abf615"
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "notifications"
+      ],
+      "writes": [
+        "s|ck|public.notifications.notifications_type_check"
+      ],
+      "reads": [
+        "n|tbl|public.notifications",
+        "n|sch|public",
+        "n|col|public.notifications.type",
+        "e|col|public.notifications.type"
+      ],
+      "sqlHash": "fb39e203179b5bc0"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "customer_branch_stats",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "customer_consent_events",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "campaign_recipients",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "campaigns",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "coupon_codes",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "coupon_redemptions",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "coupons",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "customer_messages",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "customer_segments",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "marketing_automations",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "message_templates",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "email_deliveries",
+        "name": "customer_message_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "settings",
+        "name": "marketing",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sms_deliveries",
+        "name": "customer_message_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_branch_stats",
+        "name": "customer_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_branch_stats",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_branch_stats",
+        "name": "sales_count",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "0",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_branch_stats",
+        "name": "sales_total",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'0'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_branch_stats",
+        "name": "returns_total",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'0'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_branch_stats",
+        "name": "first_sale_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_branch_stats",
+        "name": "last_sale_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "customer_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "channel",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "from_state",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "to_state",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "source",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "note",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "by_user_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_groups",
+        "name": "colour",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "sms_consent",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'not_asked'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "sms_consent_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "email_consent",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'not_asked'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "email_consent_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "birthday_month",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "birthday_day",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "birth_year",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "language",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "loyalty_lifetime_points",
+        "type": "bigint",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "0",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "campaign_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "customer_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "channel",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "to",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'pending'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "skip_reason",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "customer_message_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "queued_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "kind",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'one_off'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "name",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "channels",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 1,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "template_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "content_snapshot",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "audience",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'draft'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "scheduled_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "started_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "finished_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "paused_reason",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "created_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "counts",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_codes",
+        "name": "code",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_codes",
+        "name": "coupon_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_codes",
+        "name": "customer_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_codes",
+        "name": "campaign_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_codes",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "coupon_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "code",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "sale_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "customer_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "amount",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "released_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "release_reason",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "code",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "name",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "type",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "value",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "min_spend",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'0'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "max_discount",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "starts_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "ends_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "total_limit",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "per_customer_limit",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "eligibility",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'{\"everyone\":true}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "is_active",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "true",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "created_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "customer_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "channel",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "kind",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "event",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "campaign_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "template_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "to",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "body_or_subject",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "segments",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'queued'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "error",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "sent_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_segments",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_segments",
+        "name": "name",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_segments",
+        "name": "rules",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_segments",
+        "name": "created_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_segments",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_segments",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "key",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "is_enabled",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "false",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "channels",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 1,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "template_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "options",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "segment_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "campaign_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "coupon_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "message_templates",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "message_templates",
+        "name": "kind",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "message_templates",
+        "name": "event",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "message_templates",
+        "name": "name",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "message_templates",
+        "name": "content",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "message_templates",
+        "name": "is_active",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "true",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "message_templates",
+        "name": "created_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "message_templates",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "message_templates",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_branch_stats",
+        "name": "customer_branch_stats_location_id_last_sale_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "last_sale_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_branch_stats",
+        "name": "customer_branch_stats_location_id_sales_total_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "sales_total",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "customer_consent_events_customer_id_at_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "customer_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          },
+          {
+            "value": "id",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "customers_loyalty_lifetime_points_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "loyalty_lifetime_points",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "customers_birthday_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "birthday_month",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "birthday_day",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"birthday_month\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "campaign_recipients_campaign_id_status_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "campaign_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "campaign_recipients_customer_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "customer_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "campaign_recipients_customer_message_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "customer_message_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"customer_message_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "campaigns_status_scheduled_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "scheduled_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "campaigns_kind_created_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "kind",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_codes",
+        "name": "coupon_codes_coupon_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "coupon_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_codes",
+        "name": "coupon_codes_customer_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "customer_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"customer_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_codes",
+        "name": "coupon_codes_campaign_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "campaign_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"campaign_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "coupon_redemptions_sale_id_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "sale_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "coupon_redemptions_coupon_id_customer_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "coupon_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "customer_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"released_at\" is null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "coupon_redemptions_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "coupon_redemptions_customer_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "customer_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"customer_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "coupons_code_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "code",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"code\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "coupons_is_active_created_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "is_active",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "customer_messages_customer_id_created_at_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "customer_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          },
+          {
+            "value": "id",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "customer_messages_campaign_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "campaign_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"campaign_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "customer_messages_created_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_segments",
+        "name": "customer_segments_created_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "message_templates",
+        "name": "message_templates_event_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "event",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"event\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "message_templates",
+        "name": "message_templates_kind_created_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "kind",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_branch_stats",
+        "name": "customer_branch_stats_customer_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "customer_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "CASCADE",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_branch_stats",
+        "name": "customer_branch_stats_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "CASCADE",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "customer_consent_events_customer_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "customer_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "customer_consent_events_by_user_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "by_user_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "campaign_recipients_campaign_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "campaign_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "campaigns",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "campaign_recipients_customer_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "customer_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "campaign_recipients_customer_message_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "customer_message_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customer_messages",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "SET NULL",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "campaigns_template_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "template_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "message_templates",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "SET NULL",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "campaigns_created_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "created_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_codes",
+        "name": "coupon_codes_coupon_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "coupon_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "coupons",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_codes",
+        "name": "coupon_codes_customer_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "customer_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_codes",
+        "name": "coupon_codes_campaign_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "campaign_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "campaigns",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "coupon_redemptions_coupon_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "coupon_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "coupons",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "coupon_redemptions_sale_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "sale_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sales",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "coupon_redemptions_customer_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "customer_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "coupon_redemptions_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "coupons_created_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "created_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "customer_messages_customer_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "customer_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "customer_messages_campaign_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "campaign_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "campaigns",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "customer_messages_template_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "template_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "message_templates",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "SET NULL",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "customer_messages_sent_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "sent_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_segments",
+        "name": "customer_segments_created_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "created_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "marketing_automations_template_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "template_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "message_templates",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "SET NULL",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "marketing_automations_segment_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "segment_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customer_segments",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "SET NULL",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "marketing_automations_campaign_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "campaign_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "campaigns",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "marketing_automations_coupon_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "coupon_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "coupons",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "SET NULL",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "message_templates",
+        "name": "message_templates_created_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "created_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_branch_stats",
+        "name": "customer_branch_stats_pkey",
+        "columns": [
+          "customer_id",
+          "location_id"
+        ],
+        "nameExplicit": true,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "campaign_recipients_pkey",
+        "columns": [
+          "campaign_id",
+          "customer_id",
+          "channel"
+        ],
+        "nameExplicit": true,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "customer_consent_events_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "campaigns_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_codes",
+        "name": "coupon_codes_pkey",
+        "columns": [
+          "code"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "coupon_redemptions_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "coupons_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "customer_messages_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_segments",
+        "name": "customer_segments_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "marketing_automations_pkey",
+        "columns": [
+          "key"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "message_templates",
+        "name": "message_templates_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_branch_stats",
+        "name": "customer_branch_stats_amounts_check",
+        "value": "\"sales_count\" >= 0 and \"sales_total\" >= 0 and \"returns_total\" >= 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "customer_consent_events_channel_check",
+        "value": "\"channel\" in ('sms', 'email')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "customer_consent_events_from_state_check",
+        "value": "\"from_state\" in ('not_asked', 'subscribed', 'unsubscribed', 'invalid')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "customer_consent_events_to_state_check",
+        "value": "\"to_state\" in ('not_asked', 'subscribed', 'unsubscribed', 'invalid')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_consent_events",
+        "name": "customer_consent_events_source_check",
+        "value": "\"source\" in ('in_store', 'pos', 'import', 'unsubscribe_link', 'carrier_stop', 'system')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_groups",
+        "name": "customer_groups_colour_check",
+        "value": "\"colour\" in ('slate', 'red', 'amber', 'green', 'teal', 'blue', 'violet', 'pink')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "customers_sms_consent_check",
+        "value": "\"sms_consent\" in ('not_asked', 'subscribed', 'unsubscribed', 'invalid')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "customers_email_consent_check",
+        "value": "\"email_consent\" in ('not_asked', 'subscribed', 'unsubscribed', 'invalid')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "customers_birthday_check",
+        "value": "(\"birthday_month\" is null) = (\"birthday_day\" is null)\n        and (\"birth_year\" is null or \"birthday_month\" is not null)\n        and (\"birthday_month\" is null or \"birthday_month\" between 1 and 12)\n        and (\"birthday_day\" is null or \"birthday_day\" between 1 and case when \"birthday_month\" = 2 then 29 when \"birthday_month\" in (4, 6, 9, 11) then 30 else 31 end)\n        and (\"birth_year\" is null or \"birth_year\" between 1900 and 2100)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "campaign_recipients_channel_check",
+        "value": "\"channel\" in ('sms', 'email')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "campaign_recipients_status_check",
+        "value": "\"status\" in ('pending', 'queued', 'skipped', 'sent', 'delivered', 'failed')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "campaign_recipients_skip_reason_check",
+        "value": "\"skip_reason\" in ('no_consent', 'no_address', 'invalid', 'frequency', 'unsubscribed', 'daily_cap')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaign_recipients",
+        "name": "campaign_recipients_skipped_check",
+        "value": "(\"status\" = 'skipped') = (\"skip_reason\" is not null)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "campaigns_kind_check",
+        "value": "\"kind\" in ('one_off', 'automation')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "campaigns_status_check",
+        "value": "\"status\" in ('draft', 'scheduled', 'sending', 'paused', 'sent', 'cancelled')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "campaigns",
+        "name": "campaigns_channels_check",
+        "value": "\"channels\" <@ array['sms', 'email']::text[]",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "coupon_redemptions_amount_check",
+        "value": "\"amount\" >= 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "coupon_redemptions_release_reason_check",
+        "value": "\"release_reason\" in ('void', 'return')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupon_redemptions",
+        "name": "coupon_redemptions_released_check",
+        "value": "(\"released_at\" is null) = (\"release_reason\" is null)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "coupons_type_check",
+        "value": "\"type\" in ('percent', 'amount')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "coupons_value_check",
+        "value": "\"value\" > 0 and (\"type\" <> 'percent' or \"value\" <= 100)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "coupons_amounts_check",
+        "value": "\"min_spend\" >= 0 and (\"max_discount\" is null or \"max_discount\" >= 0)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "coupons_limits_check",
+        "value": "(\"total_limit\" is null or \"total_limit\" >= 1) and (\"per_customer_limit\" is null or \"per_customer_limit\" >= 1)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "coupons_dates_check",
+        "value": "\"starts_at\" is null or \"ends_at\" is null or \"ends_at\" > \"starts_at\"",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "customer_messages_channel_check",
+        "value": "\"channel\" in ('sms', 'email')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "customer_messages_kind_check",
+        "value": "\"kind\" in ('automatic', 'promotional', 'service')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "customer_messages_status_check",
+        "value": "\"status\" in ('queued', 'sent', 'delivered', 'failed', 'cancelled')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_messages",
+        "name": "customer_messages_segments_check",
+        "value": "\"segments\" is null or \"segments\" >= 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "marketing_automations_key_check",
+        "value": "\"key\" in ('birthday', 'win_back', 'first_purchase', 'tier_up')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "marketing_automations",
+        "name": "marketing_automations_channels_check",
+        "value": "\"channels\" <@ array['sms', 'email']::text[]",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "message_templates",
+        "name": "message_templates_kind_check",
+        "value": "\"kind\" in ('automatic', 'promotional')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "message_templates",
+        "name": "message_templates_event_check",
+        "value": "(\"kind\" = 'automatic') = (\"event\" is not null)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"audit_logs\",\"audit_logs_resource_check\"]",
+      "set": {
+        "value": "\"resource\" in ('user', 'role', 'settings', 'session', 'location', 'register', 'unit', 'media', 'notification', 'product', 'category', 'sale', 'purchase', 'customer', 'supplier', 'inventory', 'transfer', 'payment', 'refund', 'expense', 'journal', 'account', 'fiscalPeriod', 'report', 'brand', 'taxRate', 'taxGroup', 'customerGroup', 'storeCredit', 'saleReturn', 'registerSession', 'loyalty', 'giftCard', 'customerReceipt', 'fundTransfer', 'openingBalance', 'openingDue', 'invoiceTemplate', 'fixedAsset', 'ownerMoney', 'loan', 'taxSettlement', 'campaign', 'messageTemplate', 'segment', 'automation', 'coupon')"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"notifications\",\"notifications_type_check\"]",
+      "set": {
+        "value": "\"type\" in ('low_stock', 'purchase_due', 'bill_due', 'customer_due', 'register_left_open', 'oversold', 'sync_needs_review', 'cron_stale', 'system', 'store_credit_expiring', 'recurring_expense', 'out_of_stock', 'batch_expiring', 'payment_received')"
+      }
+    }
+  ]
+}

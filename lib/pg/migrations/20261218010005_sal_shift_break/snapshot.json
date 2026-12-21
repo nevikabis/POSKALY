@@ -1,0 +1,78 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "9679e038-8bd0-40c8-8971-a09b3b93778a",
+  "prevIds": [
+    "0851ac5b-9ec7-4250-bda3-a47f995d5da3"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "hr_shifts",
+        "break_starts_at"
+      ],
+      "writes": [
+        "s|col|public.hr_shifts.break_starts_at",
+        "n|col|public.hr_shifts.break_starts_at",
+        "e|col|public.hr_shifts.break_starts_at"
+      ],
+      "reads": [
+        "n|tbl|public.hr_shifts",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "hr_shifts"
+      ],
+      "writes": [
+        "s|ck|public.hr_shifts.hr_shifts_break_starts_at_check",
+        "n|ck|public.hr_shifts.hr_shifts_break_starts_at_check",
+        "e|ck|public.hr_shifts.hr_shifts_break_starts_at_check",
+        "n|con|public.hr_shifts.hr_shifts_break_starts_at_check"
+      ],
+      "reads": [
+        "n|tbl|public.hr_shifts",
+        "n|sch|public",
+        "n|col|public.hr_shifts.break_starts_at",
+        "n|col|public.hr_shifts.starts_at",
+        "n|col|public.hr_shifts.ends_at"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "hr_shifts",
+        "name": "break_starts_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "hr_shifts",
+        "name": "hr_shifts_break_starts_at_check",
+        "value": "\"break_starts_at\" is null or (\"break_starts_at\" >= \"starts_at\" and \"break_starts_at\" < \"ends_at\")",
+        "entityType": "checks"
+      }
+    }
+  ]
+}

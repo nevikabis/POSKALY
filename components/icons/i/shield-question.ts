@@ -1,0 +1,4 @@
+/** ShieldQuestion: Tabler's IconShieldQuestion (MIT), written by tooling/codemods/tabler-icons.mjs from manifest.json. Outline only: Tabler has no solid twin. */
+import { icon } from "../create-icon";
+
+export const ShieldQuestion = /*#__PURE__*/ icon("shield-question", ["M15.065 19.732c-.95 .557 -1.98 .986 -3.065 1.268a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3c.51 1.738 .617 3.55 .333 5.303", "M19 22v.01", "M19 19a2.003 2.003 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483"], null, "ShieldQuestion");

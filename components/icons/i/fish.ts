@@ -1,0 +1,4 @@
+/** Fish: Tabler's IconFish (MIT), written by tooling/codemods/tabler-icons.mjs from manifest.json. Outline only: Tabler has no solid twin. */
+import { icon } from "../create-icon";
+
+export const Fish = /*#__PURE__*/ icon("fish", ["M16.69 7.44a6.973 6.973 0 0 0 -1.69 4.56c0 1.747 .64 3.345 1.699 4.571", "M2 9.504c7.715 8.647 14.75 10.265 20 2.498c-5.25 -7.761 -12.285 -6.142 -20 2.504", "M18 11v.01", "M11.5 10.5c-.667 1 -.667 2 0 3"], null, "Fish");

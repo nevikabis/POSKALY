@@ -1,0 +1,65 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: posify-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-posify}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD is required}
+      POSTGRES_DB: ${POSTGRES_DB:-posify}
+    volumes:
+      - posify_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-posify} -d ${POSTGRES_DB:-posify}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - posify_net
+
+  posify:
+    image: ${POSIFY_IMAGE:?POSIFY_IMAGE is required (e.g. ghcr.io/user/repo:main)}
+    container_name: posify-app
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      HOSTNAME: "0.0.0.0"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - posify_next_cache:/app/.next/cache
+    networks:
+      - posify_net
+
+  caddy:
+    image: caddy:2-alpine
+    container_name: posify-caddy
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      APP_DOMAIN: ${APP_DOMAIN:?APP_DOMAIN is required (e.g. pos.example.duckdns.org)}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - posify
+    networks:
+      - posify_net
+
+volumes:
+  posify_pg_data:
+  posify_next_cache:
+  caddy_data:
+  caddy_config:
+
+networks:
+  posify_net:
+    driver: bridge

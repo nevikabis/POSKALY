@@ -1,0 +1,2 @@
+ALTER TABLE "sale_lines" ADD COLUMN "provider_employee_id" varchar(24);--> statement-breakpoint
+CREATE INDEX "sale_lines_provider_idx" ON "sale_lines" ("provider_employee_id") WHERE "provider_employee_id" is not null;

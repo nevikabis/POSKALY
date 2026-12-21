@@ -1,0 +1,2 @@
+ALTER TABLE "products" ADD COLUMN "expiry_alert_days" integer;--> statement-breakpoint
+ALTER TABLE "products" ADD CONSTRAINT "products_expiry_alert_days_check" CHECK ("expiry_alert_days" is null or "expiry_alert_days" between 1 and 3650);

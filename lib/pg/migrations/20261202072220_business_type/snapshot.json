@@ -1,0 +1,81 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "28a90170-d25b-4f35-9f74-b28f1a47e1f2",
+  "prevIds": [
+    "19315628-c03a-4e6e-b8a4-aa147ec7007f"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "settings",
+        "business_type"
+      ],
+      "writes": [
+        "s|col|public.settings.business_type",
+        "n|col|public.settings.business_type",
+        "e|col|public.settings.business_type"
+      ],
+      "reads": [
+        "n|tbl|public.settings",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "settings",
+        "business_type_locked_at"
+      ],
+      "writes": [
+        "s|col|public.settings.business_type_locked_at",
+        "n|col|public.settings.business_type_locked_at",
+        "e|col|public.settings.business_type_locked_at"
+      ],
+      "reads": [
+        "n|tbl|public.settings",
+        "n|sch|public"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "settings",
+        "name": "business_type",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "settings",
+        "name": "business_type_locked_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    }
+  ]
+}

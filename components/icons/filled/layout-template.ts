@@ -1,0 +1,4 @@
+/** LayoutTemplate: Tabler's IconTemplate and IconTemplateFilled (MIT), written by tooling/codemods/tabler-icons.mjs from manifest.json. Outline, or the solid twin when drawn `filled`. */
+import { icon } from "../create-icon";
+
+export const LayoutTemplate = /*#__PURE__*/ icon("template", ["M4 5a1 1 0 0 1 1 -1h14a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-14a1 1 0 0 1 -1 -1l0 -2", "M4 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6", "M14 12l6 0", "M14 16l6 0", "M14 20l6 0"], ["M19 3a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-2a2 2 0 0 1 2 -2z", "M9 11a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-4a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2z", "M20 11a1 1 0 0 1 0 2h-6a1 1 0 0 1 0 -2z", "M20 15a1 1 0 0 1 0 2h-6a1 1 0 0 1 0 -2z", "M20 19a1 1 0 0 1 0 2h-6a1 1 0 0 1 0 -2z"], "LayoutTemplate");

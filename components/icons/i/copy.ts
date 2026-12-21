@@ -1,0 +1,4 @@
+/** Copy: Tabler's IconCopy and IconCopyFilled (MIT), written by tooling/codemods/tabler-icons.mjs from manifest.json. Outline only (`filled` is ignored); a screen that draws it filled imports ../filled/copy. */
+import { icon } from "../create-icon";
+
+export const Copy = /*#__PURE__*/ icon("copy", ["M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666", "M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1"], null, "Copy");

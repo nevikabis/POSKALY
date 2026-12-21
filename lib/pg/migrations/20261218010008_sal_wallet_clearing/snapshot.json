@@ -1,0 +1,63 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "6a1ae998-55b6-4aba-b418-e07a2932f36a",
+  "prevIds": [
+    "bc7e3508-1ebc-40fc-bd8c-47aa1f4cfccb"
+  ],
+  "footprints": [
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "journal_lines"
+      ],
+      "writes": [
+        "s|ck|public.journal_lines.journal_lines_system_key_check"
+      ],
+      "reads": [
+        "n|tbl|public.journal_lines",
+        "n|sch|public",
+        "n|col|public.journal_lines.system_key",
+        "e|col|public.journal_lines.system_key"
+      ],
+      "sqlHash": "9fdb8fb0c19846fb"
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "ledger_accounts"
+      ],
+      "writes": [
+        "s|ck|public.ledger_accounts.ledger_accounts_system_key_check"
+      ],
+      "reads": [
+        "n|tbl|public.ledger_accounts",
+        "n|sch|public",
+        "n|col|public.ledger_accounts.system_key",
+        "e|col|public.ledger_accounts.system_key"
+      ],
+      "sqlHash": "2701ba3b5bcbcad9"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"journal_lines\",\"journal_lines_system_key_check\"]",
+      "set": {
+        "value": "\"system_key\" is null or \"system_key\" in ('cash_on_hand', 'cash_in_transit', 'bank', 'bkash_clearing', 'nagad_clearing', 'rocket_clearing', 'accounts_receivable', 'installment_receivable', 'supplier_scheme_receivable', 'inventory', 'input_tax_receivable', 'supplier_advances', 'employee_advances', 'inter_branch', 'fixed_assets', 'accumulated_depreciation', 'accounts_payable', 'goods_received_not_billed', 'output_tax_payable', 'withholding_tax_payable', 'store_credit_payable', 'gift_card_liability', 'loyalty_liability', 'customer_advances', 'installment_deposits', 'loans_payable', 'salaries_payable', 'payroll_liabilities', 'income_tax_payable', 'provident_fund_payable', 'gratuity_provision', 'owner_equity', 'opening_balance_equity', 'retained_earnings', 'owner_drawings', 'sales_revenue', 'sales_returns', 'discounts_given', 'installment_fee_income', 'other_income', 'supplier_scheme_income', 'gift_card_breakage', 'asset_disposal', 'cost_of_goods', 'catering_food_cost', 'inventory_adjustment', 'purchase_price_variance', 'operating_expense', 'loyalty_expense', 'goodwill_expense', 'gift_card_giveaway', 'bank_charges', 'depreciation_expense', 'bad_debts', 'register_over_short', 'rounding_difference', 'interest_expense', 'member_deposit_liability', 'member_deposits_kept', 'deposits_kept', 'repairs_maintenance', 'guest_deposit_liability', 'ota_receivable', 'agent_commission_payable', 'agent_commission_expense', 'tips_payable', 'service_charge_income')"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"ledger_accounts\",\"ledger_accounts_system_key_check\"]",
+      "set": {
+        "value": "\"system_key\" is null or \"system_key\" in ('cash_on_hand', 'cash_in_transit', 'bank', 'bkash_clearing', 'nagad_clearing', 'rocket_clearing', 'accounts_receivable', 'installment_receivable', 'supplier_scheme_receivable', 'inventory', 'input_tax_receivable', 'supplier_advances', 'employee_advances', 'inter_branch', 'fixed_assets', 'accumulated_depreciation', 'accounts_payable', 'goods_received_not_billed', 'output_tax_payable', 'withholding_tax_payable', 'store_credit_payable', 'gift_card_liability', 'loyalty_liability', 'customer_advances', 'installment_deposits', 'loans_payable', 'salaries_payable', 'payroll_liabilities', 'income_tax_payable', 'provident_fund_payable', 'gratuity_provision', 'owner_equity', 'opening_balance_equity', 'retained_earnings', 'owner_drawings', 'sales_revenue', 'sales_returns', 'discounts_given', 'installment_fee_income', 'other_income', 'supplier_scheme_income', 'gift_card_breakage', 'asset_disposal', 'cost_of_goods', 'catering_food_cost', 'inventory_adjustment', 'purchase_price_variance', 'operating_expense', 'loyalty_expense', 'goodwill_expense', 'gift_card_giveaway', 'bank_charges', 'depreciation_expense', 'bad_debts', 'register_over_short', 'rounding_difference', 'interest_expense', 'member_deposit_liability', 'member_deposits_kept', 'deposits_kept', 'repairs_maintenance', 'guest_deposit_liability', 'ota_receivable', 'agent_commission_payable', 'agent_commission_expense', 'tips_payable', 'service_charge_income')"
+      }
+    }
+  ]
+}

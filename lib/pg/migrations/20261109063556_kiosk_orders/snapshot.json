@@ -1,0 +1,2439 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "f7a3b6d9-6b3a-4e3a-bdcb-f8d6932d8677",
+  "prevIds": [
+    "fbea7846-66fb-4946-bb17-70be6d0fde37"
+  ],
+  "footprints": [
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "kiosk_order_lines"
+      ],
+      "writes": [
+        "s|tbl|public.kiosk_order_lines",
+        "n|tbl|public.kiosk_order_lines",
+        "e|tbl|public.kiosk_order_lines",
+        "n|rel|public.kiosk_order_lines",
+        "n|type|public.kiosk_order_lines",
+        "n|rel|public.kiosk_order_lines_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "kiosk_orders"
+      ],
+      "writes": [
+        "s|tbl|public.kiosk_orders",
+        "n|tbl|public.kiosk_orders",
+        "e|tbl|public.kiosk_orders",
+        "n|rel|public.kiosk_orders",
+        "n|type|public.kiosk_orders",
+        "n|rel|public.kiosk_orders_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "kiosks"
+      ],
+      "writes": [
+        "s|tbl|public.kiosks",
+        "n|tbl|public.kiosks",
+        "e|tbl|public.kiosks",
+        "n|rel|public.kiosks",
+        "n|type|public.kiosks",
+        "n|rel|public.kiosks_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "products",
+        "hide_on_kiosk"
+      ],
+      "writes": [
+        "s|col|public.products.hide_on_kiosk",
+        "n|col|public.products.hide_on_kiosk",
+        "e|col|public.products.hide_on_kiosk"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "sales",
+        "kiosk_order_id"
+      ],
+      "writes": [
+        "s|col|public.sales.kiosk_order_id",
+        "n|col|public.sales.kiosk_order_id",
+        "e|col|public.sales.kiosk_order_id"
+      ],
+      "reads": [
+        "n|tbl|public.sales",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "kiosk_order_lines",
+        "kiosk_order_lines_order_position_key"
+      ],
+      "writes": [
+        "s|idx|public.kiosk_order_lines_order_position_key",
+        "n|idx|public.kiosk_order_lines_order_position_key",
+        "e|idx|public.kiosk_order_lines_order_position_key",
+        "n|rel|public.kiosk_order_lines_order_position_key"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_order_lines",
+        "n|sch|public",
+        "n|col|public.kiosk_order_lines.order_id",
+        "n|col|public.kiosk_order_lines.position"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "kiosk_order_lines",
+        "kiosk_order_lines_product_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.kiosk_order_lines_product_id_idx",
+        "n|idx|public.kiosk_order_lines_product_id_idx",
+        "e|idx|public.kiosk_order_lines_product_id_idx",
+        "n|rel|public.kiosk_order_lines_product_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_order_lines",
+        "n|sch|public",
+        "n|col|public.kiosk_order_lines.product_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "kiosk_order_lines",
+        "kiosk_order_lines_variant_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.kiosk_order_lines_variant_id_idx",
+        "n|idx|public.kiosk_order_lines_variant_id_idx",
+        "e|idx|public.kiosk_order_lines_variant_id_idx",
+        "n|rel|public.kiosk_order_lines_variant_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_order_lines",
+        "n|sch|public",
+        "n|col|public.kiosk_order_lines.variant_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "kiosk_orders",
+        "kiosk_orders_number_key"
+      ],
+      "writes": [
+        "s|idx|public.kiosk_orders_number_key",
+        "n|idx|public.kiosk_orders_number_key",
+        "e|idx|public.kiosk_orders_number_key",
+        "n|rel|public.kiosk_orders_number_key"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|col|public.kiosk_orders.number"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "kiosk_orders",
+        "kiosk_orders_location_business_date_ticket_key"
+      ],
+      "writes": [
+        "s|idx|public.kiosk_orders_location_business_date_ticket_key",
+        "n|idx|public.kiosk_orders_location_business_date_ticket_key",
+        "e|idx|public.kiosk_orders_location_business_date_ticket_key",
+        "n|rel|public.kiosk_orders_location_business_date_ticket_key"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|col|public.kiosk_orders.location_id",
+        "n|col|public.kiosk_orders.business_date",
+        "n|col|public.kiosk_orders.ticket"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "kiosk_orders",
+        "kiosk_orders_kiosk_client_request_id_key"
+      ],
+      "writes": [
+        "s|idx|public.kiosk_orders_kiosk_client_request_id_key",
+        "n|idx|public.kiosk_orders_kiosk_client_request_id_key",
+        "e|idx|public.kiosk_orders_kiosk_client_request_id_key",
+        "n|rel|public.kiosk_orders_kiosk_client_request_id_key"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|col|public.kiosk_orders.kiosk_id",
+        "n|col|public.kiosk_orders.client_request_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "kiosk_orders",
+        "kiosk_orders_sale_id_key"
+      ],
+      "writes": [
+        "s|idx|public.kiosk_orders_sale_id_key",
+        "n|idx|public.kiosk_orders_sale_id_key",
+        "e|idx|public.kiosk_orders_sale_id_key",
+        "n|rel|public.kiosk_orders_sale_id_key"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|col|public.kiosk_orders.sale_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "kiosk_orders",
+        "kiosk_orders_location_status_placed_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.kiosk_orders_location_status_placed_at_idx",
+        "n|idx|public.kiosk_orders_location_status_placed_at_idx",
+        "e|idx|public.kiosk_orders_location_status_placed_at_idx",
+        "n|rel|public.kiosk_orders_location_status_placed_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|col|public.kiosk_orders.location_id",
+        "n|col|public.kiosk_orders.status",
+        "n|col|public.kiosk_orders.placed_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "kiosk_orders",
+        "kiosk_orders_kiosk_status_idx"
+      ],
+      "writes": [
+        "s|idx|public.kiosk_orders_kiosk_status_idx",
+        "n|idx|public.kiosk_orders_kiosk_status_idx",
+        "e|idx|public.kiosk_orders_kiosk_status_idx",
+        "n|rel|public.kiosk_orders_kiosk_status_idx"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|col|public.kiosk_orders.kiosk_id",
+        "n|col|public.kiosk_orders.status"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "kiosk_orders",
+        "kiosk_orders_expires_at_placed_idx"
+      ],
+      "writes": [
+        "s|idx|public.kiosk_orders_expires_at_placed_idx",
+        "n|idx|public.kiosk_orders_expires_at_placed_idx",
+        "e|idx|public.kiosk_orders_expires_at_placed_idx",
+        "n|rel|public.kiosk_orders_expires_at_placed_idx"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|col|public.kiosk_orders.expires_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "kiosks",
+        "kiosks_token_hash_key"
+      ],
+      "writes": [
+        "s|idx|public.kiosks_token_hash_key",
+        "n|idx|public.kiosks_token_hash_key",
+        "e|idx|public.kiosks_token_hash_key",
+        "n|rel|public.kiosks_token_hash_key"
+      ],
+      "reads": [
+        "n|tbl|public.kiosks",
+        "n|sch|public",
+        "n|col|public.kiosks.token_hash"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "kiosks",
+        "kiosks_pairing_code_hash_idx"
+      ],
+      "writes": [
+        "s|idx|public.kiosks_pairing_code_hash_idx",
+        "n|idx|public.kiosks_pairing_code_hash_idx",
+        "e|idx|public.kiosks_pairing_code_hash_idx",
+        "n|rel|public.kiosks_pairing_code_hash_idx"
+      ],
+      "reads": [
+        "n|tbl|public.kiosks",
+        "n|sch|public",
+        "n|col|public.kiosks.pairing_code_hash"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "kiosks",
+        "kiosks_location_id_active_name_idx"
+      ],
+      "writes": [
+        "s|idx|public.kiosks_location_id_active_name_idx",
+        "n|idx|public.kiosks_location_id_active_name_idx",
+        "e|idx|public.kiosks_location_id_active_name_idx",
+        "n|rel|public.kiosks_location_id_active_name_idx"
+      ],
+      "reads": [
+        "n|tbl|public.kiosks",
+        "n|sch|public",
+        "n|col|public.kiosks.location_id",
+        "n|col|public.kiosks.active",
+        "n|col|public.kiosks.name"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "sales",
+        "sales_kiosk_order_id_key"
+      ],
+      "writes": [
+        "s|idx|public.sales_kiosk_order_id_key",
+        "n|idx|public.sales_kiosk_order_id_key",
+        "e|idx|public.sales_kiosk_order_id_key",
+        "n|rel|public.sales_kiosk_order_id_key"
+      ],
+      "reads": [
+        "n|tbl|public.sales",
+        "n|sch|public",
+        "n|col|public.sales.kiosk_order_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "kiosk_order_lines"
+      ],
+      "writes": [
+        "s|fk|public.kiosk_order_lines.kiosk_order_lines_order_id_fkey",
+        "n|fk|public.kiosk_order_lines.kiosk_order_lines_order_id_fkey",
+        "e|fk|public.kiosk_order_lines.kiosk_order_lines_order_id_fkey",
+        "n|con|public.kiosk_order_lines.kiosk_order_lines_order_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_order_lines",
+        "n|sch|public",
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|col|public.kiosk_order_lines.order_id",
+        "n|col|public.kiosk_orders.id",
+        "e|uniqueness|public.kiosk_orders.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "kiosk_order_lines"
+      ],
+      "writes": [
+        "s|fk|public.kiosk_order_lines.kiosk_order_lines_product_id_fkey",
+        "n|fk|public.kiosk_order_lines.kiosk_order_lines_product_id_fkey",
+        "e|fk|public.kiosk_order_lines.kiosk_order_lines_product_id_fkey",
+        "n|con|public.kiosk_order_lines.kiosk_order_lines_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_order_lines",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.kiosk_order_lines.product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "kiosk_order_lines"
+      ],
+      "writes": [
+        "s|fk|public.kiosk_order_lines.kiosk_order_lines_variant_id_fkey",
+        "n|fk|public.kiosk_order_lines.kiosk_order_lines_variant_id_fkey",
+        "e|fk|public.kiosk_order_lines.kiosk_order_lines_variant_id_fkey",
+        "n|con|public.kiosk_order_lines.kiosk_order_lines_variant_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_order_lines",
+        "n|sch|public",
+        "n|tbl|public.product_variants",
+        "n|sch|public",
+        "n|col|public.kiosk_order_lines.variant_id",
+        "n|col|public.product_variants.id",
+        "e|uniqueness|public.product_variants.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "kiosk_orders"
+      ],
+      "writes": [
+        "s|fk|public.kiosk_orders.kiosk_orders_location_id_fkey",
+        "n|fk|public.kiosk_orders.kiosk_orders_location_id_fkey",
+        "e|fk|public.kiosk_orders.kiosk_orders_location_id_fkey",
+        "n|con|public.kiosk_orders.kiosk_orders_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.kiosk_orders.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "kiosk_orders"
+      ],
+      "writes": [
+        "s|fk|public.kiosk_orders.kiosk_orders_kiosk_id_fkey",
+        "n|fk|public.kiosk_orders.kiosk_orders_kiosk_id_fkey",
+        "e|fk|public.kiosk_orders.kiosk_orders_kiosk_id_fkey",
+        "n|con|public.kiosk_orders.kiosk_orders_kiosk_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|tbl|public.kiosks",
+        "n|sch|public",
+        "n|col|public.kiosk_orders.kiosk_id",
+        "n|col|public.kiosks.id",
+        "e|uniqueness|public.kiosks.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "kiosk_orders"
+      ],
+      "writes": [
+        "s|fk|public.kiosk_orders.kiosk_orders_claimed_by_fkey",
+        "n|fk|public.kiosk_orders.kiosk_orders_claimed_by_fkey",
+        "e|fk|public.kiosk_orders.kiosk_orders_claimed_by_fkey",
+        "n|con|public.kiosk_orders.kiosk_orders_claimed_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.kiosk_orders.claimed_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "kiosk_orders"
+      ],
+      "writes": [
+        "s|fk|public.kiosk_orders.kiosk_orders_claimed_register_id_fkey",
+        "n|fk|public.kiosk_orders.kiosk_orders_claimed_register_id_fkey",
+        "e|fk|public.kiosk_orders.kiosk_orders_claimed_register_id_fkey",
+        "n|con|public.kiosk_orders.kiosk_orders_claimed_register_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|tbl|public.registers",
+        "n|sch|public",
+        "n|col|public.kiosk_orders.claimed_register_id",
+        "n|col|public.registers.id",
+        "e|uniqueness|public.registers.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "kiosk_orders"
+      ],
+      "writes": [
+        "s|fk|public.kiosk_orders.kiosk_orders_sale_id_fkey",
+        "n|fk|public.kiosk_orders.kiosk_orders_sale_id_fkey",
+        "e|fk|public.kiosk_orders.kiosk_orders_sale_id_fkey",
+        "n|con|public.kiosk_orders.kiosk_orders_sale_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|tbl|public.sales",
+        "n|sch|public",
+        "n|col|public.kiosk_orders.sale_id",
+        "n|col|public.sales.id",
+        "e|uniqueness|public.sales.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "kiosk_orders"
+      ],
+      "writes": [
+        "s|fk|public.kiosk_orders.kiosk_orders_handed_over_by_fkey",
+        "n|fk|public.kiosk_orders.kiosk_orders_handed_over_by_fkey",
+        "e|fk|public.kiosk_orders.kiosk_orders_handed_over_by_fkey",
+        "n|con|public.kiosk_orders.kiosk_orders_handed_over_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.kiosk_orders.handed_over_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "kiosk_orders"
+      ],
+      "writes": [
+        "s|fk|public.kiosk_orders.kiosk_orders_cancelled_by_fkey",
+        "n|fk|public.kiosk_orders.kiosk_orders_cancelled_by_fkey",
+        "e|fk|public.kiosk_orders.kiosk_orders_cancelled_by_fkey",
+        "n|con|public.kiosk_orders.kiosk_orders_cancelled_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.kiosk_orders.cancelled_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "kiosks"
+      ],
+      "writes": [
+        "s|fk|public.kiosks.kiosks_location_id_fkey",
+        "n|fk|public.kiosks.kiosks_location_id_fkey",
+        "e|fk|public.kiosks.kiosks_location_id_fkey",
+        "n|con|public.kiosks.kiosks_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.kiosks",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.kiosks.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "kiosks"
+      ],
+      "writes": [
+        "s|fk|public.kiosks.kiosks_created_by_fkey",
+        "n|fk|public.kiosks.kiosks_created_by_fkey",
+        "e|fk|public.kiosks.kiosks_created_by_fkey",
+        "n|con|public.kiosks.kiosks_created_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.kiosks",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.kiosks.created_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "sales"
+      ],
+      "writes": [
+        "s|fk|public.sales.sales_kiosk_order_id_fkey",
+        "n|fk|public.sales.sales_kiosk_order_id_fkey",
+        "e|fk|public.sales.sales_kiosk_order_id_fkey",
+        "n|con|public.sales.sales_kiosk_order_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.sales",
+        "n|sch|public",
+        "n|tbl|public.kiosk_orders",
+        "n|sch|public",
+        "n|col|public.sales.kiosk_order_id",
+        "n|col|public.kiosk_orders.id",
+        "e|uniqueness|public.kiosk_orders.id"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "kiosk_order_lines",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "kiosk_orders",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "kiosks",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "hide_on_kiosk",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "false",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "order_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "position",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "variant_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "name",
+        "type": "varchar(500)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "variant_label",
+        "type": "varchar(500)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "qty",
+        "type": "numeric(20,6)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "unit_price",
+        "type": "numeric(21,6)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "line_total",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "number",
+        "type": "varchar(40)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "ticket",
+        "type": "varchar(32)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "business_date",
+        "type": "varchar(10)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'placed'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "customer_name",
+        "type": "varchar(40)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "currency",
+        "type": "varchar(3)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "estimated_total",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "placed_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "expires_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "payable_until",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "handover_mode",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "claimed_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "claimed_register_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "claimed_session_id",
+        "type": "varchar(64)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "claim_token_hash",
+        "type": "varchar(64)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "claimed_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "claim_expires_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "sale_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "paid_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "ready_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "handed_over_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "handed_over_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "cancelled_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "cancelled_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "cancel_reason",
+        "type": "varchar(500)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "client_request_id",
+        "type": "varchar(64)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "request_payload_hash",
+        "type": "varchar(64)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "name",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "kind",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'order'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "token_hash",
+        "type": "varchar(64)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "pairing_code_hash",
+        "type": "varchar(64)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "pairing_expires_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "category_ids",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 1,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "default_locale",
+        "type": "varchar(16)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "active",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "true",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "paired_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "last_seen_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "revoked_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "created_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sales",
+        "name": "kiosk_order_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "kiosk_order_lines_order_position_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "order_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "position",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "kiosk_order_lines_product_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "kiosk_order_lines_variant_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "variant_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"variant_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_number_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "number",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_location_business_date_ticket_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "business_date",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "ticket",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_kiosk_client_request_id_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "kiosk_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "client_request_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_sale_id_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "sale_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"sale_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_location_status_placed_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "placed_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_kiosk_status_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "kiosk_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_expires_at_placed_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "expires_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"status\" = 'placed'",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "kiosks_token_hash_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "token_hash",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"token_hash\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "kiosks_pairing_code_hash_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "pairing_code_hash",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"pairing_code_hash\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "kiosks_location_id_active_name_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "active",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "name",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sales",
+        "name": "sales_kiosk_order_id_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "kiosk_order_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"kiosk_order_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "kiosk_order_lines_order_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "order_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "kiosk_orders",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "CASCADE",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "kiosk_order_lines_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "kiosk_order_lines_variant_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "variant_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "product_variants",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_kiosk_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "kiosk_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "kiosks",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_claimed_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "claimed_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_claimed_register_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "claimed_register_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "registers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_sale_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "sale_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sales",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_handed_over_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "handed_over_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_cancelled_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "cancelled_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "kiosks_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "kiosks_created_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "created_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sales",
+        "name": "sales_kiosk_order_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "kiosk_order_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "kiosk_orders",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "kiosk_order_lines_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "kiosks_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "kiosk_order_lines_qty_check",
+        "value": "\"qty\" > 0 and \"qty\" = trunc(\"qty\") and \"qty\" <= 99",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_order_lines",
+        "name": "kiosk_order_lines_amounts_check",
+        "value": "\"unit_price\" >= 0 and \"line_total\" >= 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_status_check",
+        "value": "\"status\" in ('placed', 'paid', 'ready', 'handed_over', 'cancelled', 'expired')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_handover_mode_check",
+        "value": "\"handover_mode\" in ('at_payment', 'separate')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosk_orders",
+        "name": "kiosk_orders_estimated_total_check",
+        "value": "\"estimated_total\" >= 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "kiosks",
+        "name": "kiosks_kind_check",
+        "value": "\"kind\" in ('order', 'board')",
+        "entityType": "checks"
+      }
+    }
+  ]
+}

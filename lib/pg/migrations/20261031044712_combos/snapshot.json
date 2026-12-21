@@ -1,0 +1,1350 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "faf4fd1a-f1e4-441e-9e2a-03a0889d1789",
+  "prevIds": [
+    "1e43bc97-b4e6-4116-b693-e8aa142f1963",
+    "7aef673b-bb61-4a8f-805e-a5a1ee729ebe"
+  ],
+  "footprints": [
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "product_combo_items"
+      ],
+      "writes": [
+        "s|tbl|public.product_combo_items",
+        "n|tbl|public.product_combo_items",
+        "e|tbl|public.product_combo_items",
+        "n|rel|public.product_combo_items",
+        "n|type|public.product_combo_items",
+        "n|rel|public.product_combo_items_pkey",
+        "n|rel|public.product_combo_items_combo_item_key"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "product_combos"
+      ],
+      "writes": [
+        "s|tbl|public.product_combos",
+        "n|tbl|public.product_combos",
+        "e|tbl|public.product_combos",
+        "n|rel|public.product_combos",
+        "n|type|public.product_combos",
+        "n|rel|public.product_combos_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "sale_combos"
+      ],
+      "writes": [
+        "s|tbl|public.sale_combos",
+        "n|tbl|public.sale_combos",
+        "e|tbl|public.sale_combos",
+        "n|rel|public.sale_combos",
+        "n|type|public.sale_combos",
+        "n|rel|public.sale_combos_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "sale_lines",
+        "combo_id"
+      ],
+      "writes": [
+        "s|col|public.sale_lines.combo_id",
+        "n|col|public.sale_lines.combo_id",
+        "e|col|public.sale_lines.combo_id"
+      ],
+      "reads": [
+        "n|tbl|public.sale_lines",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "sale_lines",
+        "combo_qty_each"
+      ],
+      "writes": [
+        "s|col|public.sale_lines.combo_qty_each",
+        "n|col|public.sale_lines.combo_qty_each",
+        "e|col|public.sale_lines.combo_qty_each"
+      ],
+      "reads": [
+        "n|tbl|public.sale_lines",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "product_combo_items",
+        "product_combo_items_combo_position_key"
+      ],
+      "writes": [
+        "s|idx|public.product_combo_items_combo_position_key",
+        "n|idx|public.product_combo_items_combo_position_key",
+        "e|idx|public.product_combo_items_combo_position_key",
+        "n|rel|public.product_combo_items_combo_position_key"
+      ],
+      "reads": [
+        "n|tbl|public.product_combo_items",
+        "n|sch|public",
+        "n|col|public.product_combo_items.combo_product_id",
+        "n|col|public.product_combo_items.position"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "product_combo_items",
+        "product_combo_items_product_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.product_combo_items_product_id_idx",
+        "n|idx|public.product_combo_items_product_id_idx",
+        "e|idx|public.product_combo_items_product_id_idx",
+        "n|rel|public.product_combo_items_product_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.product_combo_items",
+        "n|sch|public",
+        "n|col|public.product_combo_items.product_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "product_combo_items",
+        "product_combo_items_variant_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.product_combo_items_variant_id_idx",
+        "n|idx|public.product_combo_items_variant_id_idx",
+        "e|idx|public.product_combo_items_variant_id_idx",
+        "n|rel|public.product_combo_items_variant_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.product_combo_items",
+        "n|sch|public",
+        "n|col|public.product_combo_items.variant_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "sale_combos",
+        "sale_combos_sale_position_key"
+      ],
+      "writes": [
+        "s|idx|public.sale_combos_sale_position_key",
+        "n|idx|public.sale_combos_sale_position_key",
+        "e|idx|public.sale_combos_sale_position_key",
+        "n|rel|public.sale_combos_sale_position_key"
+      ],
+      "reads": [
+        "n|tbl|public.sale_combos",
+        "n|sch|public",
+        "n|col|public.sale_combos.sale_id",
+        "n|col|public.sale_combos.position"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "sale_combos",
+        "sale_combos_product_idx"
+      ],
+      "writes": [
+        "s|idx|public.sale_combos_product_idx",
+        "n|idx|public.sale_combos_product_idx",
+        "e|idx|public.sale_combos_product_idx",
+        "n|rel|public.sale_combos_product_idx"
+      ],
+      "reads": [
+        "n|tbl|public.sale_combos",
+        "n|sch|public",
+        "n|col|public.sale_combos.product_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "sale_lines",
+        "sale_lines_combo_idx"
+      ],
+      "writes": [
+        "s|idx|public.sale_lines_combo_idx",
+        "n|idx|public.sale_lines_combo_idx",
+        "e|idx|public.sale_lines_combo_idx",
+        "n|rel|public.sale_lines_combo_idx"
+      ],
+      "reads": [
+        "n|tbl|public.sale_lines",
+        "n|sch|public",
+        "n|col|public.sale_lines.combo_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "product_combo_items"
+      ],
+      "writes": [
+        "s|fk|public.product_combo_items.product_combo_items_combo_product_id_fkey",
+        "n|fk|public.product_combo_items.product_combo_items_combo_product_id_fkey",
+        "e|fk|public.product_combo_items.product_combo_items_combo_product_id_fkey",
+        "n|con|public.product_combo_items.product_combo_items_combo_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.product_combo_items",
+        "n|sch|public",
+        "n|tbl|public.product_combos",
+        "n|sch|public",
+        "n|col|public.product_combo_items.combo_product_id",
+        "n|col|public.product_combos.product_id",
+        "e|uniqueness|public.product_combos.product_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "product_combo_items"
+      ],
+      "writes": [
+        "s|fk|public.product_combo_items.product_combo_items_product_id_fkey",
+        "n|fk|public.product_combo_items.product_combo_items_product_id_fkey",
+        "e|fk|public.product_combo_items.product_combo_items_product_id_fkey",
+        "n|con|public.product_combo_items.product_combo_items_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.product_combo_items",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.product_combo_items.product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "product_combo_items"
+      ],
+      "writes": [
+        "s|fk|public.product_combo_items.product_combo_items_variant_id_fkey",
+        "n|fk|public.product_combo_items.product_combo_items_variant_id_fkey",
+        "e|fk|public.product_combo_items.product_combo_items_variant_id_fkey",
+        "n|con|public.product_combo_items.product_combo_items_variant_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.product_combo_items",
+        "n|sch|public",
+        "n|tbl|public.product_variants",
+        "n|sch|public",
+        "n|col|public.product_combo_items.variant_id",
+        "n|col|public.product_variants.id",
+        "e|uniqueness|public.product_variants.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "product_combos"
+      ],
+      "writes": [
+        "s|fk|public.product_combos.product_combos_product_id_products_id_fkey",
+        "n|fk|public.product_combos.product_combos_product_id_products_id_fkey",
+        "e|fk|public.product_combos.product_combos_product_id_products_id_fkey",
+        "n|con|public.product_combos.product_combos_product_id_products_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.product_combos",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.product_combos.product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "sale_combos"
+      ],
+      "writes": [
+        "s|fk|public.sale_combos.sale_combos_sale_id_sales_id_fkey",
+        "n|fk|public.sale_combos.sale_combos_sale_id_sales_id_fkey",
+        "e|fk|public.sale_combos.sale_combos_sale_id_sales_id_fkey",
+        "n|con|public.sale_combos.sale_combos_sale_id_sales_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.sale_combos",
+        "n|sch|public",
+        "n|tbl|public.sales",
+        "n|sch|public",
+        "n|col|public.sale_combos.sale_id",
+        "n|col|public.sales.id",
+        "e|uniqueness|public.sales.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "sale_combos"
+      ],
+      "writes": [
+        "s|fk|public.sale_combos.sale_combos_product_id_fkey",
+        "n|fk|public.sale_combos.sale_combos_product_id_fkey",
+        "e|fk|public.sale_combos.sale_combos_product_id_fkey",
+        "n|con|public.sale_combos.sale_combos_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.sale_combos",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.sale_combos.product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "sale_lines"
+      ],
+      "writes": [
+        "s|fk|public.sale_lines.sale_lines_combo_id_sale_combos_id_fkey",
+        "n|fk|public.sale_lines.sale_lines_combo_id_sale_combos_id_fkey",
+        "e|fk|public.sale_lines.sale_lines_combo_id_sale_combos_id_fkey",
+        "n|con|public.sale_lines.sale_lines_combo_id_sale_combos_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.sale_lines",
+        "n|sch|public",
+        "n|tbl|public.sale_combos",
+        "n|sch|public",
+        "n|col|public.sale_lines.combo_id",
+        "n|col|public.sale_combos.id",
+        "e|uniqueness|public.sale_combos.id"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "sale_lines"
+      ],
+      "writes": [
+        "s|ck|public.sale_lines.sale_lines_combo_check",
+        "n|ck|public.sale_lines.sale_lines_combo_check",
+        "e|ck|public.sale_lines.sale_lines_combo_check",
+        "n|con|public.sale_lines.sale_lines_combo_check"
+      ],
+      "reads": [
+        "n|tbl|public.sale_lines",
+        "n|sch|public",
+        "n|col|public.sale_lines.combo_id",
+        "n|col|public.sale_lines.combo_qty_each"
+      ]
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "products"
+      ],
+      "writes": [
+        "s|ck|public.products.products_kind_check"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.products.kind",
+        "n|col|public.products.stock",
+        "e|col|public.products.kind",
+        "e|col|public.products.stock"
+      ],
+      "sqlHash": "b1fa1de3ac6dab4f"
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "sale_lines"
+      ],
+      "writes": [
+        "s|ck|public.sale_lines.sale_lines_kind_check"
+      ],
+      "reads": [
+        "n|tbl|public.sale_lines",
+        "n|sch|public",
+        "n|col|public.sale_lines.kind",
+        "n|col|public.sale_lines.gift_card",
+        "e|col|public.sale_lines.kind",
+        "e|col|public.sale_lines.gift_card"
+      ],
+      "sqlHash": "c1e56fde5f472d22"
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "sale_return_lines"
+      ],
+      "writes": [
+        "s|ck|public.sale_return_lines.sale_return_lines_kind_check"
+      ],
+      "reads": [
+        "n|tbl|public.sale_return_lines",
+        "n|sch|public",
+        "n|col|public.sale_return_lines.kind",
+        "e|col|public.sale_return_lines.kind"
+      ],
+      "sqlHash": "cf9db73f335eface"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "product_combo_items",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "product_combos",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "sale_combos",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "combo_product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "position",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "variant_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "qty",
+        "type": "numeric(20,6)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combos",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combos",
+        "name": "price_mode",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'fixed'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combos",
+        "name": "percent_off",
+        "type": "numeric(9,4)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "sale_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "position",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "name",
+        "type": "varchar(500)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "sku",
+        "type": "varchar(200)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "barcode",
+        "type": "varchar(200)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "qty",
+        "type": "numeric(20,6)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "unit_price",
+        "type": "numeric(21,6)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "list_total",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "price_mode",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "percent_off",
+        "type": "numeric(9,4)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "extra_discount",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'0'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "returned_qty",
+        "type": "numeric(20,6)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'0'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_lines",
+        "name": "combo_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_lines",
+        "name": "combo_qty_each",
+        "type": "numeric(20,6)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "product_combo_items_combo_position_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "combo_product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "position",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "product_combo_items_product_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "product_combo_items_variant_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "variant_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"variant_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "sale_combos_sale_position_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "sale_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "position",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "sale_combos_product_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_lines",
+        "name": "sale_lines_combo_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "combo_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"combo_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "product_combo_items_combo_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "combo_product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "product_combos",
+        "columnsTo": [
+          "product_id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "CASCADE",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "product_combo_items_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "product_combo_items_variant_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "variant_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "product_variants",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combos",
+        "name": "product_combos_product_id_products_id_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "CASCADE",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "sale_combos_sale_id_sales_id_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "sale_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sales",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "CASCADE",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "sale_combos_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_lines",
+        "name": "sale_lines_combo_id_sale_combos_id_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "combo_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sale_combos",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "product_combo_items_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combos",
+        "name": "product_combos_pkey",
+        "columns": [
+          "product_id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "sale_combos_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "product_combo_items_combo_item_key",
+        "nameExplicit": true,
+        "columns": [
+          "combo_product_id",
+          "product_id",
+          "variant_id"
+        ],
+        "nullsNotDistinct": true,
+        "entityType": "uniques"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "product_combo_items_qty_check",
+        "value": "\"qty\" > 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combo_items",
+        "name": "product_combo_items_not_itself_check",
+        "value": "\"product_id\" <> \"combo_product_id\"",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combos",
+        "name": "product_combos_price_mode_check",
+        "value": "\"price_mode\" in ('fixed', 'percent_off')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_combos",
+        "name": "product_combos_percent_off_check",
+        "value": "(\"price_mode\" = 'percent_off') = (\"percent_off\" is not null) and (\"percent_off\" is null or (\"percent_off\" > 0 and \"percent_off\" < 100))",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "sale_combos_price_mode_check",
+        "value": "\"price_mode\" in ('fixed', 'percent_off')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "sale_combos_qty_check",
+        "value": "\"qty\" > 0 and \"qty\" = trunc(\"qty\") and \"returned_qty\" = trunc(\"returned_qty\") and \"returned_qty\" <= \"qty\"",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_combos",
+        "name": "sale_combos_amounts_check",
+        "value": "\"unit_price\" >= 0 and \"list_total\" >= 0 and \"percent_off\" >= 0 and \"extra_discount\" >= 0 and \"returned_qty\" >= 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_lines",
+        "name": "sale_lines_combo_check",
+        "value": "(\"combo_id\" is null) = (\"combo_qty_each\" is null) and (\"combo_qty_each\" is null or \"combo_qty_each\" > 0)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"products\",\"products_kind_check\"]",
+      "set": {
+        "value": "\"kind\" in ('stock', 'service', 'gift_card', 'combo')"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"sale_lines\",\"sale_lines_kind_check\"]",
+      "set": {
+        "value": "\"kind\" in ('stock', 'service', 'gift_card', 'combo')"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"sale_return_lines\",\"sale_return_lines_kind_check\"]",
+      "set": {
+        "value": "\"kind\" in ('stock', 'service', 'gift_card', 'combo')"
+      }
+    }
+  ]
+}

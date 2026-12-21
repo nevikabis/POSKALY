@@ -1,0 +1,91 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "02ebb2ee-a14d-476f-b582-9336e6a1ae01",
+  "prevIds": [
+    "9679e038-8bd0-40c8-8971-a09b3b93778a"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "sale_lines",
+        "provider_employee_id"
+      ],
+      "writes": [
+        "s|col|public.sale_lines.provider_employee_id",
+        "n|col|public.sale_lines.provider_employee_id",
+        "e|col|public.sale_lines.provider_employee_id"
+      ],
+      "reads": [
+        "n|tbl|public.sale_lines",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "sale_lines",
+        "sale_lines_provider_idx"
+      ],
+      "writes": [
+        "s|idx|public.sale_lines_provider_idx",
+        "n|idx|public.sale_lines_provider_idx",
+        "e|idx|public.sale_lines_provider_idx",
+        "n|rel|public.sale_lines_provider_idx"
+      ],
+      "reads": [
+        "n|tbl|public.sale_lines",
+        "n|sch|public",
+        "n|col|public.sale_lines.provider_employee_id"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_lines",
+        "name": "provider_employee_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_lines",
+        "name": "sale_lines_provider_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "provider_employee_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"provider_employee_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    }
+  ]
+}

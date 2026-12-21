@@ -1,0 +1,5584 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "937c84a7-385a-4b89-828e-b010f10bfcd5",
+  "prevIds": [
+    "28a90170-d25b-4f35-9f74-b28f1a47e1f2"
+  ],
+  "footprints": [
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "medicine_generics"
+      ],
+      "writes": [
+        "s|tbl|public.medicine_generics",
+        "n|tbl|public.medicine_generics",
+        "e|tbl|public.medicine_generics",
+        "n|rel|public.medicine_generics",
+        "n|type|public.medicine_generics",
+        "n|rel|public.medicine_generics_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "medicine_ingredients"
+      ],
+      "writes": [
+        "s|tbl|public.medicine_ingredients",
+        "n|tbl|public.medicine_ingredients",
+        "e|tbl|public.medicine_ingredients",
+        "n|rel|public.medicine_ingredients",
+        "n|type|public.medicine_ingredients",
+        "n|rel|public.medicine_ingredients_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "medicine_lasa_links"
+      ],
+      "writes": [
+        "s|tbl|public.medicine_lasa_links",
+        "n|tbl|public.medicine_lasa_links",
+        "e|tbl|public.medicine_lasa_links",
+        "n|rel|public.medicine_lasa_links",
+        "n|type|public.medicine_lasa_links",
+        "n|rel|public.medicine_lasa_links_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "medicine_profiles"
+      ],
+      "writes": [
+        "s|tbl|public.medicine_profiles",
+        "n|tbl|public.medicine_profiles",
+        "e|tbl|public.medicine_profiles",
+        "n|rel|public.medicine_profiles",
+        "n|type|public.medicine_profiles",
+        "n|rel|public.medicine_profiles_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "size_chart_links"
+      ],
+      "writes": [
+        "s|tbl|public.size_chart_links",
+        "n|tbl|public.size_chart_links",
+        "e|tbl|public.size_chart_links",
+        "n|rel|public.size_chart_links",
+        "n|type|public.size_chart_links",
+        "n|rel|public.size_chart_links_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "size_charts"
+      ],
+      "writes": [
+        "s|tbl|public.size_charts",
+        "n|tbl|public.size_charts",
+        "e|tbl|public.size_charts",
+        "n|rel|public.size_charts",
+        "n|type|public.size_charts",
+        "n|rel|public.size_charts_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "style_attributes"
+      ],
+      "writes": [
+        "s|tbl|public.style_attributes",
+        "n|tbl|public.style_attributes",
+        "e|tbl|public.style_attributes",
+        "n|rel|public.style_attributes",
+        "n|type|public.style_attributes",
+        "n|rel|public.style_attributes_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "collection_products"
+      ],
+      "writes": [
+        "s|tbl|public.collection_products",
+        "n|tbl|public.collection_products",
+        "e|tbl|public.collection_products",
+        "n|rel|public.collection_products",
+        "n|type|public.collection_products",
+        "n|rel|public.collection_products_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "collections"
+      ],
+      "writes": [
+        "s|tbl|public.collections",
+        "n|tbl|public.collections",
+        "e|tbl|public.collections",
+        "n|rel|public.collections",
+        "n|type|public.collections",
+        "n|rel|public.collections_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "rfid_gate_events"
+      ],
+      "writes": [
+        "s|tbl|public.rfid_gate_events",
+        "n|tbl|public.rfid_gate_events",
+        "e|tbl|public.rfid_gate_events",
+        "n|rel|public.rfid_gate_events",
+        "n|type|public.rfid_gate_events",
+        "n|rel|public.rfid_gate_events_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "rfid_tags"
+      ],
+      "writes": [
+        "s|tbl|public.rfid_tags",
+        "n|tbl|public.rfid_tags",
+        "e|tbl|public.rfid_tags",
+        "n|rel|public.rfid_tags",
+        "n|type|public.rfid_tags",
+        "n|rel|public.rfid_tags_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "product_part_numbers"
+      ],
+      "writes": [
+        "s|tbl|public.product_part_numbers",
+        "n|tbl|public.product_part_numbers",
+        "e|tbl|public.product_part_numbers",
+        "n|rel|public.product_part_numbers",
+        "n|type|public.product_part_numbers",
+        "n|rel|public.product_part_numbers_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "product_relations"
+      ],
+      "writes": [
+        "s|tbl|public.product_relations",
+        "n|tbl|public.product_relations",
+        "e|tbl|public.product_relations",
+        "n|rel|public.product_relations",
+        "n|type|public.product_relations",
+        "n|rel|public.product_relations_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "product_specs"
+      ],
+      "writes": [
+        "s|tbl|public.product_specs",
+        "n|tbl|public.product_specs",
+        "e|tbl|public.product_specs",
+        "n|rel|public.product_specs",
+        "n|type|public.product_specs",
+        "n|rel|public.product_specs_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "spec_fields"
+      ],
+      "writes": [
+        "s|tbl|public.spec_fields",
+        "n|tbl|public.spec_fields",
+        "e|tbl|public.spec_fields",
+        "n|rel|public.spec_fields",
+        "n|type|public.spec_fields",
+        "n|rel|public.spec_fields_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "trade_type_terms"
+      ],
+      "writes": [
+        "s|tbl|public.trade_type_terms",
+        "n|tbl|public.trade_type_terms",
+        "e|tbl|public.trade_type_terms",
+        "n|rel|public.trade_type_terms",
+        "n|type|public.trade_type_terms",
+        "n|rel|public.trade_type_terms_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "products",
+        "tare_qty"
+      ],
+      "writes": [
+        "s|col|public.products.tare_qty",
+        "n|col|public.products.tare_qty",
+        "e|col|public.products.tare_qty"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "trade_type"
+      ],
+      "writes": [
+        "s|col|public.customers.trade_type",
+        "n|col|public.customers.trade_type",
+        "e|col|public.customers.trade_type"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "sale_lines",
+        "gross_qty"
+      ],
+      "writes": [
+        "s|col|public.sale_lines.gross_qty",
+        "n|col|public.sale_lines.gross_qty",
+        "e|col|public.sale_lines.gross_qty"
+      ],
+      "reads": [
+        "n|tbl|public.sale_lines",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "sale_lines",
+        "tare_qty"
+      ],
+      "writes": [
+        "s|col|public.sale_lines.tare_qty",
+        "n|col|public.sale_lines.tare_qty",
+        "e|col|public.sale_lines.tare_qty"
+      ],
+      "reads": [
+        "n|tbl|public.sale_lines",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "sale_lines",
+        "tare_source"
+      ],
+      "writes": [
+        "s|col|public.sale_lines.tare_source",
+        "n|col|public.sale_lines.tare_source",
+        "e|col|public.sale_lines.tare_source"
+      ],
+      "reads": [
+        "n|tbl|public.sale_lines",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "sale_return_lines",
+        "gross_qty"
+      ],
+      "writes": [
+        "s|col|public.sale_return_lines.gross_qty",
+        "n|col|public.sale_return_lines.gross_qty",
+        "e|col|public.sale_return_lines.gross_qty"
+      ],
+      "reads": [
+        "n|tbl|public.sale_return_lines",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "sale_return_lines",
+        "tare_qty"
+      ],
+      "writes": [
+        "s|col|public.sale_return_lines.tare_qty",
+        "n|col|public.sale_return_lines.tare_qty",
+        "e|col|public.sale_return_lines.tare_qty"
+      ],
+      "reads": [
+        "n|tbl|public.sale_return_lines",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "sale_returns",
+        "gift_receipt"
+      ],
+      "writes": [
+        "s|col|public.sale_returns.gift_receipt",
+        "n|col|public.sale_returns.gift_receipt",
+        "e|col|public.sale_returns.gift_receipt"
+      ],
+      "reads": [
+        "n|tbl|public.sale_returns",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "medicine_generics",
+        "medicine_generics_name_key"
+      ],
+      "writes": [
+        "s|idx|public.medicine_generics_name_key",
+        "n|idx|public.medicine_generics_name_key",
+        "e|idx|public.medicine_generics_name_key",
+        "n|rel|public.medicine_generics_name_key"
+      ],
+      "reads": [
+        "n|tbl|public.medicine_generics",
+        "n|sch|public",
+        "n|col|public.medicine_generics.name_key"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "medicine_ingredients",
+        "medicine_ingredients_generic_key"
+      ],
+      "writes": [
+        "s|idx|public.medicine_ingredients_generic_key",
+        "n|idx|public.medicine_ingredients_generic_key",
+        "e|idx|public.medicine_ingredients_generic_key",
+        "n|rel|public.medicine_ingredients_generic_key"
+      ],
+      "reads": [
+        "n|tbl|public.medicine_ingredients",
+        "n|sch|public",
+        "n|col|public.medicine_ingredients.product_id",
+        "n|col|public.medicine_ingredients.generic_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "medicine_ingredients",
+        "medicine_ingredients_generic_idx"
+      ],
+      "writes": [
+        "s|idx|public.medicine_ingredients_generic_idx",
+        "n|idx|public.medicine_ingredients_generic_idx",
+        "e|idx|public.medicine_ingredients_generic_idx",
+        "n|rel|public.medicine_ingredients_generic_idx"
+      ],
+      "reads": [
+        "n|tbl|public.medicine_ingredients",
+        "n|sch|public",
+        "n|col|public.medicine_ingredients.generic_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "medicine_lasa_links",
+        "medicine_lasa_links_pair_key"
+      ],
+      "writes": [
+        "s|idx|public.medicine_lasa_links_pair_key",
+        "n|idx|public.medicine_lasa_links_pair_key",
+        "e|idx|public.medicine_lasa_links_pair_key",
+        "n|rel|public.medicine_lasa_links_pair_key"
+      ],
+      "reads": [
+        "n|tbl|public.medicine_lasa_links",
+        "n|sch|public",
+        "n|col|public.medicine_lasa_links.product_id",
+        "n|col|public.medicine_lasa_links.other_product_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "medicine_lasa_links",
+        "medicine_lasa_links_other_idx"
+      ],
+      "writes": [
+        "s|idx|public.medicine_lasa_links_other_idx",
+        "n|idx|public.medicine_lasa_links_other_idx",
+        "e|idx|public.medicine_lasa_links_other_idx",
+        "n|rel|public.medicine_lasa_links_other_idx"
+      ],
+      "reads": [
+        "n|tbl|public.medicine_lasa_links",
+        "n|sch|public",
+        "n|col|public.medicine_lasa_links.other_product_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "medicine_profiles",
+        "medicine_profiles_storage_idx"
+      ],
+      "writes": [
+        "s|idx|public.medicine_profiles_storage_idx",
+        "n|idx|public.medicine_profiles_storage_idx",
+        "e|idx|public.medicine_profiles_storage_idx",
+        "n|rel|public.medicine_profiles_storage_idx"
+      ],
+      "reads": [
+        "n|tbl|public.medicine_profiles",
+        "n|sch|public",
+        "n|col|public.medicine_profiles.storage"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "medicine_profiles",
+        "medicine_profiles_product_key"
+      ],
+      "writes": [
+        "s|idx|public.medicine_profiles_product_key",
+        "n|idx|public.medicine_profiles_product_key",
+        "e|idx|public.medicine_profiles_product_key",
+        "n|rel|public.medicine_profiles_product_key"
+      ],
+      "reads": [
+        "n|tbl|public.medicine_profiles",
+        "n|sch|public",
+        "n|col|public.medicine_profiles.product_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "size_chart_links",
+        "size_chart_links_product_key"
+      ],
+      "writes": [
+        "s|idx|public.size_chart_links_product_key",
+        "n|idx|public.size_chart_links_product_key",
+        "e|idx|public.size_chart_links_product_key",
+        "n|rel|public.size_chart_links_product_key"
+      ],
+      "reads": [
+        "n|tbl|public.size_chart_links",
+        "n|sch|public",
+        "n|col|public.size_chart_links.product_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "size_chart_links",
+        "size_chart_links_category_key"
+      ],
+      "writes": [
+        "s|idx|public.size_chart_links_category_key",
+        "n|idx|public.size_chart_links_category_key",
+        "e|idx|public.size_chart_links_category_key",
+        "n|rel|public.size_chart_links_category_key"
+      ],
+      "reads": [
+        "n|tbl|public.size_chart_links",
+        "n|sch|public",
+        "n|col|public.size_chart_links.category_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "size_chart_links",
+        "size_chart_links_chart_idx"
+      ],
+      "writes": [
+        "s|idx|public.size_chart_links_chart_idx",
+        "n|idx|public.size_chart_links_chart_idx",
+        "e|idx|public.size_chart_links_chart_idx",
+        "n|rel|public.size_chart_links_chart_idx"
+      ],
+      "reads": [
+        "n|tbl|public.size_chart_links",
+        "n|sch|public",
+        "n|col|public.size_chart_links.chart_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "style_attributes",
+        "style_attributes_product_key"
+      ],
+      "writes": [
+        "s|idx|public.style_attributes_product_key",
+        "n|idx|public.style_attributes_product_key",
+        "e|idx|public.style_attributes_product_key",
+        "n|rel|public.style_attributes_product_key"
+      ],
+      "reads": [
+        "n|tbl|public.style_attributes",
+        "n|sch|public",
+        "n|col|public.style_attributes.product_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "collection_products",
+        "collection_products_key"
+      ],
+      "writes": [
+        "s|idx|public.collection_products_key",
+        "n|idx|public.collection_products_key",
+        "e|idx|public.collection_products_key",
+        "n|rel|public.collection_products_key"
+      ],
+      "reads": [
+        "n|tbl|public.collection_products",
+        "n|sch|public",
+        "n|col|public.collection_products.collection_id",
+        "n|col|public.collection_products.product_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "collection_products",
+        "collection_products_product_idx"
+      ],
+      "writes": [
+        "s|idx|public.collection_products_product_idx",
+        "n|idx|public.collection_products_product_idx",
+        "e|idx|public.collection_products_product_idx",
+        "n|rel|public.collection_products_product_idx"
+      ],
+      "reads": [
+        "n|tbl|public.collection_products",
+        "n|sch|public",
+        "n|col|public.collection_products.product_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "collections",
+        "collections_status_idx"
+      ],
+      "writes": [
+        "s|idx|public.collections_status_idx",
+        "n|idx|public.collections_status_idx",
+        "e|idx|public.collections_status_idx",
+        "n|rel|public.collections_status_idx"
+      ],
+      "reads": [
+        "n|tbl|public.collections",
+        "n|sch|public",
+        "n|col|public.collections.status"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rfid_gate_events",
+        "rfid_gate_events_location_idx"
+      ],
+      "writes": [
+        "s|idx|public.rfid_gate_events_location_idx",
+        "n|idx|public.rfid_gate_events_location_idx",
+        "e|idx|public.rfid_gate_events_location_idx",
+        "n|rel|public.rfid_gate_events_location_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rfid_gate_events",
+        "n|sch|public",
+        "n|col|public.rfid_gate_events.location_id",
+        "n|col|public.rfid_gate_events.read_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rfid_tags",
+        "rfid_tags_epc_key"
+      ],
+      "writes": [
+        "s|idx|public.rfid_tags_epc_key",
+        "n|idx|public.rfid_tags_epc_key",
+        "e|idx|public.rfid_tags_epc_key",
+        "n|rel|public.rfid_tags_epc_key"
+      ],
+      "reads": [
+        "n|tbl|public.rfid_tags",
+        "n|sch|public",
+        "n|col|public.rfid_tags.epc"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rfid_tags",
+        "rfid_tags_item_idx"
+      ],
+      "writes": [
+        "s|idx|public.rfid_tags_item_idx",
+        "n|idx|public.rfid_tags_item_idx",
+        "e|idx|public.rfid_tags_item_idx",
+        "n|rel|public.rfid_tags_item_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rfid_tags",
+        "n|sch|public",
+        "n|col|public.rfid_tags.product_id",
+        "n|col|public.rfid_tags.variant_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rfid_tags",
+        "rfid_tags_location_idx"
+      ],
+      "writes": [
+        "s|idx|public.rfid_tags_location_idx",
+        "n|idx|public.rfid_tags_location_idx",
+        "e|idx|public.rfid_tags_location_idx",
+        "n|rel|public.rfid_tags_location_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rfid_tags",
+        "n|sch|public",
+        "n|col|public.rfid_tags.location_id",
+        "n|col|public.rfid_tags.status"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "product_part_numbers",
+        "product_part_numbers_product_number_key"
+      ],
+      "writes": [
+        "s|idx|public.product_part_numbers_product_number_key",
+        "n|idx|public.product_part_numbers_product_number_key",
+        "e|idx|public.product_part_numbers_product_number_key",
+        "n|rel|public.product_part_numbers_product_number_key"
+      ],
+      "reads": [
+        "n|tbl|public.product_part_numbers",
+        "n|sch|public",
+        "n|col|public.product_part_numbers.product_id",
+        "n|col|public.product_part_numbers.number_normalized"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "product_part_numbers",
+        "product_part_numbers_number_idx"
+      ],
+      "writes": [
+        "s|idx|public.product_part_numbers_number_idx",
+        "n|idx|public.product_part_numbers_number_idx",
+        "e|idx|public.product_part_numbers_number_idx",
+        "n|rel|public.product_part_numbers_number_idx"
+      ],
+      "reads": [
+        "n|tbl|public.product_part_numbers",
+        "n|sch|public",
+        "n|col|public.product_part_numbers.number_normalized"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "product_relations",
+        "product_relations_pair_key"
+      ],
+      "writes": [
+        "s|idx|public.product_relations_pair_key",
+        "n|idx|public.product_relations_pair_key",
+        "e|idx|public.product_relations_pair_key",
+        "n|rel|public.product_relations_pair_key"
+      ],
+      "reads": [
+        "n|tbl|public.product_relations",
+        "n|sch|public",
+        "n|col|public.product_relations.kind",
+        "n|col|public.product_relations.product_id",
+        "n|col|public.product_relations.related_product_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "product_relations",
+        "product_relations_superseded_key"
+      ],
+      "writes": [
+        "s|idx|public.product_relations_superseded_key",
+        "n|idx|public.product_relations_superseded_key",
+        "e|idx|public.product_relations_superseded_key",
+        "n|rel|public.product_relations_superseded_key"
+      ],
+      "reads": [
+        "n|tbl|public.product_relations",
+        "n|sch|public",
+        "n|col|public.product_relations.related_product_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "product_relations",
+        "product_relations_related_idx"
+      ],
+      "writes": [
+        "s|idx|public.product_relations_related_idx",
+        "n|idx|public.product_relations_related_idx",
+        "e|idx|public.product_relations_related_idx",
+        "n|rel|public.product_relations_related_idx"
+      ],
+      "reads": [
+        "n|tbl|public.product_relations",
+        "n|sch|public",
+        "n|col|public.product_relations.related_product_id",
+        "n|col|public.product_relations.kind"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "product_specs",
+        "product_specs_product_key"
+      ],
+      "writes": [
+        "s|idx|public.product_specs_product_key",
+        "n|idx|public.product_specs_product_key",
+        "e|idx|public.product_specs_product_key",
+        "n|rel|public.product_specs_product_key"
+      ],
+      "reads": [
+        "n|tbl|public.product_specs",
+        "n|sch|public",
+        "n|col|public.product_specs.product_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "spec_fields",
+        "spec_fields_key_key"
+      ],
+      "writes": [
+        "s|idx|public.spec_fields_key_key",
+        "n|idx|public.spec_fields_key_key",
+        "e|idx|public.spec_fields_key_key",
+        "n|rel|public.spec_fields_key_key"
+      ],
+      "reads": [
+        "n|tbl|public.spec_fields",
+        "n|sch|public",
+        "n|col|public.spec_fields.key"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "trade_type_terms",
+        "trade_type_terms_trade_type_key"
+      ],
+      "writes": [
+        "s|idx|public.trade_type_terms_trade_type_key",
+        "n|idx|public.trade_type_terms_trade_type_key",
+        "e|idx|public.trade_type_terms_trade_type_key",
+        "n|rel|public.trade_type_terms_trade_type_key"
+      ],
+      "reads": [
+        "n|tbl|public.trade_type_terms",
+        "n|sch|public",
+        "n|col|public.trade_type_terms.trade_type"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "medicine_ingredients"
+      ],
+      "writes": [
+        "s|fk|public.medicine_ingredients.medicine_ingredients_product_id_fkey",
+        "n|fk|public.medicine_ingredients.medicine_ingredients_product_id_fkey",
+        "e|fk|public.medicine_ingredients.medicine_ingredients_product_id_fkey",
+        "n|con|public.medicine_ingredients.medicine_ingredients_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.medicine_ingredients",
+        "n|sch|public",
+        "n|tbl|public.medicine_profiles",
+        "n|sch|public",
+        "n|col|public.medicine_ingredients.product_id",
+        "n|col|public.medicine_profiles.product_id",
+        "e|uniqueness|public.medicine_profiles.product_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "medicine_ingredients"
+      ],
+      "writes": [
+        "s|fk|public.medicine_ingredients.medicine_ingredients_generic_id_fkey",
+        "n|fk|public.medicine_ingredients.medicine_ingredients_generic_id_fkey",
+        "e|fk|public.medicine_ingredients.medicine_ingredients_generic_id_fkey",
+        "n|con|public.medicine_ingredients.medicine_ingredients_generic_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.medicine_ingredients",
+        "n|sch|public",
+        "n|tbl|public.medicine_generics",
+        "n|sch|public",
+        "n|col|public.medicine_ingredients.generic_id",
+        "n|col|public.medicine_generics.id",
+        "e|uniqueness|public.medicine_generics.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "medicine_lasa_links"
+      ],
+      "writes": [
+        "s|fk|public.medicine_lasa_links.medicine_lasa_links_product_id_fkey",
+        "n|fk|public.medicine_lasa_links.medicine_lasa_links_product_id_fkey",
+        "e|fk|public.medicine_lasa_links.medicine_lasa_links_product_id_fkey",
+        "n|con|public.medicine_lasa_links.medicine_lasa_links_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.medicine_lasa_links",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.medicine_lasa_links.product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "medicine_lasa_links"
+      ],
+      "writes": [
+        "s|fk|public.medicine_lasa_links.medicine_lasa_links_other_product_id_fkey",
+        "n|fk|public.medicine_lasa_links.medicine_lasa_links_other_product_id_fkey",
+        "e|fk|public.medicine_lasa_links.medicine_lasa_links_other_product_id_fkey",
+        "n|con|public.medicine_lasa_links.medicine_lasa_links_other_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.medicine_lasa_links",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.medicine_lasa_links.other_product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "medicine_profiles"
+      ],
+      "writes": [
+        "s|fk|public.medicine_profiles.medicine_profiles_product_id_fkey",
+        "n|fk|public.medicine_profiles.medicine_profiles_product_id_fkey",
+        "e|fk|public.medicine_profiles.medicine_profiles_product_id_fkey",
+        "n|con|public.medicine_profiles.medicine_profiles_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.medicine_profiles",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.medicine_profiles.product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "size_chart_links"
+      ],
+      "writes": [
+        "s|fk|public.size_chart_links.size_chart_links_chart_id_fkey",
+        "n|fk|public.size_chart_links.size_chart_links_chart_id_fkey",
+        "e|fk|public.size_chart_links.size_chart_links_chart_id_fkey",
+        "n|con|public.size_chart_links.size_chart_links_chart_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.size_chart_links",
+        "n|sch|public",
+        "n|tbl|public.size_charts",
+        "n|sch|public",
+        "n|col|public.size_chart_links.chart_id",
+        "n|col|public.size_charts.id",
+        "e|uniqueness|public.size_charts.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "size_chart_links"
+      ],
+      "writes": [
+        "s|fk|public.size_chart_links.size_chart_links_product_id_fkey",
+        "n|fk|public.size_chart_links.size_chart_links_product_id_fkey",
+        "e|fk|public.size_chart_links.size_chart_links_product_id_fkey",
+        "n|con|public.size_chart_links.size_chart_links_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.size_chart_links",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.size_chart_links.product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "size_chart_links"
+      ],
+      "writes": [
+        "s|fk|public.size_chart_links.size_chart_links_category_id_fkey",
+        "n|fk|public.size_chart_links.size_chart_links_category_id_fkey",
+        "e|fk|public.size_chart_links.size_chart_links_category_id_fkey",
+        "n|con|public.size_chart_links.size_chart_links_category_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.size_chart_links",
+        "n|sch|public",
+        "n|tbl|public.categories",
+        "n|sch|public",
+        "n|col|public.size_chart_links.category_id",
+        "n|col|public.categories.id",
+        "e|uniqueness|public.categories.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "style_attributes"
+      ],
+      "writes": [
+        "s|fk|public.style_attributes.style_attributes_product_id_fkey",
+        "n|fk|public.style_attributes.style_attributes_product_id_fkey",
+        "e|fk|public.style_attributes.style_attributes_product_id_fkey",
+        "n|con|public.style_attributes.style_attributes_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.style_attributes",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.style_attributes.product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "collection_products"
+      ],
+      "writes": [
+        "s|fk|public.collection_products.collection_products_collection_id_fkey",
+        "n|fk|public.collection_products.collection_products_collection_id_fkey",
+        "e|fk|public.collection_products.collection_products_collection_id_fkey",
+        "n|con|public.collection_products.collection_products_collection_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.collection_products",
+        "n|sch|public",
+        "n|tbl|public.collections",
+        "n|sch|public",
+        "n|col|public.collection_products.collection_id",
+        "n|col|public.collections.id",
+        "e|uniqueness|public.collections.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "collection_products"
+      ],
+      "writes": [
+        "s|fk|public.collection_products.collection_products_product_id_fkey",
+        "n|fk|public.collection_products.collection_products_product_id_fkey",
+        "e|fk|public.collection_products.collection_products_product_id_fkey",
+        "n|con|public.collection_products.collection_products_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.collection_products",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.collection_products.product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rfid_gate_events"
+      ],
+      "writes": [
+        "s|fk|public.rfid_gate_events.rfid_gate_events_location_id_fkey",
+        "n|fk|public.rfid_gate_events.rfid_gate_events_location_id_fkey",
+        "e|fk|public.rfid_gate_events.rfid_gate_events_location_id_fkey",
+        "n|con|public.rfid_gate_events.rfid_gate_events_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rfid_gate_events",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.rfid_gate_events.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rfid_tags"
+      ],
+      "writes": [
+        "s|fk|public.rfid_tags.rfid_tags_product_id_fkey",
+        "n|fk|public.rfid_tags.rfid_tags_product_id_fkey",
+        "e|fk|public.rfid_tags.rfid_tags_product_id_fkey",
+        "n|con|public.rfid_tags.rfid_tags_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rfid_tags",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.rfid_tags.product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rfid_tags"
+      ],
+      "writes": [
+        "s|fk|public.rfid_tags.rfid_tags_variant_id_fkey",
+        "n|fk|public.rfid_tags.rfid_tags_variant_id_fkey",
+        "e|fk|public.rfid_tags.rfid_tags_variant_id_fkey",
+        "n|con|public.rfid_tags.rfid_tags_variant_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rfid_tags",
+        "n|sch|public",
+        "n|tbl|public.product_variants",
+        "n|sch|public",
+        "n|col|public.rfid_tags.variant_id",
+        "n|col|public.product_variants.id",
+        "e|uniqueness|public.product_variants.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rfid_tags"
+      ],
+      "writes": [
+        "s|fk|public.rfid_tags.rfid_tags_location_id_fkey",
+        "n|fk|public.rfid_tags.rfid_tags_location_id_fkey",
+        "e|fk|public.rfid_tags.rfid_tags_location_id_fkey",
+        "n|con|public.rfid_tags.rfid_tags_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.rfid_tags",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.rfid_tags.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "product_part_numbers"
+      ],
+      "writes": [
+        "s|fk|public.product_part_numbers.product_part_numbers_product_id_fkey",
+        "n|fk|public.product_part_numbers.product_part_numbers_product_id_fkey",
+        "e|fk|public.product_part_numbers.product_part_numbers_product_id_fkey",
+        "n|con|public.product_part_numbers.product_part_numbers_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.product_part_numbers",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.product_part_numbers.product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "product_relations"
+      ],
+      "writes": [
+        "s|fk|public.product_relations.product_relations_product_id_fkey",
+        "n|fk|public.product_relations.product_relations_product_id_fkey",
+        "e|fk|public.product_relations.product_relations_product_id_fkey",
+        "n|con|public.product_relations.product_relations_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.product_relations",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.product_relations.product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "product_relations"
+      ],
+      "writes": [
+        "s|fk|public.product_relations.product_relations_related_product_id_fkey",
+        "n|fk|public.product_relations.product_relations_related_product_id_fkey",
+        "e|fk|public.product_relations.product_relations_related_product_id_fkey",
+        "n|con|public.product_relations.product_relations_related_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.product_relations",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.product_relations.related_product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "product_specs"
+      ],
+      "writes": [
+        "s|fk|public.product_specs.product_specs_product_id_fkey",
+        "n|fk|public.product_specs.product_specs_product_id_fkey",
+        "e|fk|public.product_specs.product_specs_product_id_fkey",
+        "n|con|public.product_specs.product_specs_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.product_specs",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.product_specs.product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "medicine_generics",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "medicine_ingredients",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "medicine_lasa_links",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "medicine_profiles",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "size_chart_links",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "size_charts",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "style_attributes",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "collection_products",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "collections",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "rfid_gate_events",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "rfid_tags",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "product_part_numbers",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "product_relations",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "product_specs",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "spec_fields",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "trade_type_terms",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "tare_qty",
+        "type": "numeric(20,6)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "trade_type",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_lines",
+        "name": "gross_qty",
+        "type": "numeric(20,6)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_lines",
+        "name": "tare_qty",
+        "type": "numeric(20,6)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_lines",
+        "name": "tare_source",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_return_lines",
+        "name": "gross_qty",
+        "type": "numeric(20,6)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_return_lines",
+        "name": "tare_qty",
+        "type": "numeric(20,6)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_returns",
+        "name": "gift_receipt",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "false",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_generics",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_generics",
+        "name": "name",
+        "type": "varchar(120)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_generics",
+        "name": "name_key",
+        "type": "varchar(120)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_generics",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'active'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_generics",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_generics",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "generic_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "position",
+        "type": "smallint",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "strength",
+        "type": "numeric(20,6)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "strength_unit",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_lasa_links",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_lasa_links",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_lasa_links",
+        "name": "other_product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_lasa_links",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_lasa_links",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_profiles",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_profiles",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_profiles",
+        "name": "dosage_form",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_profiles",
+        "name": "prescription_required",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "false",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_profiles",
+        "name": "controlled",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "false",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_profiles",
+        "name": "high_risk",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "false",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_profiles",
+        "name": "storage",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_profiles",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_profiles",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_chart_links",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_chart_links",
+        "name": "chart_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_chart_links",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_chart_links",
+        "name": "category_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_chart_links",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_chart_links",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_charts",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_charts",
+        "name": "name",
+        "type": "varchar(120)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_charts",
+        "name": "unit",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'cm'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_charts",
+        "name": "measurements",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'[]'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_charts",
+        "name": "rows",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'[]'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_charts",
+        "name": "note",
+        "type": "varchar(500)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_charts",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'active'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_charts",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_charts",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "fabric",
+        "type": "varchar(80)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "fit",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "neckline",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "sleeve",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "gender",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "age_from",
+        "type": "smallint",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "age_to",
+        "type": "smallint",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collection_products",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collection_products",
+        "name": "collection_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collection_products",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collection_products",
+        "name": "position",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collection_products",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collection_products",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "name",
+        "type": "varchar(120)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "season",
+        "type": "varchar(60)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "starts_on",
+        "type": "date",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "ends_on",
+        "type": "date",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "target_units",
+        "type": "numeric(20,6)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "target_sales",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "note",
+        "type": "varchar(500)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'active'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_gate_events",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_gate_events",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_gate_events",
+        "name": "epc",
+        "type": "varchar(64)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_gate_events",
+        "name": "tag_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_gate_events",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_gate_events",
+        "name": "variant_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_gate_events",
+        "name": "outcome",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_gate_events",
+        "name": "read_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_gate_events",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_gate_events",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "epc",
+        "type": "varchar(64)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "variant_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'in_stock'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "sale_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "sold_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "last_seen_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "kind",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'oem'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "number",
+        "type": "varchar(60)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "number_normalized",
+        "type": "varchar(60)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "maker",
+        "type": "varchar(80)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'active'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "kind",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "related_product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "note",
+        "type": "varchar(200)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "sort_order",
+        "type": "smallint",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "0",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'active'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "created_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "voided_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_specs",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_specs",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_specs",
+        "name": "values",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_specs",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_specs",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "key",
+        "type": "varchar(40)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "label",
+        "type": "varchar(80)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "kind",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "unit",
+        "type": "varchar(16)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "choices",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'[]'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "template",
+        "type": "varchar(40)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "sort_order",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "0",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'active'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "filterable",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "true",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "comparable",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "true",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "trade_type_terms",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "trade_type_terms",
+        "name": "trade_type",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "trade_type_terms",
+        "name": "price_list_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "trade_type_terms",
+        "name": "credit_limit",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "trade_type_terms",
+        "name": "payment_terms_days",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "trade_type_terms",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "trade_type_terms",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_generics",
+        "name": "medicine_generics_name_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "name_key",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "medicine_ingredients_generic_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "generic_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "medicine_ingredients_generic_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "generic_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_lasa_links",
+        "name": "medicine_lasa_links_pair_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "other_product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_lasa_links",
+        "name": "medicine_lasa_links_other_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "other_product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_profiles",
+        "name": "medicine_profiles_storage_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "storage",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_profiles",
+        "name": "medicine_profiles_product_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_chart_links",
+        "name": "size_chart_links_product_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"product_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_chart_links",
+        "name": "size_chart_links_category_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "category_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"category_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_chart_links",
+        "name": "size_chart_links_chart_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "chart_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "style_attributes_product_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collection_products",
+        "name": "collection_products_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "collection_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collection_products",
+        "name": "collection_products_product_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "collections_status_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_gate_events",
+        "name": "rfid_gate_events_location_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "read_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "rfid_tags_epc_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "epc",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "rfid_tags_item_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "variant_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "rfid_tags_location_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "product_part_numbers_product_number_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "number_normalized",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"status\" = 'active'",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "product_part_numbers_number_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "number_normalized",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "product_relations_pair_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "kind",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "related_product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"status\" = 'active'",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "product_relations_superseded_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "related_product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"kind\" = 'supersedes' and \"status\" = 'active'",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "product_relations_related_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "related_product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "kind",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_specs",
+        "name": "product_specs_product_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "spec_fields_key_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "key",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "trade_type_terms",
+        "name": "trade_type_terms_trade_type_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "trade_type",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "medicine_ingredients_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "medicine_profiles",
+        "columnsTo": [
+          "product_id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "medicine_ingredients_generic_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "generic_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "medicine_generics",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_lasa_links",
+        "name": "medicine_lasa_links_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_lasa_links",
+        "name": "medicine_lasa_links_other_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "other_product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_profiles",
+        "name": "medicine_profiles_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_chart_links",
+        "name": "size_chart_links_chart_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "chart_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "size_charts",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_chart_links",
+        "name": "size_chart_links_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_chart_links",
+        "name": "size_chart_links_category_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "category_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "categories",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "style_attributes_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collection_products",
+        "name": "collection_products_collection_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "collection_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "collections",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collection_products",
+        "name": "collection_products_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_gate_events",
+        "name": "rfid_gate_events_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "rfid_tags_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "rfid_tags_variant_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "variant_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "product_variants",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "rfid_tags_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "product_part_numbers_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "product_relations_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "product_relations_related_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "related_product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_specs",
+        "name": "product_specs_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_generics",
+        "name": "medicine_generics_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "medicine_ingredients_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_lasa_links",
+        "name": "medicine_lasa_links_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_profiles",
+        "name": "medicine_profiles_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_chart_links",
+        "name": "size_chart_links_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_charts",
+        "name": "size_charts_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "style_attributes_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collection_products",
+        "name": "collection_products_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "collections_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_gate_events",
+        "name": "rfid_gate_events_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "rfid_tags_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "product_part_numbers_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "product_relations_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_specs",
+        "name": "product_specs_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "spec_fields_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "trade_type_terms",
+        "name": "trade_type_terms_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_generics",
+        "name": "medicine_generics_status_check",
+        "value": "\"status\" in ('active', 'archived')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_generics",
+        "name": "medicine_generics_name_check",
+        "value": "length(btrim(\"name\")) > 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "medicine_ingredients_unit_check",
+        "value": "\"strength_unit\" is null or \"strength_unit\" in ('mg', 'g', 'mcg', 'ml', 'mg/ml', 'mg/5ml', 'iu', '%', 'mmol')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "medicine_ingredients_strength_check",
+        "value": "(\"strength\" is null) = (\"strength_unit\" is null) and coalesce(\"strength\", 1) > 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_ingredients",
+        "name": "medicine_ingredients_position_check",
+        "value": "\"position\" >= 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_lasa_links",
+        "name": "medicine_lasa_links_order_check",
+        "value": "\"product_id\" < \"other_product_id\"",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_profiles",
+        "name": "medicine_profiles_dosage_form_check",
+        "value": "\"dosage_form\" is null or \"dosage_form\" in ('tablet', 'capsule', 'syrup', 'suspension', 'solution', 'drops', 'injection', 'infusion', 'inhaler', 'nasal_spray', 'cream', 'ointment', 'gel', 'lotion', 'powder', 'sachet', 'suppository', 'patch', 'other')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "medicine_profiles",
+        "name": "medicine_profiles_storage_check",
+        "value": "\"storage\" is null or \"storage\" in ('room', 'refrigerated', 'frozen')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_chart_links",
+        "name": "size_chart_links_target_check",
+        "value": "(\"product_id\" is null) <> (\"category_id\" is null)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_charts",
+        "name": "size_charts_unit_check",
+        "value": "\"unit\" in ('cm', 'in')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_charts",
+        "name": "size_charts_status_check",
+        "value": "\"status\" in ('active', 'archived')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_charts",
+        "name": "size_charts_name_check",
+        "value": "length(btrim(\"name\")) > 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "size_charts",
+        "name": "size_charts_shape_check",
+        "value": "jsonb_typeof(\"measurements\") = 'array' and jsonb_typeof(\"rows\") = 'array'",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "style_attributes_fit_check",
+        "value": "\"fit\" is null or \"fit\" in ('slim', 'regular', 'relaxed', 'oversized')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "style_attributes_neckline_check",
+        "value": "\"neckline\" is null or \"neckline\" in ('round', 'v_neck', 'collar', 'mandarin', 'hooded', 'boat', 'square', 'other')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "style_attributes_sleeve_check",
+        "value": "\"sleeve\" is null or \"sleeve\" in ('sleeveless', 'short', 'three_quarter', 'long')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "style_attributes_gender_check",
+        "value": "\"gender\" is null or \"gender\" in ('men', 'women', 'unisex', 'boys', 'girls', 'kids')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "style_attributes",
+        "name": "style_attributes_age_check",
+        "value": "(\"age_from\" is null or \"age_from\" between 0 and 99) and (\"age_to\" is null or \"age_to\" between 0 and 99) and (\"age_from\" is null or \"age_to\" is null or \"age_from\" <= \"age_to\")",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "collections_status_check",
+        "value": "\"status\" in ('active', 'archived')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "collections_name_check",
+        "value": "length(btrim(\"name\")) > 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "collections_days_check",
+        "value": "\"starts_on\" is null or \"ends_on\" is null or \"starts_on\" <= \"ends_on\"",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "collections",
+        "name": "collections_targets_check",
+        "value": "coalesce(\"target_units\", 0) >= 0 and coalesce(\"target_sales\", 0) >= 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_gate_events",
+        "name": "rfid_gate_events_outcome_check",
+        "value": "\"outcome\" in ('alert', 'sold', 'unknown', 'void')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "rfid_tags_status_check",
+        "value": "\"status\" in ('in_stock', 'sold', 'void')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rfid_tags",
+        "name": "rfid_tags_epc_check",
+        "value": "\"epc\" ~ '^[0-9A-F]{8,64}$'",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "product_part_numbers_kind_check",
+        "value": "\"kind\" in ('oem', 'aftermarket', 'old', 'maker')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "product_part_numbers_status_check",
+        "value": "\"status\" in ('active', 'void')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_part_numbers",
+        "name": "product_part_numbers_number_check",
+        "value": "length(btrim(\"number\")) > 0 and \"number_normalized\" ~ '^[A-Z0-9]{1,60}$'",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "product_relations_kind_check",
+        "value": "\"kind\" in ('compatible_with', 'supersedes', 'alternate')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "product_relations_status_check",
+        "value": "\"status\" in ('active', 'void')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "product_relations_self_check",
+        "value": "\"product_id\" <> \"related_product_id\"",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_relations",
+        "name": "product_relations_order_check",
+        "value": "\"kind\" = 'supersedes' or \"product_id\" < \"related_product_id\"",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "product_specs",
+        "name": "product_specs_values_check",
+        "value": "jsonb_typeof(\"values\") = 'object'",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "spec_fields_kind_check",
+        "value": "\"kind\" in ('number', 'text', 'choice', 'yes_no')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "spec_fields_status_check",
+        "value": "\"status\" in ('active', 'archived')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "spec_fields_key_check",
+        "value": "\"key\" ~ '^[a-z][a-z0-9_]{0,39}$'",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "spec_fields_label_check",
+        "value": "length(btrim(\"label\")) > 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "spec_fields",
+        "name": "spec_fields_choices_check",
+        "value": "jsonb_typeof(\"choices\") = 'array' and (\"kind\" = 'choice') = (jsonb_array_length(\"choices\") > 0)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "trade_type_terms",
+        "name": "trade_type_terms_trade_type_check",
+        "value": "\"trade_type\" ~ '^[a-z][a-z0-9_]{0,39}$'",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "trade_type_terms",
+        "name": "trade_type_terms_credit_limit_check",
+        "value": "\"credit_limit\" is null or \"credit_limit\" >= 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "trade_type_terms",
+        "name": "trade_type_terms_payment_terms_check",
+        "value": "\"payment_terms_days\" is null or \"payment_terms_days\" between 0 and 3650",
+        "entityType": "checks"
+      }
+    }
+  ]
+}

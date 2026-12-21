@@ -1,0 +1,5 @@
+import { AdminListSkeleton } from "@/components/common/admin-list-skeleton";
+
+export default function TransfersLoading() {
+  return <AdminListSkeleton stats={0} columns={5} rows={8} tabs={6} />;
+}

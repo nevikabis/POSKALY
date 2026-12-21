@@ -1,0 +1,1 @@
+ALTER TABLE "roles" DROP CONSTRAINT "roles_dashboard_focus_check", ADD CONSTRAINT "roles_dashboard_focus_check" CHECK ("dashboard_focus" in ('overview', 'till', 'stock', 'purchasing', 'finance', 'hr'));

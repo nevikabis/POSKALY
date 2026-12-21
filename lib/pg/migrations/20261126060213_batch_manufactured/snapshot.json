@@ -1,0 +1,214 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "3724dbce-15d9-4935-a8b7-768fbaa04361",
+  "prevIds": [
+    "bd4ef195-d7df-4bed-89ff-ed045a830c27",
+    "f7a3b6d9-6b3a-4e3a-bdcb-f8d6932d8677",
+    "5dc3da4f-42af-4c6f-be6c-09df421eab2a"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "products",
+        "shelf_life_days"
+      ],
+      "writes": [
+        "s|col|public.products.shelf_life_days",
+        "n|col|public.products.shelf_life_days",
+        "e|col|public.products.shelf_life_days"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "goods_receipt_lines",
+        "manufactured_date"
+      ],
+      "writes": [
+        "s|col|public.goods_receipt_lines.manufactured_date",
+        "n|col|public.goods_receipt_lines.manufactured_date",
+        "e|col|public.goods_receipt_lines.manufactured_date"
+      ],
+      "reads": [
+        "n|tbl|public.goods_receipt_lines",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "stock_adjustment_lines",
+        "manufactured_date"
+      ],
+      "writes": [
+        "s|col|public.stock_adjustment_lines.manufactured_date",
+        "n|col|public.stock_adjustment_lines.manufactured_date",
+        "e|col|public.stock_adjustment_lines.manufactured_date"
+      ],
+      "reads": [
+        "n|tbl|public.stock_adjustment_lines",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "stock_batches",
+        "manufactured"
+      ],
+      "writes": [
+        "s|col|public.stock_batches.manufactured",
+        "n|col|public.stock_batches.manufactured",
+        "e|col|public.stock_batches.manufactured"
+      ],
+      "reads": [
+        "n|tbl|public.stock_batches",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "sale_line_batches",
+        "manufactured"
+      ],
+      "writes": [
+        "s|col|public.sale_line_batches.manufactured",
+        "n|col|public.sale_line_batches.manufactured",
+        "e|col|public.sale_line_batches.manufactured"
+      ],
+      "reads": [
+        "n|tbl|public.sale_line_batches",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "products"
+      ],
+      "writes": [
+        "s|ck|public.products.products_shelf_life_days_check",
+        "n|ck|public.products.products_shelf_life_days_check",
+        "e|ck|public.products.products_shelf_life_days_check",
+        "n|con|public.products.products_shelf_life_days_check"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.products.shelf_life_days"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "shelf_life_days",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "goods_receipt_lines",
+        "name": "manufactured_date",
+        "type": "date",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_adjustment_lines",
+        "name": "manufactured_date",
+        "type": "date",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_batches",
+        "name": "manufactured",
+        "type": "date",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_line_batches",
+        "name": "manufactured",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "products_shelf_life_days_check",
+        "value": "\"shelf_life_days\" is null or \"shelf_life_days\" between 1 and 10950",
+        "entityType": "checks"
+      }
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+# Checks every pull request with the gates a release is held to. `next build`
+# skips the type check by design (next.config.ts), so the type check, the
+# linter and the tests only ever run here or by hand.
+name: CI
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Type check, lint, test
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up pnpm # version comes from package.json's packageManager
+        uses: pnpm/action-setup@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Type check
+        run: NODE_OPTIONS=--max-old-space-size=8192 pnpm typecheck
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Test
+        run: pnpm test
+
+      - name: Locale files
+        run: pnpm check:i18n
+
+      - name: Copied-source map
+        run: pnpm source:verify
+
+  database:
+    name: PostgreSQL ${{ matrix.postgres }}, migrations and suites
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        # 16 is the oldest release buyers are told they can use; 17 is what
+        # posify itself runs on.
+        postgres: ["16", "17"]
+    services:
+      postgres:
+        image: postgres:${{ matrix.postgres }}
+        env:
+          POSTGRES_USER: posify
+          POSTGRES_PASSWORD: posify
+          POSTGRES_DB: posify_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U posify -d posify_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+      # test:pg takes only a database on 127.0.0.1 whose name ends in _test,
+      # and empties it before every file.
+      POSIFY_PG_TEST_URL: postgresql://posify:posify@127.0.0.1:5432/posify_test
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      # The committed SQL is the schema: drizzle-kit finds nothing in
+      # lib/pg/schema that no migration carries. Neither command writes a
+      # file or opens a connection.
+      - name: Migrations match the schema
+        run: |
+          pnpm exec drizzle-kit check
+          plan="$(pnpm exec drizzle-kit generate --explain --output json)"
+          if [[ "$plan" != *'"status":"no_changes"'* ]]; then
+            printf '%s\n' "$plan"
+            echo "::error::lib/pg/schema has changes that no migration in lib/pg/migrations carries. Run drizzle-kit generate, read the SQL in full, and commit it with the schema change."
+            exit 1
+          fi
+
+      # What a new install does: the committed SQL, through the same runner
+      # buyers use, into an empty database. A second run must find nothing.
+      - name: Apply the migrations to an empty database
+        env:
+          DATABASE_URL: ${{ env.POSIFY_PG_TEST_URL }}
+        run: |
+          pnpm db:migrate --list
+          pnpm db:migrate
+          second="$(pnpm db:migrate)"
+          printf '%s\n' "$second"
+          if [[ "$second" != *"Nothing to apply"* ]]; then
+            echo "::error::A second pnpm db:migrate applied something: the migrations are not recorded as applied."
+            exit 1
+          fi
+
+      - name: PostgreSQL suites
+        run: pnpm test:pg
+
+  build:
+    name: Build, preloaded chunks
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      # Runs `next build` with DATABASE_URL pointed at a listener that only
+      # counts connections: the build must make none. No database is needed.
+      - name: Build without a database
+        run: pnpm check:build-db
+
+      - name: Check preloaded chunks
+        run: pnpm check:chunks

@@ -1,0 +1,2096 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "2cffde15-758d-485d-a499-ad6d682827f2",
+  "prevIds": [
+    "0f14361b-3381-4c6a-867e-713f5b17bdab"
+  ],
+  "footprints": [
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "tax_group_branch_overrides"
+      ],
+      "writes": [
+        "s|tbl|public.tax_group_branch_overrides",
+        "n|tbl|public.tax_group_branch_overrides",
+        "e|tbl|public.tax_group_branch_overrides",
+        "n|rel|public.tax_group_branch_overrides",
+        "n|type|public.tax_group_branch_overrides",
+        "n|rel|public.tax_group_branch_overrides_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "tax_settlements"
+      ],
+      "writes": [
+        "s|tbl|public.tax_settlements",
+        "n|tbl|public.tax_settlements",
+        "e|tbl|public.tax_settlements",
+        "n|rel|public.tax_settlements",
+        "n|type|public.tax_settlements",
+        "n|rel|public.tax_settlements_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "locations",
+        "tax_registration_number"
+      ],
+      "writes": [
+        "s|col|public.locations.tax_registration_number",
+        "n|col|public.locations.tax_registration_number",
+        "e|col|public.locations.tax_registration_number"
+      ],
+      "reads": [
+        "n|tbl|public.locations",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "tax_groups",
+        "treatment"
+      ],
+      "writes": [
+        "s|col|public.tax_groups.treatment",
+        "n|col|public.tax_groups.treatment",
+        "e|col|public.tax_groups.treatment"
+      ],
+      "reads": [
+        "n|tbl|public.tax_groups",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "tax_rates",
+        "kind"
+      ],
+      "writes": [
+        "s|col|public.tax_rates.kind",
+        "n|col|public.tax_rates.kind",
+        "e|col|public.tax_rates.kind"
+      ],
+      "reads": [
+        "n|tbl|public.tax_rates",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "tax_rates",
+        "amount"
+      ],
+      "writes": [
+        "s|col|public.tax_rates.amount",
+        "n|col|public.tax_rates.amount",
+        "e|col|public.tax_rates.amount"
+      ],
+      "reads": [
+        "n|tbl|public.tax_rates",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "tax_rates",
+        "scheduled_amount"
+      ],
+      "writes": [
+        "s|col|public.tax_rates.scheduled_amount",
+        "n|col|public.tax_rates.scheduled_amount",
+        "e|col|public.tax_rates.scheduled_amount"
+      ],
+      "reads": [
+        "n|tbl|public.tax_rates",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "tax_rates",
+        "scheduled_until"
+      ],
+      "writes": [
+        "s|col|public.tax_rates.scheduled_until",
+        "n|col|public.tax_rates.scheduled_until",
+        "e|col|public.tax_rates.scheduled_until"
+      ],
+      "reads": [
+        "n|tbl|public.tax_rates",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "tax_exempt_reference"
+      ],
+      "writes": [
+        "s|col|public.customers.tax_exempt_reference",
+        "n|col|public.customers.tax_exempt_reference",
+        "e|col|public.customers.tax_exempt_reference"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "tax_exempt_until"
+      ],
+      "writes": [
+        "s|col|public.customers.tax_exempt_until",
+        "n|col|public.customers.tax_exempt_until",
+        "e|col|public.customers.tax_exempt_until"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "suppliers",
+        "reverse_charge"
+      ],
+      "writes": [
+        "s|col|public.suppliers.reverse_charge",
+        "n|col|public.suppliers.reverse_charge",
+        "e|col|public.suppliers.reverse_charge"
+      ],
+      "reads": [
+        "n|tbl|public.suppliers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "suppliers",
+        "withholding_rate_id"
+      ],
+      "writes": [
+        "s|col|public.suppliers.withholding_rate_id",
+        "n|col|public.suppliers.withholding_rate_id",
+        "e|col|public.suppliers.withholding_rate_id"
+      ],
+      "reads": [
+        "n|tbl|public.suppliers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "purchase_returns",
+        "reverse_charge_tax"
+      ],
+      "writes": [
+        "s|col|public.purchase_returns.reverse_charge_tax",
+        "n|col|public.purchase_returns.reverse_charge_tax",
+        "e|col|public.purchase_returns.reverse_charge_tax"
+      ],
+      "reads": [
+        "n|tbl|public.purchase_returns",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "supplier_bills",
+        "reverse_charge"
+      ],
+      "writes": [
+        "s|col|public.supplier_bills.reverse_charge",
+        "n|col|public.supplier_bills.reverse_charge",
+        "e|col|public.supplier_bills.reverse_charge"
+      ],
+      "reads": [
+        "n|tbl|public.supplier_bills",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "supplier_payments",
+        "withheld_amount"
+      ],
+      "writes": [
+        "s|col|public.supplier_payments.withheld_amount",
+        "n|col|public.supplier_payments.withheld_amount",
+        "e|col|public.supplier_payments.withheld_amount"
+      ],
+      "reads": [
+        "n|tbl|public.supplier_payments",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "supplier_payments",
+        "withholding_rate_id"
+      ],
+      "writes": [
+        "s|col|public.supplier_payments.withholding_rate_id",
+        "n|col|public.supplier_payments.withholding_rate_id",
+        "e|col|public.supplier_payments.withholding_rate_id"
+      ],
+      "reads": [
+        "n|tbl|public.supplier_payments",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "supplier_payments",
+        "withholding_name"
+      ],
+      "writes": [
+        "s|col|public.supplier_payments.withholding_name",
+        "n|col|public.supplier_payments.withholding_name",
+        "e|col|public.supplier_payments.withholding_name"
+      ],
+      "reads": [
+        "n|tbl|public.supplier_payments",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "supplier_payments",
+        "withholding_rate"
+      ],
+      "writes": [
+        "s|col|public.supplier_payments.withholding_rate",
+        "n|col|public.supplier_payments.withholding_rate",
+        "e|col|public.supplier_payments.withholding_rate"
+      ],
+      "reads": [
+        "n|tbl|public.supplier_payments",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "sale_line_taxes",
+        "fixed_amount"
+      ],
+      "writes": [
+        "s|col|public.sale_line_taxes.fixed_amount",
+        "n|col|public.sale_line_taxes.fixed_amount",
+        "e|col|public.sale_line_taxes.fixed_amount"
+      ],
+      "reads": [
+        "n|tbl|public.sale_line_taxes",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "sale_lines",
+        "tax_treatment"
+      ],
+      "writes": [
+        "s|col|public.sale_lines.tax_treatment",
+        "n|col|public.sale_lines.tax_treatment",
+        "e|col|public.sale_lines.tax_treatment"
+      ],
+      "reads": [
+        "n|tbl|public.sale_lines",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "sales",
+        "customer_tax_id"
+      ],
+      "writes": [
+        "s|col|public.sales.customer_tax_id",
+        "n|col|public.sales.customer_tax_id",
+        "e|col|public.sales.customer_tax_id"
+      ],
+      "reads": [
+        "n|tbl|public.sales",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "expenses",
+        "tax_amount"
+      ],
+      "writes": [
+        "s|col|public.expenses.tax_amount",
+        "n|col|public.expenses.tax_amount",
+        "e|col|public.expenses.tax_amount"
+      ],
+      "reads": [
+        "n|tbl|public.expenses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "expenses",
+        "tax"
+      ],
+      "writes": [
+        "s|col|public.expenses.tax",
+        "n|col|public.expenses.tax",
+        "e|col|public.expenses.tax"
+      ],
+      "reads": [
+        "n|tbl|public.expenses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "tax_group_branch_overrides",
+        "tax_group_branch_overrides_location_from_key"
+      ],
+      "writes": [
+        "s|idx|public.tax_group_branch_overrides_location_from_key",
+        "n|idx|public.tax_group_branch_overrides_location_from_key",
+        "e|idx|public.tax_group_branch_overrides_location_from_key",
+        "n|rel|public.tax_group_branch_overrides_location_from_key"
+      ],
+      "reads": [
+        "n|tbl|public.tax_group_branch_overrides",
+        "n|sch|public",
+        "n|col|public.tax_group_branch_overrides.location_id",
+        "n|col|public.tax_group_branch_overrides.from_group_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "tax_group_branch_overrides",
+        "tax_group_branch_overrides_to_group_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.tax_group_branch_overrides_to_group_id_idx",
+        "n|idx|public.tax_group_branch_overrides_to_group_id_idx",
+        "e|idx|public.tax_group_branch_overrides_to_group_id_idx",
+        "n|rel|public.tax_group_branch_overrides_to_group_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.tax_group_branch_overrides",
+        "n|sch|public",
+        "n|col|public.tax_group_branch_overrides.to_group_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "tax_settlements",
+        "tax_settlements_number_key"
+      ],
+      "writes": [
+        "s|idx|public.tax_settlements_number_key",
+        "n|idx|public.tax_settlements_number_key",
+        "e|idx|public.tax_settlements_number_key",
+        "n|rel|public.tax_settlements_number_key"
+      ],
+      "reads": [
+        "n|tbl|public.tax_settlements",
+        "n|sch|public",
+        "n|col|public.tax_settlements.number"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "tax_settlements",
+        "tax_settlements_day_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.tax_settlements_day_id_idx",
+        "n|idx|public.tax_settlements_day_id_idx",
+        "e|idx|public.tax_settlements_day_id_idx",
+        "n|rel|public.tax_settlements_day_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.tax_settlements",
+        "n|sch|public",
+        "n|col|public.tax_settlements.day",
+        "n|col|public.tax_settlements.id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "tax_settlements",
+        "tax_settlements_request_key_key"
+      ],
+      "writes": [
+        "s|idx|public.tax_settlements_request_key_key",
+        "n|idx|public.tax_settlements_request_key_key",
+        "e|idx|public.tax_settlements_request_key_key",
+        "n|rel|public.tax_settlements_request_key_key"
+      ],
+      "reads": [
+        "n|tbl|public.tax_settlements",
+        "n|sch|public",
+        "n|col|public.tax_settlements.request_key"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "tax_group_branch_overrides"
+      ],
+      "writes": [
+        "s|fk|public.tax_group_branch_overrides.tax_group_branch_overrides_location_id_locations_id_fkey",
+        "n|fk|public.tax_group_branch_overrides.tax_group_branch_overrides_location_id_locations_id_fkey",
+        "e|fk|public.tax_group_branch_overrides.tax_group_branch_overrides_location_id_locations_id_fkey",
+        "n|con|public.tax_group_branch_overrides.tax_group_branch_overrides_location_id_locations_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.tax_group_branch_overrides",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.tax_group_branch_overrides.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "tax_group_branch_overrides"
+      ],
+      "writes": [
+        "s|fk|public.tax_group_branch_overrides.tax_group_branch_overrides_from_group_id_tax_groups_id_fkey",
+        "n|fk|public.tax_group_branch_overrides.tax_group_branch_overrides_from_group_id_tax_groups_id_fkey",
+        "e|fk|public.tax_group_branch_overrides.tax_group_branch_overrides_from_group_id_tax_groups_id_fkey",
+        "n|con|public.tax_group_branch_overrides.tax_group_branch_overrides_from_group_id_tax_groups_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.tax_group_branch_overrides",
+        "n|sch|public",
+        "n|tbl|public.tax_groups",
+        "n|sch|public",
+        "n|col|public.tax_group_branch_overrides.from_group_id",
+        "n|col|public.tax_groups.id",
+        "e|uniqueness|public.tax_groups.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "tax_group_branch_overrides"
+      ],
+      "writes": [
+        "s|fk|public.tax_group_branch_overrides.tax_group_branch_overrides_to_group_id_tax_groups_id_fkey",
+        "n|fk|public.tax_group_branch_overrides.tax_group_branch_overrides_to_group_id_tax_groups_id_fkey",
+        "e|fk|public.tax_group_branch_overrides.tax_group_branch_overrides_to_group_id_tax_groups_id_fkey",
+        "n|con|public.tax_group_branch_overrides.tax_group_branch_overrides_to_group_id_tax_groups_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.tax_group_branch_overrides",
+        "n|sch|public",
+        "n|tbl|public.tax_groups",
+        "n|sch|public",
+        "n|col|public.tax_group_branch_overrides.to_group_id",
+        "n|col|public.tax_groups.id",
+        "e|uniqueness|public.tax_groups.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "tax_settlements"
+      ],
+      "writes": [
+        "s|fk|public.tax_settlements.tax_settlements_account_id_ledger_accounts_id_fkey",
+        "n|fk|public.tax_settlements.tax_settlements_account_id_ledger_accounts_id_fkey",
+        "e|fk|public.tax_settlements.tax_settlements_account_id_ledger_accounts_id_fkey",
+        "n|con|public.tax_settlements.tax_settlements_account_id_ledger_accounts_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.tax_settlements",
+        "n|sch|public",
+        "n|tbl|public.ledger_accounts",
+        "n|sch|public",
+        "n|col|public.tax_settlements.account_id",
+        "n|col|public.ledger_accounts.id",
+        "e|uniqueness|public.ledger_accounts.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "tax_settlements"
+      ],
+      "writes": [
+        "s|fk|public.tax_settlements.tax_settlements_account_location_id_fkey",
+        "n|fk|public.tax_settlements.tax_settlements_account_location_id_fkey",
+        "e|fk|public.tax_settlements.tax_settlements_account_location_id_fkey",
+        "n|con|public.tax_settlements.tax_settlements_account_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.tax_settlements",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.tax_settlements.account_location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "tax_settlements"
+      ],
+      "writes": [
+        "s|fk|public.tax_settlements.tax_settlements_reversed_by_user_id_fkey",
+        "n|fk|public.tax_settlements.tax_settlements_reversed_by_user_id_fkey",
+        "e|fk|public.tax_settlements.tax_settlements_reversed_by_user_id_fkey",
+        "n|con|public.tax_settlements.tax_settlements_reversed_by_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.tax_settlements",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.tax_settlements.reversed_by_user_id",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "tax_settlements"
+      ],
+      "writes": [
+        "s|fk|public.tax_settlements.tax_settlements_created_by_user_id_fkey",
+        "n|fk|public.tax_settlements.tax_settlements_created_by_user_id_fkey",
+        "e|fk|public.tax_settlements.tax_settlements_created_by_user_id_fkey",
+        "n|con|public.tax_settlements.tax_settlements_created_by_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.tax_settlements",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.tax_settlements.created_by_user_id",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "tax_groups"
+      ],
+      "writes": [
+        "s|ck|public.tax_groups.tax_groups_treatment_check",
+        "n|ck|public.tax_groups.tax_groups_treatment_check",
+        "e|ck|public.tax_groups.tax_groups_treatment_check",
+        "n|con|public.tax_groups.tax_groups_treatment_check"
+      ],
+      "reads": [
+        "n|tbl|public.tax_groups",
+        "n|sch|public",
+        "n|col|public.tax_groups.treatment"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "tax_rates"
+      ],
+      "writes": [
+        "s|ck|public.tax_rates.tax_rates_kind_check",
+        "n|ck|public.tax_rates.tax_rates_kind_check",
+        "e|ck|public.tax_rates.tax_rates_kind_check",
+        "n|con|public.tax_rates.tax_rates_kind_check"
+      ],
+      "reads": [
+        "n|tbl|public.tax_rates",
+        "n|sch|public",
+        "n|col|public.tax_rates.kind"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "supplier_payments"
+      ],
+      "writes": [
+        "s|ck|public.supplier_payments.supplier_payments_withheld_check",
+        "n|ck|public.supplier_payments.supplier_payments_withheld_check",
+        "e|ck|public.supplier_payments.supplier_payments_withheld_check",
+        "n|con|public.supplier_payments.supplier_payments_withheld_check"
+      ],
+      "reads": [
+        "n|tbl|public.supplier_payments",
+        "n|sch|public",
+        "n|col|public.supplier_payments.withheld_amount",
+        "n|col|public.supplier_payments.amount"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "expenses"
+      ],
+      "writes": [
+        "s|ck|public.expenses.expenses_tax_amount_check",
+        "n|ck|public.expenses.expenses_tax_amount_check",
+        "e|ck|public.expenses.expenses_tax_amount_check",
+        "n|con|public.expenses.expenses_tax_amount_check"
+      ],
+      "reads": [
+        "n|tbl|public.expenses",
+        "n|sch|public",
+        "n|col|public.expenses.tax_amount",
+        "n|col|public.expenses.amount"
+      ]
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "audit_logs"
+      ],
+      "writes": [
+        "s|ck|public.audit_logs.audit_logs_resource_check"
+      ],
+      "reads": [
+        "n|tbl|public.audit_logs",
+        "n|sch|public",
+        "n|col|public.audit_logs.resource",
+        "e|col|public.audit_logs.resource"
+      ],
+      "sqlHash": "666ae56b13149d67"
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "journal_lines"
+      ],
+      "writes": [
+        "s|ck|public.journal_lines.journal_lines_system_key_check"
+      ],
+      "reads": [
+        "n|tbl|public.journal_lines",
+        "n|sch|public",
+        "n|col|public.journal_lines.system_key",
+        "e|col|public.journal_lines.system_key"
+      ],
+      "sqlHash": "38079dc8838572f7"
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "journals"
+      ],
+      "writes": [
+        "s|ck|public.journals.journals_source_kind_check"
+      ],
+      "reads": [
+        "n|tbl|public.journals",
+        "n|sch|public",
+        "n|col|public.journals.source_kind",
+        "e|col|public.journals.source_kind"
+      ],
+      "sqlHash": "5039cf3fa68cc249"
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "ledger_accounts"
+      ],
+      "writes": [
+        "s|ck|public.ledger_accounts.ledger_accounts_system_key_check"
+      ],
+      "reads": [
+        "n|tbl|public.ledger_accounts",
+        "n|sch|public",
+        "n|col|public.ledger_accounts.system_key",
+        "e|col|public.ledger_accounts.system_key"
+      ],
+      "sqlHash": "55e0a17b77383dc3"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "tax_group_branch_overrides",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "tax_settlements",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "locations",
+        "name": "tax_registration_number",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_group_branch_overrides",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_group_branch_overrides",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_group_branch_overrides",
+        "name": "from_group_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_group_branch_overrides",
+        "name": "to_group_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_group_branch_overrides",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_group_branch_overrides",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_groups",
+        "name": "treatment",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'standard'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_rates",
+        "name": "kind",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'percent'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_rates",
+        "name": "amount",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_rates",
+        "name": "scheduled_amount",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_rates",
+        "name": "scheduled_until",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "tax_exempt_reference",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "tax_exempt_until",
+        "type": "date",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "suppliers",
+        "name": "reverse_charge",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "false",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "suppliers",
+        "name": "withholding_rate_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "purchase_returns",
+        "name": "reverse_charge_tax",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'0'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "supplier_bills",
+        "name": "reverse_charge",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "false",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "supplier_payments",
+        "name": "withheld_amount",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'0'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "supplier_payments",
+        "name": "withholding_rate_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "supplier_payments",
+        "name": "withholding_name",
+        "type": "varchar(80)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "supplier_payments",
+        "name": "withholding_rate",
+        "type": "numeric(9,4)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_line_taxes",
+        "name": "fixed_amount",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_lines",
+        "name": "tax_treatment",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sales",
+        "name": "customer_tax_id",
+        "type": "varchar(50)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "expenses",
+        "name": "tax_amount",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'0'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "expenses",
+        "name": "tax",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "number",
+        "type": "varchar(40)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "day",
+        "type": "date",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "paid_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "period_from",
+        "type": "date",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "period_to",
+        "type": "date",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "output_tax",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "input_tax",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "withholding_tax",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'0'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "amount",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "currency",
+        "type": "varchar(3)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "by_branch",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'[]'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "account_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "account_location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "reference",
+        "type": "varchar(120)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "note",
+        "type": "varchar(1000)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'posted'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "reversed_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "reversed_by_user_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "reversed_by_name",
+        "type": "varchar(120)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "reversal_reason",
+        "type": "varchar(500)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "created_by_user_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "created_by_name",
+        "type": "varchar(120)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "request_key",
+        "type": "varchar(200)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_group_branch_overrides",
+        "name": "tax_group_branch_overrides_location_from_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "from_group_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_group_branch_overrides",
+        "name": "tax_group_branch_overrides_to_group_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "to_group_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "tax_settlements_number_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "number",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "tax_settlements_day_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "day",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          },
+          {
+            "value": "id",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "tax_settlements_request_key_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "request_key",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"request_key\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_group_branch_overrides",
+        "name": "tax_group_branch_overrides_location_id_locations_id_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "CASCADE",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_group_branch_overrides",
+        "name": "tax_group_branch_overrides_from_group_id_tax_groups_id_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "from_group_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "tax_groups",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "CASCADE",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_group_branch_overrides",
+        "name": "tax_group_branch_overrides_to_group_id_tax_groups_id_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "to_group_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "tax_groups",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "tax_settlements_account_id_ledger_accounts_id_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "account_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "ledger_accounts",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "tax_settlements_account_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "account_location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "tax_settlements_reversed_by_user_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "reversed_by_user_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "tax_settlements_created_by_user_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "created_by_user_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_group_branch_overrides",
+        "name": "tax_group_branch_overrides_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "tax_settlements_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_groups",
+        "name": "tax_groups_treatment_check",
+        "value": "\"treatment\" in ('standard', 'zero_rated', 'exempt', 'out_of_scope')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_rates",
+        "name": "tax_rates_kind_check",
+        "value": "\"kind\" in ('percent', 'fixed', 'withholding')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "supplier_payments",
+        "name": "supplier_payments_withheld_check",
+        "value": "\"withheld_amount\" >= 0 and \"withheld_amount\" <= \"amount\"",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "expenses",
+        "name": "expenses_tax_amount_check",
+        "value": "\"tax_amount\" >= 0 and \"tax_amount\" < \"amount\"",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "tax_settlements_period_check",
+        "value": "\"period_from\" <= \"period_to\"",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "tax_settlements",
+        "name": "tax_settlements_status_check",
+        "value": "\"status\" in ('posted', 'reversed')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"audit_logs\",\"audit_logs_resource_check\"]",
+      "set": {
+        "value": "\"resource\" in ('user', 'role', 'settings', 'session', 'location', 'register', 'unit', 'media', 'notification', 'product', 'category', 'sale', 'purchase', 'customer', 'supplier', 'inventory', 'transfer', 'payment', 'refund', 'expense', 'journal', 'account', 'fiscalPeriod', 'report', 'brand', 'taxRate', 'taxGroup', 'customerGroup', 'storeCredit', 'saleReturn', 'registerSession', 'loyalty', 'giftCard', 'customerReceipt', 'fundTransfer', 'openingBalance', 'openingDue', 'invoiceTemplate', 'fixedAsset', 'ownerMoney', 'loan', 'taxSettlement')"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"journal_lines\",\"journal_lines_system_key_check\"]",
+      "set": {
+        "value": "\"system_key\" is null or \"system_key\" in ('cash_on_hand', 'cash_in_transit', 'bank', 'accounts_receivable', 'inventory', 'input_tax_receivable', 'supplier_advances', 'inter_branch', 'fixed_assets', 'accumulated_depreciation', 'accounts_payable', 'goods_received_not_billed', 'output_tax_payable', 'withholding_tax_payable', 'store_credit_payable', 'gift_card_liability', 'loyalty_liability', 'customer_advances', 'loans_payable', 'owner_equity', 'opening_balance_equity', 'retained_earnings', 'owner_drawings', 'sales_revenue', 'sales_returns', 'discounts_given', 'other_income', 'gift_card_breakage', 'asset_disposal', 'cost_of_goods', 'inventory_adjustment', 'purchase_price_variance', 'operating_expense', 'loyalty_expense', 'goodwill_expense', 'gift_card_giveaway', 'bank_charges', 'depreciation_expense', 'bad_debts', 'register_over_short', 'rounding_difference', 'interest_expense')"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"journals\",\"journals_source_kind_check\"]",
+      "set": {
+        "value": "\"source_kind\" in ('sale', 'sale_return', 'register_session', 'loyalty', 'gift_card', 'store_credit', 'goods_receipt', 'supplier_bill', 'supplier_payment', 'purchase_return', 'stock_adjustment', 'stock_count', 'opening_stock', 'transfer', 'customer_receipt', 'expense', 'fund_transfer', 'opening_balance', 'opening_due', 'fixed_asset', 'customer_write_off', 'owner_money', 'loan', 'tax_settlement', 'manual')"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"ledger_accounts\",\"ledger_accounts_system_key_check\"]",
+      "set": {
+        "value": "\"system_key\" is null or \"system_key\" in ('cash_on_hand', 'cash_in_transit', 'bank', 'accounts_receivable', 'inventory', 'input_tax_receivable', 'supplier_advances', 'inter_branch', 'fixed_assets', 'accumulated_depreciation', 'accounts_payable', 'goods_received_not_billed', 'output_tax_payable', 'withholding_tax_payable', 'store_credit_payable', 'gift_card_liability', 'loyalty_liability', 'customer_advances', 'loans_payable', 'owner_equity', 'opening_balance_equity', 'retained_earnings', 'owner_drawings', 'sales_revenue', 'sales_returns', 'discounts_given', 'other_income', 'gift_card_breakage', 'asset_disposal', 'cost_of_goods', 'inventory_adjustment', 'purchase_price_variance', 'operating_expense', 'loyalty_expense', 'goodwill_expense', 'gift_card_giveaway', 'bank_charges', 'depreciation_expense', 'bad_debts', 'register_over_short', 'rounding_difference', 'interest_expense')"
+      }
+    }
+  ]
+}

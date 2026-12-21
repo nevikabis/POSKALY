@@ -1,0 +1,38 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "13c25a55-f223-4283-b139-e362751bc0a8",
+  "prevIds": [
+    "482c20ea-3574-487c-b51c-a72ac154f846"
+  ],
+  "footprints": [
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "roles"
+      ],
+      "writes": [
+        "s|ck|public.roles.roles_dashboard_focus_check"
+      ],
+      "reads": [
+        "n|tbl|public.roles",
+        "n|sch|public",
+        "n|col|public.roles.dashboard_focus",
+        "e|col|public.roles.dashboard_focus"
+      ],
+      "sqlHash": "3470bba4cefda33a"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"roles\",\"roles_dashboard_focus_check\"]",
+      "set": {
+        "value": "\"dashboard_focus\" in ('overview', 'till', 'stock', 'purchasing', 'finance', 'hr')"
+      }
+    }
+  ]
+}

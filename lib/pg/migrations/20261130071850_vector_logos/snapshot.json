@@ -1,0 +1,197 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "19315628-c03a-4e6e-b8a4-aa147ec7007f",
+  "prevIds": [
+    "12a2518a-87a0-4016-86aa-791da654dba0"
+  ],
+  "footprints": [
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "media_vectors"
+      ],
+      "writes": [
+        "s|tbl|public.media_vectors",
+        "n|tbl|public.media_vectors",
+        "e|tbl|public.media_vectors",
+        "n|rel|public.media_vectors",
+        "n|type|public.media_vectors",
+        "n|rel|public.media_vectors_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "media_vectors"
+      ],
+      "writes": [
+        "s|fk|public.media_vectors.media_vectors_uploaded_by_fkey",
+        "n|fk|public.media_vectors.media_vectors_uploaded_by_fkey",
+        "e|fk|public.media_vectors.media_vectors_uploaded_by_fkey",
+        "n|con|public.media_vectors.media_vectors_uploaded_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.media_vectors",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.media_vectors.uploaded_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "media_vectors",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "media_vectors",
+        "name": "folder",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "media_vectors",
+        "name": "png_key",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "media_vectors",
+        "name": "svg",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "media_vectors",
+        "name": "uploaded_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "media_vectors",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "media_vectors",
+        "name": "media_vectors_uploaded_by_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "uploaded_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "SET NULL",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "media_vectors",
+        "name": "media_vectors_pkey",
+        "columns": [
+          "folder"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "media_vectors",
+        "name": "media_vectors_folder_check",
+        "value": "\"folder\" ~ '^[0-9]{1,16}-[0-9a-f]{32}$'",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "media_vectors",
+        "name": "media_vectors_svg_check",
+        "value": "octet_length(\"svg\") between 1 and 524288",
+        "entityType": "checks"
+      }
+    }
+  ]
+}

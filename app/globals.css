@@ -1,0 +1,1767 @@
+/*
+ * The app's own styles — theme tokens, base rules, the dashboard's chrome.
+ * Not an entry: app/dashboard.css imports it next to Tailwind.
+ *
+ * Tokens, ported from Posmic's web glow-up (src-map/POSMIC.json holds the source and its hash): the raw
+ * values come from the phone's token file (tokens.generated.css, `--pos-*`, copied from Posmic as it is);
+ * this file maps them onto the roles the web uses, adds the web-only ones (frame, subtle, control edge,
+ * status families, categories, elevation, motion) and gives Tailwind its names. Feature code uses the role
+ * names (bg-card, text-ink-3, bg-status-success-soft…), never a raw Tailwind colour or a hex.
+ *
+ * The business's colours (lib/branding/appearance-colors.ts) are written inline on <html> as --primary,
+ * --ring, --accent and the like. --primary is the base here and --action (the accent the new kit reads) follows
+ * it, so a brand colour reaches both names. The accent's ink and soft fill are worked out from --action
+ * unless --brand-ink-light/dark and --brand-soft-light/dark are set (the settings applier sets them, with the readable
+ * words and a chart green, only when the business has set an accent in Settings → Branding). The secondary and accent colours
+ * reach charts only.
+ *
+ * Left out of Posmic's file on purpose (no decoration, D-79 to D-88): the glass rule (backdrop blur), the dot grid
+ * and the hatch (both drawn with gradients), and the fade masks on the phone list's sort row.
+ */
+@import "tw-animate-css";
+@import "./tokens.generated.css";
+
+@custom-variant dark (&:is(.dark *));
+/* The back office's look (the block at the end of this file); for parts only the back office draws. */
+@custom-variant office (&:where(:root:has([data-office-look]) *));
+
+/*
+ * The rail's size steps (POS-068; components/layout/rail-steps.ts is the source of these heights, and tests/rail-steps.test.ts holds
+ * this block to it): the rail is as large as its window lets it be, so every item shows. Each step applies from a window height that
+ * depends on how many items the rail holds (`data-rail-count` on its root, 8 to 15): `rail-snug:` (20px icons), `rail-std:`,
+ * `rail-mid:` (22px) and `rail-roomy:` (24px). Below the first the rail is at its tightest. A larger step is defined after a
+ * smaller one, so where several apply the larger wins.
+ */
+@custom-variant rail-trim {
+  &:where([data-rail-count="8"], [data-rail-count="8"] *) {
+    @media (min-height: 560px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="9"], [data-rail-count="9"] *) {
+    @media (min-height: 600px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="10"], [data-rail-count="10"] *) {
+    @media (min-height: 650px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="11"], [data-rail-count="11"] *) {
+    @media (min-height: 690px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="12"], [data-rail-count="12"] *) {
+    @media (min-height: 730px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="13"], [data-rail-count="13"] *) {
+    @media (min-height: 780px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="14"], [data-rail-count="14"] *) {
+    @media (min-height: 820px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="15"], [data-rail-count="15"] *) {
+    @media (min-height: 870px) {
+      @slot;
+    }
+  }
+}
+
+@custom-variant rail-snug {
+  &:where([data-rail-count="8"], [data-rail-count="8"] *) {
+    @media (min-height: 630px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="9"], [data-rail-count="9"] *) {
+    @media (min-height: 680px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="10"], [data-rail-count="10"] *) {
+    @media (min-height: 730px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="11"], [data-rail-count="11"] *) {
+    @media (min-height: 780px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="12"], [data-rail-count="12"] *) {
+    @media (min-height: 830px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="13"], [data-rail-count="13"] *) {
+    @media (min-height: 880px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="14"], [data-rail-count="14"] *) {
+    @media (min-height: 930px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="15"], [data-rail-count="15"] *) {
+    @media (min-height: 980px) {
+      @slot;
+    }
+  }
+}
+
+@custom-variant rail-std {
+  &:where([data-rail-count="8"], [data-rail-count="8"] *) {
+    @media (min-height: 670px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="9"], [data-rail-count="9"] *) {
+    @media (min-height: 730px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="10"], [data-rail-count="10"] *) {
+    @media (min-height: 780px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="11"], [data-rail-count="11"] *) {
+    @media (min-height: 840px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="12"], [data-rail-count="12"] *) {
+    @media (min-height: 890px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="13"], [data-rail-count="13"] *) {
+    @media (min-height: 950px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="14"], [data-rail-count="14"] *) {
+    @media (min-height: 1000px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="15"], [data-rail-count="15"] *) {
+    @media (min-height: 1060px) {
+      @slot;
+    }
+  }
+}
+
+@custom-variant rail-mid {
+  &:where([data-rail-count="8"], [data-rail-count="8"] *) {
+    @media (min-height: 720px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="9"], [data-rail-count="9"] *) {
+    @media (min-height: 780px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="10"], [data-rail-count="10"] *) {
+    @media (min-height: 840px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="11"], [data-rail-count="11"] *) {
+    @media (min-height: 900px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="12"], [data-rail-count="12"] *) {
+    @media (min-height: 960px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="13"], [data-rail-count="13"] *) {
+    @media (min-height: 1020px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="14"], [data-rail-count="14"] *) {
+    @media (min-height: 1080px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="15"], [data-rail-count="15"] *) {
+    @media (min-height: 1140px) {
+      @slot;
+    }
+  }
+}
+
+@custom-variant rail-roomy {
+  &:where([data-rail-count="8"], [data-rail-count="8"] *) {
+    @media (min-height: 760px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="9"], [data-rail-count="9"] *) {
+    @media (min-height: 830px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="10"], [data-rail-count="10"] *) {
+    @media (min-height: 890px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="11"], [data-rail-count="11"] *) {
+    @media (min-height: 960px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="12"], [data-rail-count="12"] *) {
+    @media (min-height: 1030px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="13"], [data-rail-count="13"] *) {
+    @media (min-height: 1090px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="14"], [data-rail-count="14"] *) {
+    @media (min-height: 1160px) {
+      @slot;
+    }
+  }
+  &:where([data-rail-count="15"], [data-rail-count="15"] *) {
+    @media (min-height: 1230px) {
+      @slot;
+    }
+  }
+}
+
+@utility container {
+  @media (width >= 1360px) {
+    max-width: 1360px;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-6: var(--chart-6);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-skeleton: var(--skeleton);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+
+  /* Corners (DESIGN §3.7). --radius is 12px: rounded-sm 8, md 10, lg 12 (controls), xl 16 (cards),
+     2xl 20 (modals, the content panel), 3xl 24, 4xl 28 (phone sheets). */
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  /* rounded-button / rounded-input for controls that are not a <Button> or <Input> (chips, tabs, pagers,
+     native selects): buttons and chips are pills (Q3), fields are controls. */
+  --radius-button: var(--button-radius);
+  --radius-segment: var(--segment-radius);
+  --radius-badge: var(--badge-radius);
+  --radius-input: var(--pos-radius-control);
+  /* rounded-field: a box of a form that is not an input (a chosen customer, a message, a group of fields). */
+  --radius-field: var(--pos-radius-control);
+  /* Named corners: rounded-control (inputs, menus, popovers, icon tiles), rounded-tile (small tiles,
+     thumbs), rounded-card (cards, tables, empty panels), rounded-sheet (modals, drawers), rounded-panel
+     (the content panel), rounded-chart (bars). */
+  --radius-control: var(--pos-radius-control);
+  --radius-tile: var(--pos-radius-thumb);
+  --radius-card: var(--pos-radius-card);
+  /* The shop's look may scale the panel corners too (apps/web lib/look/app-look-css.ts). */
+  --radius-sheet: var(--look-radius-panel, 20px);
+  --radius-panel: var(--look-radius-panel, 20px);
+  --radius-chart: var(--pos-radius-chart);
+
+  /* Neutrals: bg-frame, bg-subtle, text-ink, text-ink-2, text-ink-3, text-disabled, border-border-strong
+     (the strong line), border-control (the control edge). */
+  --color-frame: var(--frame);
+  --color-subtle: var(--subtle);
+  --color-subtle-foreground: var(--subtle-foreground);
+  --color-ink: var(--foreground);
+  --color-ink-2: var(--muted-foreground);
+  --color-ink-3: var(--subtle-foreground);
+  --color-disabled: var(--disabled);
+  --color-border-strong: var(--border-strong);
+  --color-control: var(--input);
+  --color-scrim: var(--scrim);
+  /* The camera surface (the till's barcode scanner): black with white on it, the same in light and dark. */
+  --color-media-bg: var(--media-bg);
+  --color-on-media: var(--on-media);
+
+  /* The accent (the business's primary when it set one): bg-action, hover, pressed, text-action-ink,
+     bg-action-soft, bg-action-soft-2, text-action-foreground; ring-ring-soft is the finished focus tint. */
+  --color-action: var(--action);
+  --color-action-hover: var(--action-hover);
+  --color-action-pressed: var(--action-pressed);
+  --color-action-ink: var(--action-ink);
+  --color-action-soft: var(--action-soft);
+  --color-action-soft-2: var(--action-soft-2);
+  --color-action-foreground: var(--action-foreground);
+  --color-ring-soft: var(--ring-soft);
+  /* The phone's dark pill (Strong buttons, the till's switches): bg-ink-fill, text-ink-fill-foreground.
+     Not called "strong": border-border-strong is the strong line. */
+  --color-ink-fill: var(--strong);
+  --color-ink-fill-foreground: var(--strong-foreground);
+
+  /* Status families: bg-status-<f> (solid: icons, dots), text-status-<f>-ink (words), bg-status-<f>-soft
+     (fills), border-status-<f>-line (edges). Families: neutral, info, success, warning, danger, violet, cyan. */
+  --color-status-neutral: var(--status-neutral);
+  --color-status-neutral-ink: var(--status-neutral-ink);
+  --color-status-neutral-soft: var(--status-neutral-soft);
+  --color-status-neutral-line: var(--status-neutral-line);
+  --color-status-info: var(--status-info);
+  --color-status-info-ink: var(--status-info-ink);
+  --color-status-info-soft: var(--status-info-soft);
+  --color-status-info-line: var(--status-info-line);
+  --color-status-success: var(--status-success);
+  --color-status-success-ink: var(--status-success-ink);
+  --color-status-success-soft: var(--status-success-soft);
+  --color-status-success-line: var(--status-success-line);
+  --color-status-warning: var(--status-warning);
+  --color-status-warning-ink: var(--status-warning-ink);
+  --color-status-warning-soft: var(--status-warning-soft);
+  --color-status-warning-line: var(--status-warning-line);
+  --color-status-danger: var(--status-danger);
+  --color-status-danger-ink: var(--status-danger-ink);
+  --color-status-danger-soft: var(--status-danger-soft);
+  --color-status-danger-line: var(--status-danger-line);
+  --color-status-violet: var(--status-violet);
+  --color-status-violet-ink: var(--status-violet-ink);
+  --color-status-violet-soft: var(--status-violet-soft);
+  --color-status-violet-line: var(--status-violet-line);
+  --color-status-cyan: var(--status-cyan);
+  --color-status-cyan-ink: var(--status-cyan-ink);
+  --color-status-cyan-soft: var(--status-cyan-soft);
+  --color-status-cyan-line: var(--status-cyan-line);
+  /* The four old names are the solids of their families (text-success, bg-warning/10 keep working). */
+  --color-success: var(--status-success);
+  --color-warning: var(--status-warning);
+  --color-info: var(--status-info);
+
+  /* Change: up and good, down and bad, no change. */
+  --color-change-up: var(--change-up);
+  --color-change-up-soft: var(--change-up-soft);
+  --color-change-down: var(--change-down);
+  --color-change-down-soft: var(--change-down-soft);
+  --color-change-none: var(--change-none);
+
+  /* Availability (restaurant tables and floors): fill, edge, ink. */
+  --color-avail-free: var(--avail-free-fill);
+  --color-avail-free-edge: var(--avail-free-edge);
+  --color-avail-free-ink: var(--avail-free-ink);
+  --color-avail-reserved: var(--avail-reserved-fill);
+  --color-avail-reserved-edge: var(--avail-reserved-edge);
+  --color-avail-reserved-ink: var(--avail-reserved-ink);
+  --color-avail-held: var(--avail-held-fill);
+  --color-avail-held-edge: var(--avail-held-edge);
+  --color-avail-held-ink: var(--avail-held-ink);
+  --color-avail-occupied: var(--avail-occupied-fill);
+  --color-avail-occupied-edge: var(--avail-occupied-edge);
+  --color-avail-occupied-ink: var(--avail-occupied-ink);
+  --color-avail-blocked: var(--avail-blocked-fill);
+  --color-avail-blocked-edge: var(--avail-blocked-edge);
+  --color-avail-blocked-ink: var(--avail-blocked-ink);
+
+  /* Restaurant tables: bg-table-<s>-fill, text-table-<s>-ink, border-table-<s>, bg-table-<s>, text-table-on-solid. */
+  --color-table-free-fill: var(--table-free-fill);
+  --color-table-free-ink: var(--table-free-ink);
+  --color-table-free: var(--table-free);
+  --color-table-seated-fill: var(--table-seated-fill);
+  --color-table-seated-ink: var(--table-seated-ink);
+  --color-table-seated: var(--table-seated);
+  --color-table-ordering-fill: var(--table-ordering-fill);
+  --color-table-ordering-ink: var(--table-ordering-ink);
+  --color-table-ordering: var(--table-ordering);
+  --color-table-served-fill: var(--table-served-fill);
+  --color-table-served-ink: var(--table-served-ink);
+  --color-table-served: var(--table-served);
+  --color-table-ready-fill: var(--table-ready-fill);
+  --color-table-ready-ink: var(--table-ready-ink);
+  --color-table-ready: var(--table-ready);
+  --color-table-clearing-fill: var(--table-clearing-fill);
+  --color-table-clearing-ink: var(--table-clearing-ink);
+  --color-table-clearing: var(--table-clearing);
+  --color-table-on-solid: var(--table-on-solid);
+
+  /* Kitchen display (POS-143): colour only for what needs a cook: rush, nearly late (warm, also a re-fire) and late (also void). */
+  --color-kds-rush-fill: var(--kds-rush-fill);
+  --color-kds-rush-ink: var(--kds-rush-ink);
+  --color-kds-warm-fill: var(--kds-warm-fill);
+  --color-kds-warm-ink: var(--kds-warm-ink);
+  --color-kds-late: var(--kds-late);
+  --color-kds-on-solid: var(--kds-on-solid);
+
+  /* Categories (the server's CATEGORY_COLORS, the phone's steps): bg-cat-<name> (swatch, dot, chart mark),
+     bg-cat-<name>-soft (tile fill), text-cat-<name>-ink (icon or word on the soft fill). */
+  --color-cat-blue: var(--cat-blue);
+  --color-cat-blue-soft: var(--cat-blue-soft);
+  --color-cat-blue-ink: var(--cat-blue-ink);
+  --color-cat-green: var(--cat-green);
+  --color-cat-green-soft: var(--cat-green-soft);
+  --color-cat-green-ink: var(--cat-green-ink);
+  --color-cat-amber: var(--cat-amber);
+  --color-cat-amber-soft: var(--cat-amber-soft);
+  --color-cat-amber-ink: var(--cat-amber-ink);
+  --color-cat-red: var(--cat-red);
+  --color-cat-red-soft: var(--cat-red-soft);
+  --color-cat-red-ink: var(--cat-red-ink);
+  --color-cat-violet: var(--cat-violet);
+  --color-cat-violet-soft: var(--cat-violet-soft);
+  --color-cat-violet-ink: var(--cat-violet-ink);
+  --color-cat-cyan: var(--cat-cyan);
+  --color-cat-cyan-soft: var(--cat-cyan-soft);
+  --color-cat-cyan-ink: var(--cat-cyan-ink);
+  --color-cat-pink: var(--cat-pink);
+  --color-cat-pink-soft: var(--cat-pink-soft);
+  --color-cat-pink-ink: var(--cat-pink-ink);
+  --color-cat-lime: var(--cat-lime);
+  --color-cat-lime-soft: var(--cat-lime-soft);
+  --color-cat-lime-ink: var(--cat-lime-ink);
+
+  /* Elevation (DESIGN §3.8): shadow-card (the phone's card), shadow-e1 … shadow-e4. */
+  --shadow-card: var(--elevation-card);
+  --shadow-e1: var(--elevation-1);
+  --shadow-e2: var(--elevation-2);
+  --shadow-e3: var(--elevation-3);
+  --shadow-e4: var(--elevation-4);
+
+  /* Type (DESIGN §3.5): text-figure-xl, text-figure-l, text-figure-m, text-title-1, text-title-2,
+     text-title-3, text-body, text-small, text-caption, text-micro. Size, line height, tracking and weight. */
+  --text-figure-xl: 2.5rem;
+  --text-figure-xl--line-height: 2.75rem;
+  --text-figure-xl--letter-spacing: -0.02em;
+  --text-figure-xl--font-weight: 700;
+  --text-figure-l: 1.75rem;
+  --text-figure-l--line-height: 2rem;
+  --text-figure-l--letter-spacing: -0.02em;
+  --text-figure-l--font-weight: 700;
+  --text-figure-m: 1.25rem;
+  --text-figure-m--line-height: 1.625rem;
+  --text-figure-m--font-weight: 600;
+  --text-title-1: 1.5rem;
+  --text-title-1--line-height: 1.875rem;
+  --text-title-1--letter-spacing: -0.015em;
+  --text-title-1--font-weight: 600;
+  --text-title-2: 1.125rem;
+  --text-title-2--line-height: 1.625rem;
+  --text-title-2--letter-spacing: -0.01em;
+  --text-title-2--font-weight: 600;
+  --text-title-3: 0.9375rem;
+  --text-title-3--line-height: 1.375rem;
+  --text-title-3--font-weight: 600;
+  --text-body: 0.875rem;
+  --text-body--line-height: 1.25rem;
+  --text-small: 0.8125rem;
+  --text-small--line-height: 1.125rem;
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1rem;
+  --text-caption--font-weight: 500;
+  --text-micro: 0.6875rem;
+  --text-micro--line-height: 0.875rem;
+  --text-micro--font-weight: 600;
+
+  /* Motion (DESIGN §3.9): ease-standard, ease-drawer, ease-exit; durations as --motion-* for
+     `duration-(--motion-fast)`. */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-drawer: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+}
+
+:root {
+  --radius: 0.75rem;
+
+  /* Shapes and sizes of the kit's controls. The back office has its own set (the block "The back office's look" at the end). */
+  --button-radius: 9999px;
+  --segment-radius: 9999px;
+  --badge-radius: 9999px;
+  --segment-h: 2.75rem;
+  --field-h: 2.5rem;
+  --head-h: 2.5rem;
+  --row-h: 2.75rem;
+  --cell-x: 1rem;
+  --cell-y: 0.5rem;
+  --cell-y-commerce: 0.75rem;
+
+  /* Neutrals (light): the phone's values; frame, subtle, the control edge and disabled are the web's. */
+  --frame: #ededf0;
+  --background: var(--pos-color-bg);
+  --foreground: var(--pos-color-ink);
+  --card: var(--pos-color-surface);
+  --card-foreground: var(--pos-color-ink);
+  --popover: var(--pos-color-surface);
+  --popover-foreground: var(--pos-color-ink);
+  --subtle: #fafafa;
+  --muted: var(--pos-color-surface-alt);
+  --muted-foreground: var(--pos-color-text-2);
+  --subtle-foreground: var(--pos-color-text-3);
+  --disabled: #a3a3a3;
+  /* Hover and selected surfaces (menus, ghost buttons): a step lighter than the chips' muted. */
+  --accent: #f2f2f3;
+  --accent-foreground: var(--pos-color-ink);
+  --secondary: var(--pos-color-surface-alt);
+  --secondary-foreground: var(--pos-color-ink);
+  --border: var(--pos-color-border);
+  --border-strong: var(--pos-color-border-strong);
+  /* The control edge: 3.45:1 on white (WCAG 1.4.11), unlike the hairline. */
+  --input: #8a8a8a;
+  --scrim: rgb(0 0 0 / 0.45);
+  /* A camera view is black in both themes: bg-media-bg, text-on-media (muted: text-on-media/70). */
+  --media-bg: #000000;
+  --on-media: #ffffff;
+  /* Loading placeholders: a neutral grey unless the business picks a colour. */
+  --skeleton: var(--pos-color-surface-alt);
+
+  /* The one accent. This app's branding writes the business's primary colour inline as --primary (and
+     --primary-foreground, --ring), so --primary is the base and --action follows it; the default is the
+     phone's blue. */
+  --primary: var(--pos-color-primary);
+  --primary-foreground: var(--pos-color-on-primary);
+  --action: var(--primary);
+  --action-foreground: var(--primary-foreground);
+  --action-hover: color-mix(in oklab, var(--action) 88%, black);
+  --action-pressed: color-mix(in oklab, var(--action) 78%, black);
+  /* --brand-* (ink darkened to 4.5:1 on white, soft at 10%) win when something sets them; otherwise the ink
+     and the soft fill are steps of the accent itself. */
+  --action-ink: var(--brand-ink-light, color-mix(in oklab, var(--action) 75%, black));
+  --action-soft: var(--brand-soft-light, color-mix(in oklab, var(--action) 10%, var(--card)));
+  --action-soft-2: color-mix(in oklab, var(--action) 16%, var(--card));
+  --ring: var(--action);
+  --ring-soft: color-mix(in oklab, var(--action) 35%, transparent);
+  /* The phone's dark pill. */
+  --strong: var(--pos-color-fill);
+  --strong-foreground: var(--pos-color-on-fill);
+
+  /* Status families (DESIGN §3.3): solid, ink, soft, line. Success, warning, danger and info are the
+     phone's; danger's soft is the phone's corrected #FDF3F4 (Colors.kt), not the token file's #FCEBEC. */
+  --status-neutral: #6b6b6b;
+  --status-neutral-ink: var(--pos-color-text-2);
+  --status-neutral-soft: #efefef;
+  --status-neutral-line: #d3d3d3;
+  --status-info: var(--pos-color-primary);
+  --status-info-ink: var(--pos-color-primary-strong);
+  --status-info-soft: var(--pos-color-primary-soft);
+  --status-info-line: #bccfff;
+  --status-success: var(--pos-color-success);
+  --status-success-ink: var(--pos-color-success);
+  --status-success-soft: var(--pos-color-success-bg);
+  --status-success-line: #b9d9c5;
+  --status-warning: var(--pos-color-warn);
+  --status-warning-ink: var(--pos-color-warn);
+  --status-warning-soft: var(--pos-color-warn-bg);
+  --status-warning-line: #e9cbb5;
+  --status-danger: var(--pos-color-danger);
+  --status-danger-ink: var(--pos-color-danger);
+  --status-danger-soft: #fdf3f4;
+  --status-danger-line: #f2bfc1;
+  --status-violet: #7c3aed;
+  --status-violet-ink: #6d28d9;
+  --status-violet-soft: #f3eeff;
+  --status-violet-line: #d8c4fa;
+  --status-cyan: #0e7490;
+  --status-cyan-ink: #0e7490;
+  --status-cyan-soft: #e6f4f7;
+  --status-cyan-line: #b7d5de;
+  --destructive: var(--status-danger);
+  --destructive-foreground: #ffffff;
+
+  /* Change pills: up and good, down and bad, no change. */
+  --change-up: var(--status-success-ink);
+  --change-up-soft: var(--status-success-soft);
+  --change-down: var(--status-danger-ink);
+  --change-down-soft: var(--status-danger-soft);
+  --change-none: var(--muted-foreground);
+
+  /* Availability (tables, floors, reservations). Colour is never alone: free tables draw outline seats,
+     reserved ones their next time, held ones a dashed edge, occupied ones their minutes, blocked a hatch. */
+  --avail-free-fill: var(--status-success-soft);
+  --avail-free-edge: var(--status-success);
+  --avail-free-ink: var(--status-success-ink);
+  --avail-reserved-fill: var(--status-info-soft);
+  --avail-reserved-edge: var(--status-info);
+  --avail-reserved-ink: var(--status-info-ink);
+  --avail-held-fill: var(--status-warning-soft);
+  --avail-held-edge: var(--status-warning);
+  --avail-held-ink: var(--status-warning-ink);
+  --avail-occupied-fill: #ffede6;
+  --avail-occupied-edge: #e8532d;
+  --avail-occupied-ink: #b93a0e;
+  --avail-blocked-fill: var(--muted);
+  --avail-blocked-edge: var(--border-strong);
+  --avail-blocked-ink: var(--subtle-foreground);
+
+  /* Restaurant tables (TABLES-VIEW-2 §3): one fixed palette per state, not the brand-following status families.
+     -fill the background, -ink every word and icon on it (7:1 or more), plain the solid (edge, taken chairs, chip on). */
+  --table-free-fill: #bbf7d0;
+  --table-free-ink: #14532d;
+  --table-free: #15803d;
+  --table-seated-fill: #bfdbfe;
+  --table-seated-ink: #1e3a8a;
+  --table-seated: #1d4ed8;
+  --table-ordering-fill: #fde68a;
+  --table-ordering-ink: #78350f;
+  --table-ordering: #b45309;
+  --table-served-fill: #a5f3fc;
+  --table-served-ink: #164e63;
+  --table-served: #0e7490;
+  --table-ready-fill: #ddd6fe;
+  --table-ready-ink: #4c1d95;
+  --table-ready: #6d28d9;
+  --table-clearing-fill: #e5e7eb;
+  --table-clearing-ink: #1f2937;
+  --table-clearing: #4b5563;
+  --table-on-solid: #ffffff;
+
+  /* Kitchen display (POS-032): a fixed palette, not the brand's. Red (late) and amber (warm) mean age alone, so they are kept out of the column colours. */
+  --kds-rush-fill: #fee2e2;
+  --kds-rush-ink: #991b1b;
+  --kds-warm-fill: #fef3c7;
+  --kds-warm-ink: #78350f;
+  --kds-late: #b91c1c;
+  --kds-on-solid: #ffffff;
+
+  /* Categories: the phone's light steps (CategoryColors.kt), each 4.5:1 or more with white on it. */
+  --cat-blue: #1f5eff;
+  --cat-green: #15803d;
+  --cat-amber: #b45309;
+  --cat-red: #d42a30;
+  --cat-violet: #7c3aed;
+  --cat-cyan: #0e7490;
+  --cat-pink: #be185d;
+  --cat-lime: #4d7c0f;
+  --cat-blue-soft: color-mix(in oklab, var(--cat-blue) 10%, var(--card));
+  --cat-green-soft: color-mix(in oklab, var(--cat-green) 10%, var(--card));
+  --cat-amber-soft: color-mix(in oklab, var(--cat-amber) 10%, var(--card));
+  --cat-red-soft: color-mix(in oklab, var(--cat-red) 10%, var(--card));
+  --cat-violet-soft: color-mix(in oklab, var(--cat-violet) 10%, var(--card));
+  --cat-cyan-soft: color-mix(in oklab, var(--cat-cyan) 10%, var(--card));
+  --cat-pink-soft: color-mix(in oklab, var(--cat-pink) 10%, var(--card));
+  --cat-lime-soft: color-mix(in oklab, var(--cat-lime) 10%, var(--card));
+  --cat-blue-ink: color-mix(in oklab, var(--cat-blue) 85%, black);
+  --cat-green-ink: color-mix(in oklab, var(--cat-green) 85%, black);
+  --cat-amber-ink: color-mix(in oklab, var(--cat-amber) 85%, black);
+  --cat-red-ink: color-mix(in oklab, var(--cat-red) 85%, black);
+  --cat-violet-ink: color-mix(in oklab, var(--cat-violet) 85%, black);
+  --cat-cyan-ink: color-mix(in oklab, var(--cat-cyan) 85%, black);
+  --cat-pink-ink: color-mix(in oklab, var(--cat-pink) 85%, black);
+  --cat-lime-ink: color-mix(in oklab, var(--cat-lime) 85%, black);
+
+  /* Charts: the business's primary (--chart-1), secondary and accent (2, 3), then Settings → Appearance →
+     Chart colours (4 to 6); appearance-colors.ts paints the business's own over these defaults, which are
+     the phone's chart mid-tones (CategoryColors.kt `chart`). */
+  --chart-1: var(--action);
+  --chart-2: #8b7cf6;
+  --chart-3: #f2a93b;
+  --chart-4: #2fb380;
+  --chart-5: #ef6a62;
+  --chart-6: #2fb4d8;
+  --chart-muted: #c4c4c4;
+
+  /* Elevation: the phone's card shadow; e1 to e4 for what floats (DESIGN §3.8). */
+  --elevation-card: var(--pos-shadow-card);
+  --elevation-1: 0 1px 2px rgb(0 0 0 / 0.06);
+  --elevation-2: 0 4px 12px -2px rgb(0 0 0 / 0.1), 0 1px 3px rgb(0 0 0 / 0.06);
+  --elevation-3: 0 16px 40px -8px rgb(0 0 0 / 0.18), 0 2px 6px rgb(0 0 0 / 0.06);
+  --elevation-4: 0 32px 80px -16px rgb(0 0 0 / 0.3);
+
+  /* Motion. */
+  --motion-instant: 80ms;
+  --motion-fast: 120ms;
+  --motion-base: 180ms;
+  --motion-slow: 240ms;
+  --motion-slower: 320ms;
+
+  /* The frame and the sidebar on it; the current item is a white pill. */
+  --sidebar: var(--frame);
+  --sidebar-foreground: var(--pos-color-text-2);
+  --sidebar-primary: var(--action);
+  --sidebar-primary-foreground: var(--action-foreground);
+  --sidebar-accent: var(--card);
+  --sidebar-accent-foreground: var(--foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--action);
+}
+
+.dark {
+  /* Neutrals (dark): the phone's dark set (near-black page, cards a clear step lighter). */
+  --frame: var(--pos-color-canvas);
+  --subtle: #202227;
+  --disabled: #5b6070;
+  --accent: #25282e;
+  --input: #6b7080;
+  --scrim: rgb(0 0 0 / 0.7);
+
+  /* Darker on hover in both themes: white words on a lighter blue would drop under 4.5:1. */
+  --action-hover: color-mix(in oklab, var(--action) 88%, black);
+  --action-pressed: color-mix(in oklab, var(--action) 85%, black);
+  --action-ink: var(--brand-ink-dark, color-mix(in oklab, var(--action) 65%, white));
+  --action-soft: var(--brand-soft-dark, color-mix(in oklab, var(--action) 20%, var(--card)));
+  --action-soft-2: color-mix(in oklab, var(--action) 28%, var(--card));
+
+  --status-neutral: #9ca1ab;
+  --status-neutral-ink: #d4d6db;
+  --status-neutral-soft: #2d2e32;
+  --status-info: #6b93f0;
+  --status-info-ink: var(--pos-color-primary-strong);
+  --status-info-soft: var(--pos-color-primary-soft);
+  --status-success: var(--pos-color-success);
+  --status-success-ink: var(--pos-color-success);
+  --status-success-soft: var(--pos-color-success-bg);
+  --status-warning: var(--pos-color-warn);
+  --status-warning-ink: var(--pos-color-warn);
+  --status-warning-soft: var(--pos-color-warn-bg);
+  --status-danger: var(--pos-color-danger);
+  --status-danger-ink: var(--pos-color-danger);
+  --status-danger-soft: var(--pos-color-danger-bg);
+  --status-violet: #a08cee;
+  --status-violet-ink: #c4b5fd;
+  --status-violet-soft: #30234f;
+  --status-cyan: #3fb3cc;
+  --status-cyan-ink: #67e8f9;
+  --status-cyan-soft: #18303a;
+  --status-neutral-line: color-mix(in oklab, var(--status-neutral) 40%, var(--card));
+  --status-info-line: color-mix(in oklab, var(--status-info) 40%, var(--card));
+  --status-success-line: color-mix(in oklab, var(--status-success) 40%, var(--card));
+  --status-warning-line: color-mix(in oklab, var(--status-warning) 40%, var(--card));
+  --status-danger-line: color-mix(in oklab, var(--status-danger) 40%, var(--card));
+  --status-violet-line: color-mix(in oklab, var(--status-violet) 40%, var(--card));
+  --status-cyan-line: color-mix(in oklab, var(--status-cyan) 40%, var(--card));
+  /* Dark words on the lifted danger: white is under 3:1 on it (the phone's onDanger). */
+  --destructive-foreground: #1a0a0b;
+
+  --avail-occupied-fill: #3a2219;
+  --avail-occupied-edge: #f08a66;
+  --avail-occupied-ink: #ffb59a;
+
+  /* Restaurant tables, dark: the same states, tuned. */
+  --table-free-fill: #14532d;
+  --table-free-ink: #bbf7d0;
+  --table-free: #4ade80;
+  --table-seated-fill: #1e3a8a;
+  --table-seated-ink: #bfdbfe;
+  --table-seated: #60a5fa;
+  --table-ordering-fill: #713f12;
+  --table-ordering-ink: #fde68a;
+  --table-ordering: #fbbf24;
+  --table-served-fill: #164e63;
+  --table-served-ink: #a5f3fc;
+  --table-served: #22d3ee;
+  --table-ready-fill: #4c1d95;
+  --table-ready-ink: #ddd6fe;
+  --table-ready: #a78bfa;
+  --table-clearing-fill: #374151;
+  --table-clearing-ink: #e5e7eb;
+  --table-clearing: #9ca3af;
+  --table-on-solid: #111318;
+
+  --kds-rush-fill: #450a0a;
+  --kds-rush-ink: #fecaca;
+  --kds-warm-fill: #451a03;
+  --kds-warm-ink: #fde68a;
+  --kds-late: #f87171;
+  --kds-on-solid: #111318;
+
+  /* Categories: the phone's dark steps. */
+  --cat-blue: #6b93f0;
+  --cat-green: #4db37a;
+  --cat-amber: #e0a245;
+  --cat-red: #e87878;
+  --cat-violet: #a08cee;
+  --cat-cyan: #3fb3cc;
+  --cat-pink: #e47db4;
+  --cat-lime: #93c24a;
+  --cat-blue-soft: color-mix(in oklab, var(--cat-blue) 20%, var(--card));
+  --cat-green-soft: color-mix(in oklab, var(--cat-green) 20%, var(--card));
+  --cat-amber-soft: color-mix(in oklab, var(--cat-amber) 20%, var(--card));
+  --cat-red-soft: color-mix(in oklab, var(--cat-red) 20%, var(--card));
+  --cat-violet-soft: color-mix(in oklab, var(--cat-violet) 20%, var(--card));
+  --cat-cyan-soft: color-mix(in oklab, var(--cat-cyan) 20%, var(--card));
+  --cat-pink-soft: color-mix(in oklab, var(--cat-pink) 20%, var(--card));
+  --cat-lime-soft: color-mix(in oklab, var(--cat-lime) 20%, var(--card));
+  --cat-blue-ink: color-mix(in oklab, var(--cat-blue) 70%, white);
+  --cat-green-ink: color-mix(in oklab, var(--cat-green) 70%, white);
+  --cat-amber-ink: color-mix(in oklab, var(--cat-amber) 70%, white);
+  --cat-red-ink: color-mix(in oklab, var(--cat-red) 70%, white);
+  --cat-violet-ink: color-mix(in oklab, var(--cat-violet) 70%, white);
+  --cat-cyan-ink: color-mix(in oklab, var(--cat-cyan) 70%, white);
+  --cat-pink-ink: color-mix(in oklab, var(--cat-pink) 70%, white);
+  --cat-lime-ink: color-mix(in oklab, var(--cat-lime) 70%, white);
+
+  --chart-muted: #4a4f59;
+
+  /* In the dark, what floats gets a lighter edge as well as its shadow. */
+  --elevation-card: 0 0 0 1px rgb(255 255 255 / 0.02);
+  --elevation-2: 0 0 0 1px var(--border-strong), 0 8px 20px -4px rgb(0 0 0 / 0.5);
+  --elevation-3: 0 0 0 1px var(--border-strong), 0 16px 40px -8px rgb(0 0 0 / 0.6);
+  --elevation-4: 0 0 0 1px var(--border-strong), 0 32px 80px -16px rgb(0 0 0 / 0.7);
+
+  /* The current item on the dark frame is a surface step, not white. */
+  --sidebar-accent: var(--card);
+}
+
+/* The phone's dark set comes from tokens.generated.css under .dark; the roles that point at --pos-* names
+   follow it by themselves (--background, --card, --foreground, --muted, --border, --action…). */
+
+/* A part of the page that wears its own brand (buildCustomColorVars written inline: the appearance preview,
+   a public page) works out its ink and soft fill from its own colours, not the ones inherited from :root,
+   so words in the accent stay readable on any light accent (the owner, 26 Nov). */
+:not(:root)[style*="--brand-ink-light"] {
+  --action-ink: var(--brand-ink-light);
+  --action-soft: var(--brand-soft-light);
+}
+.dark :not(:root)[style*="--brand-ink-light"] {
+  --action-ink: var(--brand-ink-dark);
+  --action-soft: var(--brand-soft-dark);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  /* Interactive things change colour quickly (DESIGN §3.9); nothing else animates by default. The old rule
+     gave every element a 0.3s transition, which made hovers and the theme switch feel slow. */
+  a,
+  button,
+  input,
+  select,
+  textarea,
+  summary,
+  [role="button"],
+  [role="tab"],
+  [role="menuitem"],
+  [role="option"],
+  [role="switch"],
+  [role="checkbox"],
+  [role="radio"] {
+    transition-property: background-color, color, border-color, fill, stroke, box-shadow, opacity;
+    transition-duration: var(--motion-fast);
+    transition-timing-function: var(--ease-standard);
+  }
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* Tailwind v4 dropped Preflight's pointer cursor on buttons, which left
+     every bare <button> (header actions, tab strips, quantity steppers)
+     showing the arrow. Restore it once here instead of per element. */
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      /* 0.01ms, not 0: Radix waits for animationend and transitionend, which a zero duration may skip. */
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+    }
+    /* Spinners keep turning: they are the only sign that something is still loading. */
+    .animate-spin {
+      animation-duration: 1s !important;
+      animation-iteration-count: infinite !important;
+    }
+  }
+}
+
+/* High Contrast Mode */
+.high-contrast {
+  --background: #ffffff;
+  --card: #ffffff;
+  --foreground: #000000;
+  --card-foreground: #000000;
+  --muted-foreground: #303030;
+  --subtle-foreground: #3d3d3d;
+  --border: #000000;
+  --border-strong: #000000;
+  --input: #000000;
+}
+.high-contrast.dark {
+  --background: #000000;
+  --card: #111111;
+  --foreground: #ffffff;
+  --card-foreground: #ffffff;
+  --muted-foreground: #c8c8c8;
+  --subtle-foreground: #b3b3b3;
+  --border: #ffffff;
+  --border-strong: #ffffff;
+  --input: #ffffff;
+}
+
+/* Settings Icon Animation */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.animate-spin-slow:hover svg {
+  animation: spin-slow 2s linear infinite;
+}
+
+/* Navigation progress (components/layout/navigation-progress.tsx): the bar
+   grows toward 80% while the next page is on its way, then fills and fades
+   when it commits. It never claims to be done before the page is. */
+@keyframes nav-progress-grow {
+  from {
+    transform: scaleX(0.05);
+  }
+  to {
+    transform: scaleX(0.8);
+  }
+}
+[data-navigation-progress] {
+  transform-origin: left;
+}
+[dir="rtl"] [data-navigation-progress] {
+  transform-origin: right;
+}
+[data-navigation-progress="running"] {
+  animation: nav-progress-grow 2.5s cubic-bezier(0.1, 0.7, 0.3, 1) forwards;
+}
+[data-navigation-progress="done"] {
+  transform: scaleX(1);
+  opacity: 0;
+  transition:
+    transform 150ms ease-out,
+    opacity 250ms ease-out 100ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-navigation-progress="running"] {
+    animation: none;
+    transform: scaleX(0.8);
+  }
+}
+
+.scrollbar-hide {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Matches the dashboard sidebar's scrollbar (see SidebarContent in components/ui/sidebar.tsx). */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in oklab, var(--border-strong) 70%, transparent) transparent;
+}
+html::-webkit-scrollbar {
+  width: 0.375rem;
+  height: 0.375rem;
+}
+html::-webkit-scrollbar-track {
+  background: transparent;
+}
+html::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  background-color: color-mix(in oklab, var(--border-strong) 70%, transparent);
+}
+html::-webkit-scrollbar-thumb:hover {
+  background-color: var(--border-strong);
+}
+
+/*
+ * Always-on scrollbar for scroll areas nested inside dialogs and panels, where
+ * macOS's auto-hiding overlay scrollbar makes an overflowing list read as if it
+ * simply ends at the last visible row.
+ *
+ * Deliberately webkit-only: since Chrome 121 the standard `scrollbar-width` /
+ * `scrollbar-color` properties take precedence over `::-webkit-scrollbar` and
+ * keep the auto-hiding overlay behaviour, so setting them here (as the `html`
+ * rule above does) would undo the whole point. Styling the pseudo-elements
+ * alone opts the element into a classic, permanently painted scrollbar. Pair it
+ * with `scrollbar-gutter: stable` only where the content grows and shrinks —
+ * a reserved gutter on a panel that never scrolls just reads as lopsided
+ * padding.
+ */
+.scrollbar-visible {
+  /* `scrollbar-color` is an inherited property and the `html` rule above sets
+     it, so it has to be handed back to `auto` here — otherwise Chrome takes
+     the standard-properties path and the pseudo-elements below are ignored. */
+  scrollbar-color: auto;
+}
+.scrollbar-visible::-webkit-scrollbar {
+  width: 0.5rem;
+  height: 0.5rem;
+}
+.scrollbar-visible::-webkit-scrollbar-track {
+  background: transparent;
+}
+/* Keyed to --muted-foreground rather than --border: the border token is
+   near-white in the light theme and white-at-10% in the dark one, which paints
+   a thumb nobody can see against a dialog's surface. */
+.scrollbar-visible::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  background-color: color-mix(in oklab, var(--muted-foreground) 40%, transparent);
+}
+.scrollbar-visible::-webkit-scrollbar-thumb:hover {
+  background-color: color-mix(in oklab, var(--muted-foreground) 70%, transparent);
+}
+
+/* Firefox has no ::-webkit-scrollbar, and never overlays a scrollbar over
+   content, so there the standard properties are the whole implementation. */
+@supports (-moz-appearance: none) {
+  .scrollbar-visible {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in oklab, var(--muted-foreground) 40%, transparent)
+      transparent;
+  }
+}
+
+@layer components {
+  /* The required cue (owner, 26 Nov 2026: "show the required cue in every form"): a red star after the label of a
+     field that must be filled. A `Label` with `required` draws it, and so does a label whose field already holds a
+     `required` or `aria-required` control (a sibling, or one wrapper down), so a form gets it without a change. */
+  :is([data-slot="label"], [data-slot="form-label"])[data-required]::after,
+  :where(div, fieldset, li):has(> :is(input, select, textarea, [role="combobox"]):is([required], [aria-required="true"])) > :is([data-slot="label"], [data-slot="form-label"])::after,
+  :where(div, fieldset, li):has(> * > :is(input, select, textarea, [role="combobox"]):is([required], [aria-required="true"])) > :is([data-slot="label"], [data-slot="form-label"])::after {
+    content: "*";
+    color: var(--status-danger-ink);
+    font-weight: 600;
+    margin-inline-start: -0.25rem;
+  }
+
+  /* The required line (RequiredReveal, components/common/required-reveal.tsx): after a click on a waiting submit, a
+     starred field still empty says so on a line of its own under its name, in the danger ink. */
+  :is([data-slot="label"], [data-slot="form-label"])[data-missing] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 0.5rem;
+    row-gap: 0.25rem;
+  }
+  :is([data-slot="label"], [data-slot="form-label"])[data-missing]::before {
+    content: attr(data-missing);
+    order: 2;
+    flex-basis: 100%;
+    color: var(--status-danger-ink);
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 400;
+  }
+}
+
+/* MR-7: below sm a list (DataTable) shows every column and scrolls sideways, so the cells' phone-only
+   summaries of the columns hidden on small screens (`md:hidden` and its kin: a total under the number, a
+   branch under the name) would only repeat them. They give way there; from sm up, where those columns
+   are hidden again, they show as before. */
+@media (width < 40rem) {
+  .data-table-phone-columns td [class~="sm:hidden"],
+  .data-table-phone-columns td [class~="md:hidden"],
+  .data-table-phone-columns td [class~="lg:hidden"],
+  .data-table-phone-columns td [class~="xl:hidden"] {
+    display: none;
+  }
+}
+
+/* POS-107 N5: a list whose columns have a place on a phone (`DataTableColumn.phone`) folds below sm: the same table,
+   rows and cells laid out again as two lines (the title and the state, the facts and the amount), so nothing is drawn
+   or read twice and the server's page is already right. A hand-made table folds the same way: `data-phone-fold` on it
+   or its frame, `data-phone` on its cells, and the table roles, which a changed `display` may take away. */
+@media (width < 40rem) {
+  table[data-phone-fold],
+  [data-phone-fold] table,
+  [data-phone-fold] tbody {
+    display: block;
+    min-width: 0;
+  }
+
+  [data-phone-fold] tbody {
+    --phone-mark: 0rem;
+  }
+  /* Faces and tiles stand before both lines, and a row without one keeps their room. */
+  [data-phone-fold] tbody:has(> tr > [data-phone="sub"]):has([data-phone="title"] :is([data-cell-mark], [data-slot="avatar"])) {
+    --phone-mark: 2.75rem;
+  }
+
+  [data-phone-fold] tbody tr {
+    position: relative;
+    display: grid;
+    grid-template-columns: [tick] auto [mark] var(--phone-mark) [sub-1] auto [sub-2] auto [sub-3] minmax(0, 1fr) [end] auto [menu] auto;
+    align-content: center;
+    align-items: center;
+    row-gap: 0.125rem;
+    min-height: 3.75rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  [data-phone-fold] tbody td {
+    display: none;
+  }
+  [data-phone-fold] tbody td[data-phone]:not(:empty) {
+    position: static;
+    display: block;
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    height: auto;
+    padding: 0;
+    border: 0;
+    background: none;
+    text-align: start;
+    white-space: nowrap;
+  }
+
+  [data-phone-fold] tbody td[data-phone="tick"]:not(:empty) {
+    grid-area: 1 / tick / span 2;
+    padding-inline-end: 0.75rem;
+  }
+  /* A finger's target around the 18px box. */
+  [data-phone-fold] [data-phone="tick"] > [role="checkbox"] {
+    position: relative;
+  }
+  [data-phone-fold] [data-phone="tick"] > [role="checkbox"]::after {
+    content: "";
+    position: absolute;
+    inset: -13px;
+  }
+  [data-phone-fold] tbody td[data-phone="menu"]:not(:empty) {
+    grid-area: 1 / menu / span 2;
+    margin-block: -0.5rem;
+    margin-inline-end: -0.5rem;
+  }
+
+  [data-phone-fold] tbody td[data-phone="title"] {
+    grid-area: 1 / sub-1 / auto / end;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--foreground);
+    font-size: var(--text-body);
+    font-weight: 600;
+    line-height: 1.25rem;
+  }
+  [data-phone-fold] tbody td[data-phone="title"] > * {
+    max-width: 100%;
+    color: inherit;
+    font: inherit;
+  }
+  [data-phone-fold] tbody tr:has(> [data-phone="sub"]) > [data-phone="title"] :is([data-cell-mark], [data-slot="avatar"]) {
+    position: absolute;
+    top: 50%;
+    margin-inline-start: calc(-1 * var(--phone-mark));
+    translate: 0 -50%;
+  }
+
+  /* A title that asks for the whole line (`phoneWide`): over the amount's column up to the menu, two lines for a long name, and
+     the cell's own second line (a product's code) left to the facts. */
+  [data-phone-fold] tbody td[data-phone="title"][data-phone-wide] {
+    grid-area: 1 / sub-1 / auto / menu;
+    white-space: normal;
+  }
+  [data-phone-fold] tbody tr:has(> [data-phone="sub"]) > [data-phone="title"][data-phone-wide] [data-cell-text] {
+    display: block;
+  }
+  [data-phone-fold] tbody td[data-phone="title"][data-phone-wide] [data-cell-text] > :first-child {
+    display: -webkit-box;
+    overflow: hidden;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+  [data-phone-fold] tbody td[data-phone="title"][data-phone-wide] [data-cell-text] > :not(:first-child) {
+    display: none;
+  }
+
+  /* The second line is the facts': a product's variant or a person's note follows the name. */
+  [data-phone-fold] tbody tr:has(> [data-phone="sub"]) > [data-phone="title"] [data-cell-text] {
+    display: flex;
+    align-items: baseline;
+    gap: 0.375rem;
+  }
+
+  [data-phone-fold] tbody td[data-phone="sub"]:not(:empty) {
+    display: flex;
+    grid-row: 2;
+    overflow: hidden;
+    max-width: 10rem;
+    color: var(--muted-foreground);
+    font-size: var(--text-small);
+    line-height: 1.125rem;
+  }
+  [data-phone-fold] tbody td[data-phone-sub="1"] {
+    grid-column: sub-1;
+  }
+  [data-phone-fold] tbody td[data-phone-sub="2"] {
+    grid-column: sub-2;
+  }
+  /* A fact that must be read whole (the days a thing is late) keeps its width; the facts before it are cut first. */
+  [data-phone-fold] tbody td[data-phone="sub"].phone-keep:not(:empty) {
+    min-width: max-content;
+  }
+  [data-phone-fold] tbody td[data-phone-sub="3"]:not(:empty) {
+    grid-column: sub-3;
+    max-width: none;
+  }
+  [data-phone-fold] tbody td[data-phone="sub"] > * {
+    overflow: hidden;
+    min-width: 0;
+    text-overflow: ellipsis;
+  }
+  /* One quiet line, whatever the cells wear in their columns; a late day keeps its red. */
+  [data-phone-fold] tbody td[data-phone="sub"] * {
+    font: inherit;
+  }
+  [data-phone-fold] tbody td[data-phone="sub"] :not([class*="text-status-"]) {
+    color: inherit;
+  }
+  [data-phone-fold] tbody td[data-phone="sub"]:not(:empty) ~ td[data-phone="sub"]:not(:empty, :has(> [data-slot="skeleton"]))::before {
+    content: ",";
+    margin-inline-end: 0.25em;
+  }
+
+  [data-phone-fold] tbody td:is([data-phone="end"], [data-phone="endSub"]):not(:empty) {
+    display: flex;
+    grid-area: 1 / end;
+    justify-content: flex-end;
+    max-width: 10rem;
+    padding-inline-start: 0.5rem;
+    text-align: end;
+  }
+  [data-phone-fold] tbody td[data-phone="endSub"]:not(:empty) {
+    grid-row: 2;
+    color: var(--foreground);
+    font-size: var(--text-small);
+    font-variant-numeric: tabular-nums;
+    font-weight: 500;
+    line-height: 1.125rem;
+  }
+  [data-phone-fold] tbody td:is([data-phone="end"], [data-phone="endSub"]) > * {
+    min-width: 0;
+  }
+  [data-phone-fold] tbody td[data-phone="endSub"] > * {
+    font-size: inherit;
+    line-height: inherit;
+  }
+
+  /* A loading row: two lines of bars that do not touch, as tall as the row to come. */
+  [data-phone-fold] tbody td[data-phone]:not([data-phone="tick"]) > [data-slot="skeleton"] {
+    height: 0.75rem;
+    margin-inline-end: 0.5rem;
+  }
+
+  /* Alone on its side of the row, a cell stands in the row's middle. */
+  [data-phone-fold] tbody tr:not(:has(> [data-phone="sub"]:not(:empty))) > [data-phone="title"],
+  [data-phone-fold] tbody tr:not(:has(> [data-phone="endSub"]:not(:empty))) > [data-phone="end"]:not(:empty),
+  [data-phone-fold] tbody tr:not(:has(> [data-phone="end"]:not(:empty))) > [data-phone="endSub"]:not(:empty) {
+    grid-row: 1 / span 2;
+  }
+  /* ... but not beside a title that has the whole first line: the amount stays under it, at the end of the facts' line. */
+  [data-phone-fold] tbody tr:has(> td[data-phone-wide]:not(:empty)) > td[data-phone="endSub"]:not(:empty) {
+    grid-row: 2;
+  }
+
+  /* The head names the cells for a screen reader; it shows only what still does something: select all, and the sorts. */
+  [data-phone-fold] thead,
+  [data-phone-fold] thead th {
+    position: absolute;
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    border: 0;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  [data-phone-fold] thead:has([data-phone]) {
+    position: static;
+    display: block;
+    width: auto;
+    height: auto;
+    clip-path: none;
+  }
+  /* The sorts stand on one line that scrolls sideways, as the tabs above the list do. */
+  [data-phone-fold] thead:has([data-phone]) tr {
+    position: relative;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    min-height: 2.75rem;
+    overflow-x: auto;
+    padding-block: 0.125rem;
+    padding-inline: 0.75rem;
+    scrollbar-width: none;
+  }
+  [data-phone-fold] thead th[data-phone] {
+    position: static;
+    display: flex;
+    flex: none;
+    overflow: visible;
+    align-items: center;
+    width: auto;
+    min-width: 0;
+    max-width: 100%;
+    height: 2.25rem;
+    padding-inline-end: 1rem;
+    background: none;
+    clip-path: none;
+  }
+}
+
+/* POS-107 1C: the lines of a record (items of a sale, a quotation or an order, the money of a drawer) fold on a phone:
+   the item, then its quantity and price under it, the amount at the end, so no column is cut or hides the amount.
+   `data-phone-lines` on the frame; marks on the cells: `data-line="title"` (the item), `"fact"` (up to three, in order,
+   `data-label` goes before the figure: "×", "Counted"), `"end"` (the amount), `"endfact"` (under the amount, drawn only
+   where the frame has room: the tax). A cell without a mark is not drawn on a phone. */
+[data-phone-lines] {
+  container-type: inline-size;
+}
+@media (width < 40rem) {
+  [data-phone-lines] table,
+  [data-phone-lines] tbody {
+    display: block;
+    min-width: 0;
+    width: 100%;
+  }
+  [data-phone-lines] thead {
+    position: absolute;
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+  }
+  [data-phone-lines] tbody tr {
+    display: grid;
+    height: auto;
+    grid-template-columns: [a] auto [b] auto [c] minmax(0, 1fr) [end] auto;
+    column-gap: 0.625rem;
+    row-gap: 0.125rem;
+    align-items: baseline;
+    padding: 0.75rem var(--lines-inset, 0);
+    border-bottom: 1px solid var(--border);
+  }
+  [data-phone-lines] tbody tr:last-child {
+    border-bottom: 0;
+  }
+  [data-phone-lines] tbody tr[data-combo-part] {
+    padding-inline-start: calc(var(--lines-inset, 0px) + 1.25rem);
+  }
+  [data-phone-lines] tbody td {
+    display: none;
+    min-width: 0;
+    height: auto;
+    padding: 0;
+    border: 0;
+    white-space: normal;
+  }
+  [data-phone-lines] tbody td[data-line="title"] {
+    display: block;
+    grid-column: 1 / 4;
+    grid-row: 1;
+    overflow-wrap: anywhere;
+  }
+  [data-phone-lines] tbody td[data-line="end"] {
+    display: block;
+    grid-column: end;
+    grid-row: 1;
+    text-align: end;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  [data-phone-lines] tbody td[data-line="fact"] {
+    display: block;
+    text-align: start;
+    grid-row: 2;
+    overflow: hidden;
+    color: var(--muted-foreground);
+    font-size: var(--text-small);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.125rem;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  /* A line of its own under the others (what was delivered, what is back-ordered). */
+  [data-phone-lines] tbody td[data-line="note"] {
+    display: block;
+    text-align: start;
+    grid-column: 1 / -1;
+    color: var(--muted-foreground);
+    font-size: var(--text-small);
+    line-height: 1.125rem;
+  }
+  [data-phone-lines] tbody td[data-line="note"]::before {
+    content: attr(data-label) " ";
+  }
+  [data-phone-lines] tbody td[data-line="fact"][data-label]::before {
+    content: attr(data-label) " ";
+  }
+  /* An empty cell leaves its place and its label. */
+  [data-phone-lines] tbody td:empty {
+    display: none;
+  }
+  [data-phone-lines] tbody td[data-line="endfact"] {
+    display: none;
+    grid-column: end;
+    grid-row: 2;
+    color: var(--muted-foreground);
+    font-size: var(--text-small);
+    text-align: end;
+    white-space: nowrap;
+  }
+  [data-phone-lines] tbody td[data-line="endfact"][data-label]::before {
+    content: attr(data-label) " ";
+  }
+  /* The tint of a sum line or a combo's head is for the wide table; here the line stands on the card. */
+  [data-phone-lines] tbody tr.bg-subtle {
+    background: none;
+  }
+}
+@container (min-width: 26rem) {
+  @media (width < 40rem) {
+    [data-phone-lines] tbody td[data-line="endfact"]:not(:empty) {
+      display: block;
+    }
+  }
+}
+
+/* ============================================
+   Toast Notifications (Sonner)
+   On the surface with e3; the status shows as its icon and a thin coloured edge.
+   ============================================ */
+
+[data-sonner-toaster] [data-sonner-toast] {
+  background: var(--popover);
+  color: var(--popover-foreground);
+  border: 1px solid var(--border);
+  border-inline-start-width: 3px;
+  border-radius: var(--radius);
+  box-shadow: var(--elevation-3);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  padding: 12px 16px;
+}
+
+/* Reset Sonner's built-in typed background colors */
+[data-sonner-toaster] [data-sonner-toast][data-type="success"],
+[data-sonner-toaster] [data-sonner-toast][data-type="error"],
+[data-sonner-toaster] [data-sonner-toast][data-type="warning"],
+[data-sonner-toaster] [data-sonner-toast][data-type="info"] {
+  background: var(--popover);
+  color: var(--popover-foreground);
+  border-color: var(--border);
+}
+
+/* Colored inline-start border per variant (auto RTL via logical properties) */
+[data-sonner-toaster] .toast-success {
+  border-inline-start-color: var(--status-success);
+}
+[data-sonner-toaster] .toast-error {
+  border-inline-start-color: var(--status-danger);
+}
+[data-sonner-toaster] .toast-warning {
+  border-inline-start-color: var(--status-warning);
+}
+[data-sonner-toaster] .toast-info {
+  border-inline-start-color: var(--status-info);
+}
+[data-sonner-toaster] .toast-loading {
+  border-inline-start-color: var(--action);
+}
+[data-sonner-toaster] .toast-success [data-icon] {
+  color: var(--status-success);
+}
+[data-sonner-toaster] .toast-error [data-icon] {
+  color: var(--status-danger);
+}
+[data-sonner-toaster] .toast-warning [data-icon] {
+  color: var(--status-warning);
+}
+[data-sonner-toaster] .toast-info [data-icon] {
+  color: var(--status-info);
+}
+
+/* Description text */
+[data-sonner-toaster] [data-sonner-toast] [data-description] {
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+}
+
+/* Action button (Undo, etc.): a quiet pill. */
+[data-sonner-toaster] [data-sonner-toast] [data-button] {
+  background: transparent;
+  color: var(--action-ink);
+  font-weight: 500;
+  font-size: 0.8125rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 9999px;
+  padding: 4px 12px;
+  transition: background-color var(--motion-fast);
+}
+[data-sonner-toaster] [data-sonner-toast] [data-button]:hover {
+  background: var(--accent);
+}
+
+/* Close button */
+[data-sonner-toaster] [data-sonner-toast] [data-close-button] {
+  color: var(--muted-foreground);
+  border-color: var(--border);
+  background: var(--popover);
+}
+[data-sonner-toaster] [data-sonner-toast] [data-close-button]:hover {
+  color: var(--foreground);
+  background: var(--accent);
+}
+
+/* W4.4 (D-269): how far in from the screen's edge the till's toasts sit: past its folded rail (w-14, lg and up). */
+:root {
+  --till-toast-inset: 1rem;
+}
+@media (min-width: 1024px) {
+  :root {
+    --till-toast-inset: 4.5rem;
+  }
+}
+
+/* Web look editor (docs/web-look-editor/SPEC.md §5): the live preview draws the tills' palette in either theme whatever the
+   page's own (a light phone inside a dark back office), so it carries the phone's neutrals under its own names. They are the
+   values of tokens.generated.css (--pos-color-*), held equal by packages/ui/tests/look-preview-tokens.test.ts. */
+.look-preview[data-theme="light"] {
+  --pv-bg: #f6f6f6;
+  --pv-surface: #ffffff;
+  --pv-surface-alt: #ebebeb;
+  --pv-border: #e0e0e0;
+  --pv-ink: #252525;
+  --pv-text-3: #666666;
+  --pv-fill: #252525;
+  --pv-on-fill: #ffffff;
+}
+.look-preview[data-theme="dark"] {
+  --pv-bg: #0d0e11;
+  --pv-surface: #1b1d22;
+  --pv-surface-alt: #25282e;
+  --pv-border: #2d3037;
+  --pv-ink: #f4f5f7;
+  --pv-text-3: #9ca1ab;
+  --pv-fill: #eceef2;
+  --pv-on-fill: #111318;
+}
+
+/* ============================================
+   The back office's look (POS-106, owner 8 Dec 2026: "better and premium looking ui components all over the app").
+   White page, near-black words, tinted heads, column lines, squarer and more compact controls, solid avatars.
+   It applies while the page holds the back office's sidebar (`data-office-look`, dashboard-sidebar-host.tsx), so menus and
+   dialogs drawn at the end of <body> wear it too, and the till, the kitchen display and the console keep theirs.
+   `:where` keeps each token block at one class's weight: the shop's own look (a later <style>) still wins, and the state
+   colours (status but its neutral, tables, rooms, kitchen) are not touched. The parts the till loads too are dressed here, by their
+   `data-slot`, so its scripts do not grow; a part of the back office alone may use the `office:` variant.
+   ============================================ */
+:root:where(:has([data-office-look])) {
+  --radius: 0.625rem;
+  --pos-radius-card: 10px;
+  --pos-radius-control: 8px;
+  --pos-radius-well: 8px;
+  --pos-radius-thumb: 7px;
+  --look-radius-panel: 12px;
+  --button-radius: 8px;
+  --segment-radius: 6px;
+  --badge-radius: 6px;
+  --segment-h: 2.75rem;
+  --field-h: 2.75rem;
+  --head-h: 2.25rem;
+  --row-h: 2.75rem;
+  --cell-x: 0.75rem;
+  --cell-y: 0.375rem;
+  --cell-y-commerce: 0.4375rem;
+  /* A hairline of its own: many panels have no border and stood out by the grey page alone. */
+  --elevation-card: 0 0 2px rgb(16 24 40 / 0.18);
+}
+@media (min-width: 48rem) {
+  :root:where(:has([data-office-look])) {
+    --segment-h: 2.25rem;
+    --field-h: 2.25rem;
+  }
+}
+:root:where(:not(.dark, .high-contrast):has([data-office-look])) {
+  --frame: #f3f5f8;
+  --background: #ffffff;
+  --foreground: #14161a;
+  --card-foreground: #14161a;
+  --popover-foreground: #14161a;
+  --accent-foreground: #14161a;
+  --secondary-foreground: #14161a;
+  --muted-foreground: #3d424b;
+  --subtle-foreground: #5c636e;
+  --sidebar-foreground: #3d424b;
+  --subtle: #f6f7fa;
+  --muted: #eceff4;
+  --secondary: #eceff4;
+  --skeleton: #eceff4;
+  --accent: #f1f3f7;
+  --border: #e3e6eb;
+  --border-strong: #d0d5dd;
+  --input: #8a919e;
+  --status-neutral-soft: #eff1f5;
+  --status-neutral-line: #d5d9e1;
+  --elevation-1: 0 1px 2px rgb(16 24 40 / 0.08);
+  --elevation-2: 0 8px 24px -6px rgb(16 24 40 / 0.16), 0 2px 6px rgb(16 24 40 / 0.06);
+  --elevation-3: 0 24px 56px -12px rgb(16 24 40 / 0.28);
+}
+:root:where(.dark:not(.high-contrast):has([data-office-look])) {
+  --frame: #0b0c0f;
+  --background: #14161a;
+  --card: #14161a;
+  --popover: #1b1e24;
+  --subtle: #1b1e24;
+  --muted: #262a32;
+  --secondary: #262a32;
+  --skeleton: #262a32;
+  --accent: #262a32;
+  --border: #2b2f37;
+  --border-strong: #414752;
+  --input: #727a89;
+  --muted-foreground: #cdd0d6;
+  --subtle-foreground: #a0a6b1;
+  --sidebar-accent: #262a32;
+  --elevation-1: 0 1px 2px rgb(0 0 0 / 0.4);
+  --elevation-card: 0 0 0 1px rgb(255 255 255 / 0.08);
+}
+
+@layer components {
+  /* Column lines (SE13, AT1): the eye follows a row through its columns. */
+  :where(:root:has([data-office-look])) :where([data-slot="table-head"], [data-slot="table-cell"]):where(:not(:last-child, :has([role="checkbox"]))) {
+    border-inline-end: 1px solid var(--border);
+  }
+}
+
+@layer utilities {
+  /* A row's checkbox stands in the row's middle. */
+  :where(:root:has([data-office-look])) :is([data-slot="table-head"], [data-slot="table-cell"]) > [role="checkbox"] {
+    display: flex;
+    translate: none;
+  }
+
+  /* Every focus has a solid edge beside its soft ring (3:1). */
+  :where(:root:has([data-office-look])) [data-slot="button"]:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  /* The main button: a darker edge of its own colour, so it has weight. */
+  :where(:root:has([data-office-look])) [data-slot="button"]:where([data-variant="default"], [data-variant="primary"]):not(:disabled) {
+    --tw-shadow: inset 0 0 0 1px color-mix(in oklab, var(--action) 82%, black), var(--elevation-1);
+    font-weight: 600;
+  }
+  /* In a row the same button is tinted: the page keeps one solid one (D-1). */
+  :where(:root:has([data-office-look])) :where([data-slot="record-list"], [data-slot="table-body"]) [data-slot="button"]:where([data-variant="default"], [data-variant="primary"]):not(:disabled) {
+    --tw-shadow: inset 0 0 0 1px color-mix(in oklab, var(--action) 28%, transparent);
+    background: var(--action-soft);
+    color: var(--action-ink);
+  }
+  :where(:root:has([data-office-look])) :where([data-slot="record-list"], [data-slot="table-body"]) [data-slot="button"]:where([data-variant="default"], [data-variant="primary"]):not(:disabled):hover {
+    background: var(--action-soft-2);
+  }
+
+  /* A card's head is a tinted band (SE1): its icon, title and line; the frame does the shadow's work. */
+  :where(:root:has([data-office-look])) [data-slot="card"]:not([class*="border-status"], [class*="border-primary"]) {
+    border-color: var(--border-strong);
+  }
+  :where(:root:has([data-office-look])) [data-slot="card"]:has(> [data-slot="card-header"]:first-child:not(:last-child)) {
+    padding-top: 0;
+  }
+  :where(:root:has([data-office-look])) [data-slot="card"] > [data-slot="card-header"]:first-child:not(:last-child) {
+    min-height: 2.75rem;
+    align-content: center;
+    padding: 0.625rem 1.25rem;
+    background: var(--subtle);
+    border-bottom: 1px solid var(--border);
+    border-start-start-radius: calc(var(--pos-radius-card) - 1px);
+    border-start-end-radius: calc(var(--pos-radius-card) - 1px);
+  }
+
+  /* A select or a date field is a <button>, which CSS calls read-only: it stays white like the fields beside it. */
+  :where(:root:has([data-office-look])) button[class*="read-only:bg-subtle"]:not(:disabled) {
+    background: var(--card);
+  }
+  /* The icon of a card's head stands white on the band. */
+  :where(:root:has([data-office-look])) :is([data-slot="card-header"] > [data-slot="card-icon"], [data-head-band] > [data-slot="icon-tile"][data-tone="neutral"]) {
+    border-radius: var(--pos-radius-thumb);
+    background: var(--card);
+    box-shadow: inset 0 0 0 1px var(--border-strong);
+  }
+
+  /* A band without a second line centres its title; a card that kept its title close gets a field's room under the band. */
+  :where(:root:has([data-office-look])) [data-slot="card"] > [data-slot="card-header"]:first-child:not(:last-child, .flex) {
+    row-gap: 0;
+  }
+  :where(:root:has([data-office-look])) [data-slot="card"].gap-2:has(> [data-slot="card-header"]:first-child:not(:last-child)) {
+    gap: 1rem;
+  }
+
+  /* Menus and lists float on a strong edge. */
+  :where(:root:has([data-office-look])) :is([data-slot="dropdown-menu-content"], [data-slot="select-content"], [data-slot="popover-content"]) {
+    border-color: var(--border-strong);
+  }
+
+  /* The page's name. */
+  :where(:root:has([data-office-look])) :is([data-slot="page-header"], [data-slot="data-table"]) h1 {
+    font-weight: 700;
+  }
+
+  /* A face to hold on to (IN27): the person's colour, solid, with letters of 5:1 or more. Red is kept for problems. */
+  :where(:root:has([data-office-look])) [data-slot="avatar-fallback"][data-tone] {
+    background: var(--avatar-tone);
+    color: #ffffff;
+  }
+  :where(.dark:has([data-office-look])) [data-slot="avatar-fallback"][data-tone] {
+    color: #0f1115;
+  }
+  [data-slot="avatar-fallback"][data-tone="blue"] { --avatar-tone: var(--cat-blue); }
+  [data-slot="avatar-fallback"][data-tone="green"] { --avatar-tone: var(--cat-green); }
+  [data-slot="avatar-fallback"][data-tone="amber"] { --avatar-tone: var(--cat-amber); }
+  [data-slot="avatar-fallback"][data-tone="red"] { --avatar-tone: #4f46e5; }
+  .dark [data-slot="avatar-fallback"][data-tone="red"] { --avatar-tone: #9a9df7; }
+  [data-slot="avatar-fallback"][data-tone="violet"] { --avatar-tone: var(--cat-violet); }
+  [data-slot="avatar-fallback"][data-tone="cyan"] { --avatar-tone: var(--cat-cyan); }
+  [data-slot="avatar-fallback"][data-tone="pink"] { --avatar-tone: var(--cat-pink); }
+  [data-slot="avatar-fallback"][data-tone="lime"] { --avatar-tone: var(--cat-lime); }
+}

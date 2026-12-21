@@ -1,0 +1,2 @@
+ALTER TABLE "hr_shifts" ADD COLUMN "break_starts_at" timestamp with time zone;--> statement-breakpoint
+ALTER TABLE "hr_shifts" ADD CONSTRAINT "hr_shifts_break_starts_at_check" CHECK ("break_starts_at" is null or ("break_starts_at" >= "starts_at" and "break_starts_at" < "ends_at"));

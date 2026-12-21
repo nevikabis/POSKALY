@@ -1,0 +1,4 @@
+/** Shapes: Tabler's IconCategory2 (MIT), written by tooling/codemods/tabler-icons.mjs from manifest.json. Outline only: Tabler has no solid twin. */
+import { icon } from "../create-icon";
+
+export const Shapes = /*#__PURE__*/ icon("category-2", ["M14 4h6v6h-6l0 -6", "M4 14h6v6h-6l0 -6", "M14 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", "M4 7a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"], null, "Shapes");

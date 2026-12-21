@@ -1,0 +1,6 @@
+/*
+ * The stylesheet every page loads (app/[locale]/layout.tsx): Tailwind over
+ * the whole app, plus the theme tokens and chrome rules in globals.css.
+ */
+@import "tailwindcss";
+@import "./globals.css";

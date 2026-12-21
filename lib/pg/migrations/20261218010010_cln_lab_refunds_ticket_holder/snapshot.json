@@ -1,0 +1,342 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "9172726d-b95f-464b-badf-7278630a5c80",
+  "prevIds": [
+    "6a1ae998-55b6-4aba-b418-e07a2932f36a"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "lab_order_items",
+        "sale_line_id"
+      ],
+      "writes": [
+        "s|col|public.lab_order_items.sale_line_id",
+        "n|col|public.lab_order_items.sale_line_id",
+        "e|col|public.lab_order_items.sale_line_id"
+      ],
+      "reads": [
+        "n|tbl|public.lab_order_items",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "lab_order_items",
+        "refunded_at"
+      ],
+      "writes": [
+        "s|col|public.lab_order_items.refunded_at",
+        "n|col|public.lab_order_items.refunded_at",
+        "e|col|public.lab_order_items.refunded_at"
+      ],
+      "reads": [
+        "n|tbl|public.lab_order_items",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "lab_order_items",
+        "refund_id"
+      ],
+      "writes": [
+        "s|col|public.lab_order_items.refund_id",
+        "n|col|public.lab_order_items.refund_id",
+        "e|col|public.lab_order_items.refund_id"
+      ],
+      "reads": [
+        "n|tbl|public.lab_order_items",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "queue_tickets",
+        "customer_id"
+      ],
+      "writes": [
+        "s|col|public.queue_tickets.customer_id",
+        "n|col|public.queue_tickets.customer_id",
+        "e|col|public.queue_tickets.customer_id"
+      ],
+      "reads": [
+        "n|tbl|public.queue_tickets",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "queue_tickets",
+        "holder_name"
+      ],
+      "writes": [
+        "s|col|public.queue_tickets.holder_name",
+        "n|col|public.queue_tickets.holder_name",
+        "e|col|public.queue_tickets.holder_name"
+      ],
+      "reads": [
+        "n|tbl|public.queue_tickets",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "lab_order_items"
+      ],
+      "writes": [
+        "s|fk|public.lab_order_items.lab_order_items_sale_line_id_fkey",
+        "n|fk|public.lab_order_items.lab_order_items_sale_line_id_fkey",
+        "e|fk|public.lab_order_items.lab_order_items_sale_line_id_fkey",
+        "n|con|public.lab_order_items.lab_order_items_sale_line_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.lab_order_items",
+        "n|sch|public",
+        "n|tbl|public.sale_lines",
+        "n|sch|public",
+        "n|col|public.lab_order_items.sale_line_id",
+        "n|col|public.sale_lines.id",
+        "e|uniqueness|public.sale_lines.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "lab_order_items"
+      ],
+      "writes": [
+        "s|fk|public.lab_order_items.lab_order_items_refund_id_fkey",
+        "n|fk|public.lab_order_items.lab_order_items_refund_id_fkey",
+        "e|fk|public.lab_order_items.lab_order_items_refund_id_fkey",
+        "n|con|public.lab_order_items.lab_order_items_refund_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.lab_order_items",
+        "n|sch|public",
+        "n|tbl|public.sale_returns",
+        "n|sch|public",
+        "n|col|public.lab_order_items.refund_id",
+        "n|col|public.sale_returns.id",
+        "e|uniqueness|public.sale_returns.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "queue_tickets"
+      ],
+      "writes": [
+        "s|fk|public.queue_tickets.queue_tickets_customer_fkey",
+        "n|fk|public.queue_tickets.queue_tickets_customer_fkey",
+        "e|fk|public.queue_tickets.queue_tickets_customer_fkey",
+        "n|con|public.queue_tickets.queue_tickets_customer_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.queue_tickets",
+        "n|sch|public",
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.queue_tickets.customer_id",
+        "n|col|public.customers.id",
+        "e|uniqueness|public.customers.id"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "lab_order_items"
+      ],
+      "writes": [
+        "s|ck|public.lab_order_items.lab_order_items_refunded_check",
+        "n|ck|public.lab_order_items.lab_order_items_refunded_check",
+        "e|ck|public.lab_order_items.lab_order_items_refunded_check",
+        "n|con|public.lab_order_items.lab_order_items_refunded_check"
+      ],
+      "reads": [
+        "n|tbl|public.lab_order_items",
+        "n|sch|public",
+        "n|col|public.lab_order_items.refunded_at",
+        "n|col|public.lab_order_items.sale_id"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "lab_order_items",
+        "name": "sale_line_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "lab_order_items",
+        "name": "refunded_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "lab_order_items",
+        "name": "refund_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "queue_tickets",
+        "name": "customer_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "queue_tickets",
+        "name": "holder_name",
+        "type": "varchar(120)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "lab_order_items",
+        "name": "lab_order_items_sale_line_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "sale_line_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sale_lines",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "lab_order_items",
+        "name": "lab_order_items_refund_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "refund_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sale_returns",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "queue_tickets",
+        "name": "queue_tickets_customer_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "customer_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "lab_order_items",
+        "name": "lab_order_items_refunded_check",
+        "value": "\"refunded_at\" is null or \"sale_id\" is not null",
+        "entityType": "checks"
+      }
+    }
+  ]
+}

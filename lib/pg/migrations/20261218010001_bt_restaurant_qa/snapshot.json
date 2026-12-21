@@ -1,0 +1,149 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "c7d15c22-545c-419d-aeea-ad231b74f03e",
+  "prevIds": [
+    "a20b31fd-67b7-40f3-a643-af63fca422e9"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "products",
+        "not_for_sale"
+      ],
+      "writes": [
+        "s|col|public.products.not_for_sale",
+        "n|col|public.products.not_for_sale",
+        "e|col|public.products.not_for_sale"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "rst_tabs",
+        "delivery_fee"
+      ],
+      "writes": [
+        "s|col|public.rst_tabs.delivery_fee",
+        "n|col|public.rst_tabs.delivery_fee",
+        "e|col|public.rst_tabs.delivery_fee"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tabs",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "ctr_event_receipts",
+        "refund_method"
+      ],
+      "writes": [
+        "s|col|public.ctr_event_receipts.refund_method",
+        "n|col|public.ctr_event_receipts.refund_method",
+        "e|col|public.ctr_event_receipts.refund_method"
+      ],
+      "reads": [
+        "n|tbl|public.ctr_event_receipts",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "ctr_event_receipts",
+        "refund_register_session_id"
+      ],
+      "writes": [
+        "s|col|public.ctr_event_receipts.refund_register_session_id",
+        "n|col|public.ctr_event_receipts.refund_register_session_id",
+        "e|col|public.ctr_event_receipts.refund_register_session_id"
+      ],
+      "reads": [
+        "n|tbl|public.ctr_event_receipts",
+        "n|sch|public"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "not_for_sale",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "false",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tabs",
+        "name": "delivery_fee",
+        "type": "numeric(19,4)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ctr_event_receipts",
+        "name": "refund_method",
+        "type": "varchar(40)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ctr_event_receipts",
+        "name": "refund_register_session_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    }
+  ]
+}

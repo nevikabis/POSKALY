@@ -1,0 +1,3392 @@
+[
+  {
+    "path": ".dockerignore",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:.dockerignore",
+    "sha256": "6349e8cd19777cae98dd42b6cf857cdb1a62bdb483f13fb2aae3ee782925a6c4"
+  },
+  {
+    "path": ".github/workflows/ci.yml",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:.github/workflows/ci.yml",
+    "sha256": "6d3b8629fa775d50de8f10654e30e0447a274b01c4e78688a5e107533906c1fc"
+  },
+  {
+    "path": ".github/workflows/deploy-image.yml",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:.github/workflows/deploy-image.yml",
+    "sha256": "f7e2cfef6f51e1a47f715784d16371e07df062f8e44ef882b89a9cd09b10423f"
+  },
+  {
+    "path": ".gitignore",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:.gitignore",
+    "sha256": "361606963408aca77faf1f3ec21aa40a3e912a306ac9cee97db752510505a6b1"
+  },
+  {
+    "path": ".npmrc",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:.npmrc",
+    "sha256": "8324ae23c59543dc8ce702db0ebf81feaddd5ba6c72a413d6ec95d4f2d60c56a"
+  },
+  {
+    "path": ".pnpmfile.cjs",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:.pnpmfile.cjs",
+    "sha256": "7335ccea853ee131b16481aee69c477d51df76a360f7e8ca345bbd70228b7de6"
+  },
+  {
+    "path": "app/[locale]/(app)/dashboard/page.tsx",
+    "from": "storify@90bb016efee996948383fd2d782cef9c31fb1324:app/[locale]/admin/dashboard/page.tsx",
+    "sha256": "251c6d221c88970378d97e2bfc24688a31768f6352aab110b0c2d3f3a6f7eb03"
+  },
+  {
+    "path": "app/[locale]/(app)/products/[id]/edit/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/products/[id]/edit/page.tsx",
+    "sha256": "6f1d6004588a15b64a63224d2a123da589786f4b1b679fb858078d2fa71f7c53"
+  },
+  {
+    "path": "app/[locale]/(app)/products/brands/[id]/edit/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/brands/[id]/edit/page.tsx",
+    "sha256": "c365dcfeaa3caa76fdc2a1e84545c21ca2476a420fc4a51de95772b7d7d03426"
+  },
+  {
+    "path": "app/[locale]/(app)/products/brands/loading.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/brands/(list)/loading.tsx",
+    "sha256": "19fa7fc5bfb825cecbc2d21534a073bb4a5c3b52faa0264a94d3b8f8e8a940c1"
+  },
+  {
+    "path": "app/[locale]/(app)/products/brands/new/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/brands/new/page.tsx",
+    "sha256": "b5b783fccc723799b2b3e00b7409a1154d15c2df1a81f298ea802d75b400815d"
+  },
+  {
+    "path": "app/[locale]/(app)/products/brands/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/brands/(list)/page.tsx",
+    "sha256": "24a225de70eec540e1ccfd8e2c0b5bc2adf2207457c74073fe39b5d0c976270a"
+  },
+  {
+    "path": "app/[locale]/(app)/products/categories/[id]/edit/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/categories/[id]/edit/page.tsx",
+    "sha256": "6e0e9da8675b1a8717b3df0159b923f2eb4f4c0773969a5dd7ce995ba58a929c"
+  },
+  {
+    "path": "app/[locale]/(app)/products/categories/loading.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/categories/(list)/loading.tsx",
+    "sha256": "2b9d9727116818f6876fbbf12ab119cc8c70dab908c427b4ee97ac5384ffe4ef"
+  },
+  {
+    "path": "app/[locale]/(app)/products/categories/new/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/categories/new/page.tsx",
+    "sha256": "5102e77441d6949168a03ed9d533efa88c36eeed95ee446a284374a40aa14d90"
+  },
+  {
+    "path": "app/[locale]/(app)/products/categories/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/categories/(list)/page.tsx",
+    "sha256": "62d81bc9aaa7e8de5750d0d832146833a22d9096a7d09c8827d301226ba6703d"
+  },
+  {
+    "path": "app/[locale]/(app)/products/new/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/products/new/page.tsx",
+    "sha256": "ebea16137b9d6a55ab5db99b9c1b723e92c21158e9a25fd9cf0dd2139c590d86"
+  },
+  {
+    "path": "app/[locale]/(app)/products/options/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/global-variants/page.tsx",
+    "sha256": "81b3ab71283dc497080ba47867287c3fd1ad62936ebe7eeb78348b9052568fff"
+  },
+  {
+    "path": "app/[locale]/(app)/products/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/products/page.tsx",
+    "sha256": "55e7baca41f750ba896c150789ee698b3720eea7ad22f81aa927565359994c87"
+  },
+  {
+    "path": "app/[locale]/(app)/profile/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/profile/page.tsx",
+    "sha256": "3da0a1b5762215382b7ec10175719533aaa5acf4183d1a174ab07d7fae1cecfa"
+  },
+  {
+    "path": "app/[locale]/(app)/settings/appearance/appearance-content.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/settings/appearance/page.tsx",
+    "sha256": "a4841b28435c3655d041903216a2b250a33028afc85bafffe85b397cb779bc09"
+  },
+  {
+    "path": "app/[locale]/(app)/settings/email/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/settings/email/page.tsx",
+    "sha256": "ebece34d7954b51229b7187657d0bcc73fd2568561e2ccdb95fd36dc92e51268"
+  },
+  {
+    "path": "app/[locale]/(app)/settings/general/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/settings/general/page.tsx",
+    "sha256": "d23c3007e2ee2b35f9621f9fa80e295793b86ad2e16bff2b7204b034462f31cf"
+  },
+  {
+    "path": "app/[locale]/(app)/settings/layout.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/settings/layout.tsx",
+    "sha256": "1c0e3e417af59f7d894c3910bacd425ed2c434c76d9d9ba9b4fd4fc77aa8ab0b"
+  },
+  {
+    "path": "app/[locale]/(app)/settings/maintenance/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/settings/maintenance/page.tsx",
+    "sha256": "f520fd954a69b017d7d13b8cd81783c8add46fff776427153a4bd0da20303613"
+  },
+  {
+    "path": "app/[locale]/(app)/settings/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/settings/page.tsx",
+    "sha256": "12df9bc1a812e80afbd64830a3cd1b68fa2093f928593d5240e132340c4c2c0f"
+  },
+  {
+    "path": "app/[locale]/(app)/settings/security/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/settings/security/page.tsx",
+    "sha256": "20333808ecf61e481d5a275168e38255666a20c3ebaa81ed7a04589044b20df5"
+  },
+  {
+    "path": "app/[locale]/(app)/settings/sms/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/settings/sms/page.tsx",
+    "sha256": "cf4494d9bfd832c2a6a0484c98849ef8d3c4be7a6927a4802e2d3d2b94df17b3"
+  },
+  {
+    "path": "app/[locale]/(app)/settings/storage/storage-content.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/settings/storage/page.tsx",
+    "sha256": "05af3a99b1998d29acf368bfbf68bd0a2dd31f219137aa5649566f801abd589d"
+  },
+  {
+    "path": "app/[locale]/(app)/staff/[id]/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/staff/[id]/page.tsx",
+    "sha256": "93358c95eaa19eded11af2d1760d729ba6af36a5d5af2780335ebf37710d9f2c"
+  },
+  {
+    "path": "app/[locale]/(app)/staff/activity/page.tsx",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:app/[locale]/admin/settings/activity-log/page.tsx",
+    "sha256": "b6efb3c96288153f6e6a35de0e5f36d6dad3a69e5f8ffad52b381ba6d07f0607"
+  },
+  {
+    "path": "app/[locale]/(app)/staff/new/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/staff/new/page.tsx",
+    "sha256": "afa22f90b6f059b12b9c0bd064339bd1b1087147cae704b0545441eb89cf74aa"
+  },
+  {
+    "path": "app/[locale]/(app)/staff/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/admin/staff/page.tsx",
+    "sha256": "eb53dd9ff605f8ba83f5fea7568b1e39a0ac9e095811eddb768b31d2ae0bc867"
+  },
+  {
+    "path": "app/[locale]/(auth)/forgot-password/forgot-password-content.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/(auth)/forgot-password/forgot-password-content.tsx",
+    "sha256": "242a03615c10be4362fc490138297f68cd7504633f5e8c9ca3711d85538a2eab"
+  },
+  {
+    "path": "app/[locale]/(auth)/forgot-password/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/(auth)/forgot-password/page.tsx",
+    "sha256": "6ff294208a93128b050ce41e880f51d3be62f28a3be3e9fa2d4a78aa44b75efc"
+  },
+  {
+    "path": "app/[locale]/(auth)/login/login-content.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/(auth)/login/login-content.tsx",
+    "sha256": "fd0edecc92c60cd11a6a20a5815d43795ec0df19792c9e70fe7a4cdacb7175e7"
+  },
+  {
+    "path": "app/[locale]/(auth)/login/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/(auth)/login/page.tsx",
+    "sha256": "99d3d0ba5963df7d1d74abcf10a133ddaadfd8ce69324b6d7fcebe2d23e4b0f4"
+  },
+  {
+    "path": "app/[locale]/(auth)/reset-password/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/(auth)/reset-password/page.tsx",
+    "sha256": "5b626e7205f9086fcaf0ec6977e82a70f7132df3f73ad69e2e59c0eeb0f8c369"
+  },
+  {
+    "path": "app/[locale]/forbidden/page.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/[locale]/forbidden/page.tsx",
+    "sha256": "2b4cc0d942bb33608f5c81b73f3ef829808e05d53a103519b7a888c6d3c10c65"
+  },
+  {
+    "path": "app/api/accounting/expenses/receipts/route.ts",
+    "from": "storify@90bb016efee996948383fd2d782cef9c31fb1324:app/api/admin/finance/expenses/receipts/route.ts",
+    "sha256": "e9cb1ae59da6a6d3b3a1afbf29f8f102d0acfc722ca74eeb2e636ed36d4c2346"
+  },
+  {
+    "path": "app/api/activity-log/[id]/route.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:app/api/admin/audit-logs/[id]/route.ts",
+    "sha256": "82690b6739c67d9e2c5c87d30b3ca480965a8ccf99557ea9726d84192acec998"
+  },
+  {
+    "path": "app/api/activity-log/route.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:app/api/admin/audit-logs/route.ts",
+    "sha256": "a5de30004d4d26a12c745e0111531b69c4e9653a3863b0a7cf954155dad369ea"
+  },
+  {
+    "path": "app/api/auth/[...all]/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/auth/[...all]/route.ts",
+    "sha256": "9e35765f3c502b9dac3850eef757359e598750fbd9126ee79efbbdecdb35cb8b"
+  },
+  {
+    "path": "app/api/auth/forgot-password/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/auth/forgot-password/route.ts",
+    "sha256": "f6e3985b5d3adb9db64891ca8422f45fe3d6baebf8beaa266b54e6f86000f152"
+  },
+  {
+    "path": "app/api/auth/reset-password/check/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/auth/reset-password/check/route.ts",
+    "sha256": "e3718f0b1fd6641ade4d4481c4aacac4eda68a50fdfa2073091b6d6372e6348b"
+  },
+  {
+    "path": "app/api/auth/reset-password/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/auth/reset-password/route.ts",
+    "sha256": "a0ce9ff4b9120c893d197e027e15eb377ee9d0e49effb344aa85704e92943209"
+  },
+  {
+    "path": "app/api/auth/revoke-sessions/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/auth/revoke-sessions/route.ts",
+    "sha256": "d22fc3fd58371c2ae9b7c2000d0ed3bc29732cd41d42df9583e707a7ba7eeaef"
+  },
+  {
+    "path": "app/api/cron/email-deliveries/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/cron/email-deliveries/route.ts",
+    "sha256": "249c421276e8744ec1626ea94eb9b18dd1763db581c0513efce95ee4fb7d1941"
+  },
+  {
+    "path": "app/api/global-variants/[id]/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/admin/global-variants/[id]/route.ts",
+    "sha256": "13093aab11e7ba48a203133323b3f49c413e420eff7371528f0ead769729c898"
+  },
+  {
+    "path": "app/api/global-variants/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/admin/global-variants/route.ts",
+    "sha256": "d8f4408bb5fe27ad985cb0c8355c3f63a4ccd9051dd1cd0d25cb1e2425dfbc91"
+  },
+  {
+    "path": "app/api/install/status/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/install/status/route.ts",
+    "sha256": "bb17713e6332491a8d05fec83f078d8a7ebc9fcddae46b38e1651edcad15f6e7"
+  },
+  {
+    "path": "app/api/install/test-storage/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/install/test-storage/route.ts",
+    "sha256": "ed97b09864c7ee73ac84283c86a1c6aa4a7ff991686d115fac4f210ffac588f8"
+  },
+  {
+    "path": "app/api/install/verify-license/route.ts",
+    "from": "storify@cde929621483254d9acd3c005612bb1c89674443:app/api/install/verify-license/route.ts",
+    "sha256": "b0449f889226167675a0afb2a780500031689927f89d1536ea59483cf4a5f291"
+  },
+  {
+    "path": "app/api/locations/[id]/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/admin/locations/[id]/route.ts",
+    "sha256": "6614dc4baeafb37197c18996f866807923b18865d9fca65f23c3a406444578fd"
+  },
+  {
+    "path": "app/api/locations/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/admin/locations/route.ts",
+    "sha256": "e6a416b11ba69b1c22f08ce00f3e626f50cf2876a8e370999085325211518d19"
+  },
+  {
+    "path": "app/api/media/library/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/media/library/route.ts",
+    "sha256": "d97c955c30d27c526dc003d7ed8307c6073bf9a2e147ce1b0ab4e515aa4b9ade"
+  },
+  {
+    "path": "app/api/monitoring/error/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/monitoring/error/route.ts",
+    "sha256": "0149a43ea277e4d6a7cb52fe774a263ca1d5debd619044abb1d9d18fc5c19381"
+  },
+  {
+    "path": "app/api/notifications/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/notifications/route.ts",
+    "sha256": "385a85f526b431e5a39157051534e49a1fc6f672b71971771c7523b56402cf72"
+  },
+  {
+    "path": "app/api/pos/barcode/route.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:app/api/pos/barcode/route.ts",
+    "sha256": "83d37e2a9f711d656b210cf8b005101b2aa1825e7c856e0555251af084ac75df"
+  },
+  {
+    "path": "app/api/pos/offline-catalog/route.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:app/api/pos/offline-catalog/route.ts",
+    "sha256": "399910f74bb9b85a43659232057f7e0ad608fe1246448a4d656887604606e6c4"
+  },
+  {
+    "path": "app/api/pos/operator/pin/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/pos/operator/pin/route.ts",
+    "sha256": "a7557fb1fe633a7b449ea4342ddc80befb89874140ab73aa346bc452a21818fe"
+  },
+  {
+    "path": "app/api/pos/operator/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/pos/operator/route.ts",
+    "sha256": "1ac36b5fd89649b86afbe720279b5122d358b18dea3f0a8ff050e223d20ed5c0"
+  },
+  {
+    "path": "app/api/pos/products/route.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:app/api/pos/products/route.ts",
+    "sha256": "aa4afbe457831b4c06fe0b4c940e1113215357d81ac26bc5238aac7a222b30a4"
+  },
+  {
+    "path": "app/api/pos/quick-keys/route.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:app/api/pos/quick-keys/route.ts",
+    "sha256": "8ab47eeff2f7c22eaea78870b2d07055144aef43d4351941d9632938d75fb81e"
+  },
+  {
+    "path": "app/api/pos/registers/session/[id]/cash/route.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:app/api/pos/registers/session/[id]/cash/route.ts",
+    "sha256": "55170079df99fa24b00fd5f84fbf5b92b4f247b9b44fa7a3546ddfb46f17117b"
+  },
+  {
+    "path": "app/api/pos/registers/session/[id]/close/route.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:app/api/pos/registers/session/[id]/close/route.ts",
+    "sha256": "b7a07ecb1c8aec8f0525bf88eb4dfaa24aa5d97fd811743b12d3d0ddca8f28a6"
+  },
+  {
+    "path": "app/api/pos/registers/session/[id]/route.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:app/api/pos/registers/session/[id]/route.ts",
+    "sha256": "d590b2b9bcf0605fe407b533e58becbf233c154b7e82b24b565121c59cd72a6d"
+  },
+  {
+    "path": "app/api/pos/registers/session/route.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:app/api/pos/registers/session/route.ts",
+    "sha256": "8027b075a1720e01bfb4ccab6e4de0a2428b05b25bdb7157dfa313b68af7c13a"
+  },
+  {
+    "path": "app/api/pos/reports/route.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:app/api/pos/reports/route.ts",
+    "sha256": "409a2fae881f0479b78c851958e35ae9270988aee2f07eaaebb33f5ea0279fc7"
+  },
+  {
+    "path": "app/api/pos/returns/options/route.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:app/api/pos/returns/options/route.ts",
+    "sha256": "82f7f8d3cb9a14ae311f8f06c77b2f13f5e7e19795327d1f4a01a845933e9d16"
+  },
+  {
+    "path": "app/api/pos/returns/route.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:app/api/pos/returns/route.ts",
+    "sha256": "9ff825ed1f9d6fc61e9b3548cfc6d6c3020a99d4f50687f998853f74758cefc5"
+  },
+  {
+    "path": "app/api/pos/sales/[id]/balance/route.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:app/api/pos/orders/[id]/balance/route.ts",
+    "sha256": "fd51cfb183265b486422244beee506d67a006122926a41320496011c8c1bff89"
+  },
+  {
+    "path": "app/api/printing/qz/certificate/route.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:app/api/printing/qz/certificate/route.ts",
+    "sha256": "5346ff015ec4a3a19abab461ecaa2a1989fd633e57f356f6f8e3a96848cd77ad"
+  },
+  {
+    "path": "app/api/printing/qz/sign/route.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:app/api/printing/qz/sign/route.ts",
+    "sha256": "ca3eb9c1f4fa305f76856fab86b9d162ffb06aa3602c4bffd392850c1e3eff39"
+  },
+  {
+    "path": "app/api/security/unlock/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/admin/security/unlock/route.ts",
+    "sha256": "ae6d8f1a0319b8f75ab51f376d28d96cb0105fd3523782b0e181d74809d8ec5e"
+  },
+  {
+    "path": "app/api/settings/email-deliveries/[id]/retry/route.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:app/api/admin/email-deliveries/[id]/retry/route.ts",
+    "sha256": "ae15fa7cc1744c75c854a37cbd6dd906fcd047b7b5c9f40cfe1479e69cc4d231"
+  },
+  {
+    "path": "app/api/settings/email-deliveries/route.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:app/api/admin/email-deliveries/route.ts",
+    "sha256": "671ba03eb302431083610254508b3a836d0baecfcc1625e4cd5a2cbc9215352d"
+  },
+  {
+    "path": "app/api/settings/public/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/settings/public/route.ts",
+    "sha256": "f5110e739a7582da65edc8b09aaa924eca879f08d05c8d65845ef1001b28a690"
+  },
+  {
+    "path": "app/api/settings/sms-deliveries/[id]/retry/route.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:app/api/admin/sms-deliveries/[id]/retry/route.ts",
+    "sha256": "861ee5541cc0e4dbe573ad83fca229a36ce236dde55640e761fce75ee8a428ab"
+  },
+  {
+    "path": "app/api/settings/sms-deliveries/route.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:app/api/admin/sms-deliveries/route.ts",
+    "sha256": "5ef9602ffe6f625f6045420435e9ab1153924d6faa5fc8cf7852d358639e186f"
+  },
+  {
+    "path": "app/api/settings/storage-status/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/admin/storage/status/route.ts",
+    "sha256": "585e8ee0c60328283b25a8b1310a879cee76c2595135db424d632f61d07b1b6f"
+  },
+  {
+    "path": "app/api/settings/test-email/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/admin/settings/test-email/route.ts",
+    "sha256": "5ab0501239718592d5e1c9116bd6433650d6cba87ec6ac1b75b402adee047645"
+  },
+  {
+    "path": "app/api/settings/test-sms/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/admin/settings/test-sms/route.ts",
+    "sha256": "29d187c590d7ff6558381bbd8463ab2c45831f2dff615517d0801333b780d370"
+  },
+  {
+    "path": "app/api/settings/test-storage/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/admin/settings/test-storage/route.ts",
+    "sha256": "aff44f8753c270ab2a6f37fdfc194aa8927303fd120e0d3f5465a7948e1f19f5"
+  },
+  {
+    "path": "app/api/staff/[id]/invite/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/admin/staff/[id]/invite/route.ts",
+    "sha256": "1caabe6959a09747c639b438d43985b2571c34f18081d12870feb4029d8f7c16"
+  },
+  {
+    "path": "app/api/staff/[id]/notes/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/admin/staff/[id]/notes/route.ts",
+    "sha256": "5aca6bb96b533c39cdaff37944a0219ba9b52b2321df312e15fb2ea99d59eaa5"
+  },
+  {
+    "path": "app/api/staff/[id]/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/admin/staff/[id]/route.ts",
+    "sha256": "8437e1e370135d60ab27c162e24649127c025dadf0758b3c06cbc37a09f41bbe"
+  },
+  {
+    "path": "app/api/staff/export/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/admin/staff/export/route.ts",
+    "sha256": "f63a5301cbe74263856143242c966549d43406fe8699ebb033e88c5446900bef"
+  },
+  {
+    "path": "app/api/staff/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/admin/staff/route.ts",
+    "sha256": "f82c82f683e4709f1cdce7878f5bc26a4fef70cd182a2087f24db96e04148b1e"
+  },
+  {
+    "path": "app/api/upload/presigned/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/upload/presigned/route.ts",
+    "sha256": "4c9a905be23d4b9246c963f81669a3f0557905ad1d1a21aad2e2940b3ac39fd8"
+  },
+  {
+    "path": "app/api/upload/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/upload/route.ts",
+    "sha256": "9901af9edf6fff5fbff232d66760b55838104209cc6abccefba93dbff711a898"
+  },
+  {
+    "path": "app/api/user/change-password/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/user/change-password/route.ts",
+    "sha256": "b9a9a02b1ff15e589babb372440176153299e81733f51db1639fad96e570624b"
+  },
+  {
+    "path": "app/api/webhooks/twilio/route.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/api/webhooks/twilio/route.ts",
+    "sha256": "d1b1346db04a17c737e93a53692284454184cc684541759aec71dd8015a4d68c"
+  },
+  {
+    "path": "app/app-icon/[spec]/route.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:app/app-icon/[spec]/route.ts",
+    "sha256": "c175c3b51ffbe03c5a7b49732b42d3cad0fb8a63dd75258b762055f93c5fd62e"
+  },
+  {
+    "path": "app/dashboard.css",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/dashboard.css",
+    "sha256": "0b5f0d5feeb0504cb61a4fed487b3ba24213fcfe0506fb8ea9bd3049ca2a2e04"
+  },
+  {
+    "path": "app/fonts/OFL-GeistMono.txt",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/fonts/OFL-GeistMono.txt",
+    "sha256": "1781d2806a07d91c4edf4740b88449fab7d0eadad53f7c351b94cd4d4eb8c00f"
+  },
+  {
+    "path": "app/fonts/OFL-Inter.txt",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/fonts/OFL-Inter.txt",
+    "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+  },
+  {
+    "path": "app/fonts/geist-mono-latin.woff2",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/fonts/geist-mono-latin.woff2",
+    "sha256": "5f3d6ad60f29d6cb708414ec6887163d63bf197377ef5417d2483ff31ace6c3b"
+  },
+  {
+    "path": "app/fonts/inter-latin.woff2",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/fonts/inter-latin.woff2",
+    "sha256": "c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4"
+  },
+  {
+    "path": "app/globals.css",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:app/globals.css",
+    "sha256": "0c9379d962fd844eca87a43545ea1dd7ced1158cdce3d9c9da44d8393bf6dd23"
+  },
+  {
+    "path": "app/manifest.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:app/manifest.ts",
+    "sha256": "f4fc70d23469c3ea46308f1cf5ec9481fc1606fd79a2f9774c94901c91a654cf"
+  },
+  {
+    "path": "cache-handler.cjs",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:cache-handler.cjs",
+    "sha256": "86946411215d889567b2ad78a0be7473a7656fc4faf105914f2acb8048480141"
+  },
+  {
+    "path": "components.json",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components.json",
+    "sha256": "69e0b1e4d27fca1f17d46aa44d3c3e8ced350ada2f03e60f75723fe868851262"
+  },
+  {
+    "path": "components/account/change-password-card.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/account/change-password-card.tsx",
+    "sha256": "483087dc6f7efebd61fb41d71f721869cd8f887e3a01c9b961650b637a4d5a05"
+  },
+  {
+    "path": "components/account/revoke-sessions-card.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/account/revoke-sessions-card.tsx",
+    "sha256": "598946f7e10e8ec04fa0e3248c6fa95551435c11214d44d72f69973ea6a489c7"
+  },
+  {
+    "path": "components/account/two-factor-enrollment.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/account/two-factor-enrollment.tsx",
+    "sha256": "63ff180a0da611569c5b7025a4cafc33008b9901f15b43f7fd3467dfac6d1a05"
+  },
+  {
+    "path": "components/account/two-factor-management-card.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/account/two-factor-management-card.tsx",
+    "sha256": "55ba3daf162756a3f5fe8cc415be47195aaea18af4461210793a3bf2998880fa"
+  },
+  {
+    "path": "components/activity-log/activity-action.tsx",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:components/admin/activity-log/activity-action.tsx",
+    "sha256": "ebcfea608705a77cc87cfa4c9a72a6dd4fe113aedccb3e360bdbc0aea7ac6458"
+  },
+  {
+    "path": "components/activity-log/activity-changes-table.tsx",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:components/admin/activity-log/activity-changes-table.tsx",
+    "sha256": "49ba59ff7526eac7fa7f02d007cf5d8458a0e6896b2545037c7388526483f038"
+  },
+  {
+    "path": "components/activity-log/activity-labels.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:components/admin/activity-log/activity-labels.ts",
+    "sha256": "40e4a89dc52c6645eb5f6857650243b06c5ba0759319c329dcd9e3ae49a714b8"
+  },
+  {
+    "path": "components/activity-log/activity-log-data-table.tsx",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:components/admin/activity-log/activity-log-data-table.tsx",
+    "sha256": "823329c6b79795f3f25bb826b9552ace8031516e12b235044953798bc648e5de"
+  },
+  {
+    "path": "components/activity-log/activity-log-detail-sheet.tsx",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:components/admin/activity-log/activity-log-detail-sheet.tsx",
+    "sha256": "d07cf63444fb30faf5aa49fe406f5c703d6dc50d709f7b392bbcc1ceb56836a9"
+  },
+  {
+    "path": "components/activity-log/activity-log-list-view.tsx",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:components/admin/activity-log/activity-log-list-view.tsx",
+    "sha256": "015c3324e78db4c3aaf37a9cd4aef4702be2ffd61463f41e68a61ee0459d07b1"
+  },
+  {
+    "path": "components/activity-log/activity-time.tsx",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:components/admin/activity-log/activity-time.tsx",
+    "sha256": "39fdfa319d5eb595c462ee3dbacf0aeab7a8c9fa48129ceb9e54b40b74745231"
+  },
+  {
+    "path": "components/auth/login-form.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/auth/login-form.tsx",
+    "sha256": "9aaac274823e0b47c6debdee0a398fc0ef22e700b5bcbd96ff45ad77156d35e6"
+  },
+  {
+    "path": "components/barcode/barcode-label-studio.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/barcode/barcode-label-studio.tsx",
+    "sha256": "4cd3dc9764755767593345dea2846e8a5ded38ea676bcb5c31ca625ff3dd7426"
+  },
+  {
+    "path": "components/catalog/brand-form-skeleton.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/brand-form-skeleton.tsx",
+    "sha256": "3ceaab9a7777f5ff6cb48051ddb098dc7fb4dd95168089283c3a09d3fd99ba77"
+  },
+  {
+    "path": "components/catalog/brand-form.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/brand-form.tsx",
+    "sha256": "97da9d2ef8dcc15ed88036b3edb30b64438770cd1dfd36118df70e608eab303b"
+  },
+  {
+    "path": "components/catalog/brands-data-table.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/brands-data-table.tsx",
+    "sha256": "eb2780d040f0684760582817c591b5fc4722b1408eae3a36fe7e83fa31a760d5"
+  },
+  {
+    "path": "components/catalog/categories-data-table.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/categories-data-table.tsx",
+    "sha256": "ef75531a01da434fa810c58bb4f94a853ab46d813b15485b9c2e5f634e5ba733"
+  },
+  {
+    "path": "components/catalog/category-form-skeleton.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/category-form-skeleton.tsx",
+    "sha256": "9f6860f1bba85ee6c0244de83b85c085a267d590c05cc4d29eccd397c407cd16"
+  },
+  {
+    "path": "components/catalog/category-form.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/category-form.tsx",
+    "sha256": "3c2b74ac0d6f41dce132374eecfe4a38f68f56d0e3871b5fb2325d978b8e815f"
+  },
+  {
+    "path": "components/catalog/category-variants-editor.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/category-variants-editor.tsx",
+    "sha256": "8744fde620e1310da44fbe0b0c7fd6781e3b999fc47951d03db55c81809fa510"
+  },
+  {
+    "path": "components/catalog/option-editor.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/variants-manager/option-editor.tsx",
+    "sha256": "ad5341ccbb858bb56cfc349bc18d54b7c1b3cc33e107b5b654a6014d32d92a84"
+  },
+  {
+    "path": "components/catalog/option-helpers.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/variants-manager/helpers.ts",
+    "sha256": "adee5351689ba5c22b16940d2452ca3a4f1524e88afa64041bf3e3e09abfd26d"
+  },
+  {
+    "path": "components/catalog/options/option-templates-manager.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/global-variants-manager.tsx",
+    "sha256": "e7d84150422eefcf3f491468c6491f5d2c34626a41e8e6e5786446665d4dae9b"
+  },
+  {
+    "path": "components/catalog/use-global-variants.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/variants-manager/use-global-variants.ts",
+    "sha256": "27cbf770c53ec230115d9b6643fe65f5cca02542ce0fa7adb182e2f21de8f2fb"
+  },
+  {
+    "path": "components/common/admin-commerce-table-header.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/admin-commerce-table-header.ts",
+    "sha256": "1cf2d9f76ce4a1dcf85251c30862e85433ba693f15b3e3e67905e23b2c0f47b0"
+  },
+  {
+    "path": "components/common/admin-form-skeleton.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/admin-form-skeleton.tsx",
+    "sha256": "68a42badf431d161c4155c8da75130c494a114c76d56adeb13b323cb4880ca27"
+  },
+  {
+    "path": "components/common/admin-form-sticky-header.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/admin-form-sticky-header.tsx",
+    "sha256": "749bf61c0d50f70849c9f5f383121cec30a592003358bd3ee337f21fda4956cd"
+  },
+  {
+    "path": "components/common/admin-list-skeleton.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/admin-list-skeleton.tsx",
+    "sha256": "3d08c54dc53c20b005d99f9d42e545d06cf2e7113b58535ff315e8c1a71ab163"
+  },
+  {
+    "path": "components/common/admin-stats-strip.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/admin-stats-strip.tsx",
+    "sha256": "7a21eca1bfbcb7ad7b8c4dbf4ede05d022328e0d1de4f3742ea984736aea45e8"
+  },
+  {
+    "path": "components/common/appearance-settings-ui.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/appearance-settings-ui.tsx",
+    "sha256": "40d4f8614f584c318d78a0866c968b1764dbb0324dc77877208ebb848dce844e"
+  },
+  {
+    "path": "components/common/color-picker.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/sliders/color-picker.tsx",
+    "sha256": "c0273961620518fcf6190e7570a00ac61db2e16f2cc41a342bd7987924026d7e"
+  },
+  {
+    "path": "components/common/color-swatch-picker.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/color-swatch-picker.tsx",
+    "sha256": "4438766e7e76ae01c1293bed952855b69dde494bf32340a18b821b1e947e7755"
+  },
+  {
+    "path": "components/common/dashboard-header.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/dashboard-header.tsx",
+    "sha256": "bf17db2c69e97bfd5a20889f60c827a64aa65e7ea4f2c9102677e9eba8671058"
+  },
+  {
+    "path": "components/common/dashboard-stat-card.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/dashboard-stat-card.tsx",
+    "sha256": "20072dedce0136ba73d41cf6e414c58176b06e448237ceeaca5558eb4adfa070"
+  },
+  {
+    "path": "components/common/detail-form-skeleton.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/detail-form-skeleton.tsx",
+    "sha256": "d2dccb0db340dc2e3f43248d3e49eaafcbf6695c3ebff1b08963cc165d17fb82"
+  },
+  {
+    "path": "components/common/period-picker-config.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/period-picker-config.ts",
+    "sha256": "46ea00e92149515c08394c9d6dac5ebd02277e24d2bd88133cbf9fb65629c511"
+  },
+  {
+    "path": "components/common/prevent-enter-submit.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/product-form/prevent-enter-submit.ts",
+    "sha256": "366e782c105a2ef9c967e1082706f3c74b417a9e5a017a7249cbb95b08a97645"
+  },
+  {
+    "path": "components/common/search-modal.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/search-modal.tsx",
+    "sha256": "447a19aec49958318c58b75a1d4d8c3e92bb1a7dcf35d82d0ae015c74c238184"
+  },
+  {
+    "path": "components/common/underline-tabs.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/underline-tabs.tsx",
+    "sha256": "c201809561318687cae5a76984251bb0dcbd7fc0ed02e4efe50430aae2421137"
+  },
+  {
+    "path": "components/currency/currency-applier.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/currency/currency-applier.tsx",
+    "sha256": "c2d19575b5b411ed40bda9468a03fbaee456d1e148262b5e434abeb4cc71944c"
+  },
+  {
+    "path": "components/customers/customer-detail.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/customers/customer-detail-shell.tsx",
+    "sha256": "9fe76c1793817a49001cd9f9e2a86c4098ee5a079f72294df3d55cd2cc3fa179"
+  },
+  {
+    "path": "components/customers/customer-form.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/customer-form.tsx",
+    "sha256": "087c928cb106f4a68b5e179bd11a19be60a202ab3723c7ba5ebad767e0f33982"
+  },
+  {
+    "path": "components/customers/customer-import-dialog.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/customers/customer-import-dialog.tsx",
+    "sha256": "07b16768f4b5c67d82cb98afd2e4db7da5a5681f4ad58bc83f85ba77217c4542"
+  },
+  {
+    "path": "components/customers/customer-list-content.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/customers-data-table.tsx",
+    "sha256": "73a6fa0ff84e3fde2b596bf8df1cb155e4509ffb136571c06cd5790cd9c7e83c"
+  },
+  {
+    "path": "components/customers/tabs/notes-tab.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/customers/tabs/notes-tab.tsx",
+    "sha256": "403f2373dfca2823766fd5116a0742fabee29b2e89e4062bfd7e14db293acd74"
+  },
+  {
+    "path": "components/customers/tabs/profile-tab.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/customers/tabs/profile-tab.tsx",
+    "sha256": "76216bef7c01b841e8ae651eb5e7753e8a5bd7d2056375645e143f6a0534ce93"
+  },
+  {
+    "path": "components/customers/tabs/store-credit-tab.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/customers/tabs/store-credit-tab.tsx",
+    "sha256": "b383b16d6db39320623dccd4adb079a6b3ef1e7a4d870781817bf8ea149d5e7f"
+  },
+  {
+    "path": "components/dashboard/dashboard-sections.tsx",
+    "from": "storify@90bb016efee996948383fd2d782cef9c31fb1324:components/admin/dashboard-skeleton.tsx",
+    "sha256": "186af8de0e73a5c7ca222b9ee1f3e67c668b50f05d5509b67387c9ffe65974f0"
+  },
+  {
+    "path": "components/errors/status-page-shell.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/errors/status-page-shell.tsx",
+    "sha256": "c168f4f4196272e3ecb6a8def56a9f64a977f4de26c04b1eeb955208cbea5eaf"
+  },
+  {
+    "path": "components/expenses/expense-form-dialog.tsx",
+    "from": "storify@90bb016efee996948383fd2d782cef9c31fb1324:components/admin/finance/expense-form-dialog.tsx",
+    "sha256": "b68827433a4e70ac824bfb88b50e1c8308cba9e659201522b326f6415d57a403"
+  },
+  {
+    "path": "components/expenses/expense-settle-dialog.tsx",
+    "from": "storify@90bb016efee996948383fd2d782cef9c31fb1324:components/admin/finance/expense-settle-dialog.tsx",
+    "sha256": "e315d81b68053ec28d1ac7955b73b24ad914a46073d502cd8af5969598b77343"
+  },
+  {
+    "path": "components/expenses/expense-types.ts",
+    "from": "storify@90bb016efee996948383fd2d782cef9c31fb1324:components/admin/finance/expense-types.ts",
+    "sha256": "17a84bb4a2764fac83a2082f5a1c158226a4c9c275923f9233c24a7013429ff6"
+  },
+  {
+    "path": "components/expenses/expenses-content.tsx",
+    "from": "storify@90bb016efee996948383fd2d782cef9c31fb1324:components/admin/finance/expenses-content.tsx",
+    "sha256": "50389916e8d63728fc87a259bae30c91c31728e93789ce98ef375381bc1af072"
+  },
+  {
+    "path": "components/inventory/inventory-data-table.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/inventory-data-table.tsx",
+    "sha256": "81dcafb32c88c48731f733e86b69d54ec29b468a695b5ab93db10b61819d86af"
+  },
+  {
+    "path": "components/inventory/inventory-save-bar.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/inventory-save-bar.tsx",
+    "sha256": "de022fbf394412d23fea4a3020650edf76804c13fe1996c5c90a924b31dbb819"
+  },
+  {
+    "path": "components/inventory/transfer-details.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/transfers/transfer-details.tsx",
+    "sha256": "d559601d0897eb062777bfc4649a53d24bedee87a3ac60307bd9b447e0983116"
+  },
+  {
+    "path": "components/inventory/transfer-form.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/transfers/transfer-create-form.tsx",
+    "sha256": "72f514e415af6528d63fa9ede518dfc3936c7b3fb29ea858544e5f4ecac1ecb9"
+  },
+  {
+    "path": "components/inventory/transfer-receive-dialog.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/transfers/transfer-receive-dialog.tsx",
+    "sha256": "f851fb48b7e202616b9cbbce0ac8eff0eeea90375be3627b714fb0522a45c468"
+  },
+  {
+    "path": "components/inventory/transfers-data-table.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/transfers/transfers-list.tsx",
+    "sha256": "658f9995e3e52168800ece28581bd99eea61c0b4064e7796b57748556ccb7407"
+  },
+  {
+    "path": "components/language/link.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/language/link.tsx",
+    "sha256": "6475a30a751eb801aaa81887ed258ba3dbb7eed941365f7af60e6cb4469662d7"
+  },
+  {
+    "path": "components/language/locale-cookie-sync.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/language/locale-cookie-sync.tsx",
+    "sha256": "cd4ad94b09c6d832cca1dab35d794dcb7577631f60218c788f45971c1c141091"
+  },
+  {
+    "path": "components/layout/dashboard-header.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/admin-header.tsx",
+    "sha256": "70ed4eb51c89c46315fa34591ddeb5dd146eb0f5b2819bf939aa0aed94b5486c"
+  },
+  {
+    "path": "components/layout/dashboard-sidebar.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/layout/dashboard-sidebar.tsx",
+    "sha256": "ce50d76f74dd72e97fda068126430664fa749e4c25643cae5000d38fd4b23982"
+  },
+  {
+    "path": "components/layout/navigation-progress.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/layout/navigation-progress.tsx",
+    "sha256": "3ebd6464aa0c4ee07cb700bff7045ffe73d494c40071d8521a2765a94e550455"
+  },
+  {
+    "path": "components/layout/preferences-drawer.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/layout/preferences-drawer.tsx",
+    "sha256": "1f379a0a128b1db10dcde215bb19f59f144704db5b53c8a980bf8851af84b95e"
+  },
+  {
+    "path": "components/layout/sidebar-count-badge.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/layout/sidebar-count-badge.tsx",
+    "sha256": "c604b67e8fda1bf56271baaeb7fcc0889477344cdb1887a115d488c0f3b50d94"
+  },
+  {
+    "path": "components/layout/sidebar-state-sync.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/layout/sidebar-state-sync.tsx",
+    "sha256": "e2d930812c0aedb09895bc1e4ed77d588758ff7f61890b406e746bba1faf58eb"
+  },
+  {
+    "path": "components/pos/barcode-camera-dialog.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/barcode-camera-dialog.tsx",
+    "sha256": "07e5567aec98736feea28e7ef72c12c29a05cdd7f950935f7f3b205c605594ba"
+  },
+  {
+    "path": "components/pos/discount-dialog.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/discount-dialog.tsx",
+    "sha256": "768b4218b2609e8d51b540a132581ea9395e4b85dbcd1d86ff43ea9b16a8f260"
+  },
+  {
+    "path": "components/pos/held-orders-dialog.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/held-orders-dialog.tsx",
+    "sha256": "a2e7e67005c6a4d88abfd84fca2bd535004716d78d1227b469338392a0609baa"
+  },
+  {
+    "path": "components/pos/hold-order-dialog.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/hold-order-dialog.tsx",
+    "sha256": "4812c5adbedd7ff9dfc395f2fb343964f4477e00e743f8dec211c342211d8f67"
+  },
+  {
+    "path": "components/pos/line-discount-dialog.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/line-discount-dialog.tsx",
+    "sha256": "7defc54d6a456f3811f64d01bdf8eb865b5bc33c8a21bd4f6e870e047e0e2449"
+  },
+  {
+    "path": "components/pos/line-note-dialog.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/line-note-dialog.tsx",
+    "sha256": "249884f42cbad41c89f4bf2a1114f7001ca985771be9da29791f9d6e71242f00"
+  },
+  {
+    "path": "components/pos/pos-calculator-dialog.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-calculator-dialog.tsx",
+    "sha256": "3f178034f8751d3f64c84ea7f1a2dbbc3a3e20e4893e8df7819663dc06b3bfd4"
+  },
+  {
+    "path": "components/pos/pos-category-strip.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-category-strip.tsx",
+    "sha256": "ed8bda7437b8acb3fcdeea4004e4d712fff2c284c57dfd732a72d19c54d7edaa"
+  },
+  {
+    "path": "components/pos/pos-offline-banner.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-offline-banner.tsx",
+    "sha256": "1580d529a805d16857ea70a6be62c64a4b305caf8d2bc0789c9443ced4a0212e"
+  },
+  {
+    "path": "components/pos/pos-offline-locked.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-offline-locked.tsx",
+    "sha256": "ee67b649cc7265d1e7659292fecab912e8d521252e61fe1bef49550acdd22f5e"
+  },
+  {
+    "path": "components/pos/pos-offline-review-dialog.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-offline-review-dialog.tsx",
+    "sha256": "5029adaa9ca98386d841766a16be0c82ae68ec1459f385d7b901cf9a6273e2f5"
+  },
+  {
+    "path": "components/pos/pos-operator-dialog.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/pos/pos-operator-dialog.tsx",
+    "sha256": "28768d1a297709c569357908bbeed4f5044800cc796c8fb4c65d137704d002e7"
+  },
+  {
+    "path": "components/pos/pos-page-shell.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-page-shell.tsx",
+    "sha256": "19863518f1f09246020ec9a2a4c427bc9351c0b5b4c4892bebce71452d5c19ff"
+  },
+  {
+    "path": "components/pos/pos-receipt-sender.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-receipt-sender.tsx",
+    "sha256": "f2dcd66823807c53d4f1dd31b2850832d20c9febcb2144852320be579ac754aa"
+  },
+  {
+    "path": "components/pos/pos-register-dialog.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-register-dialog.tsx",
+    "sha256": "ef63fda909f90efd717a3b75cffce1ab43330cd07141789126058d7413e208d9"
+  },
+  {
+    "path": "components/pos/pos-register-picker.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-location-picker.tsx",
+    "sha256": "667cbebe27cf2d1a198889761c0206bd57d52ef0ae2f57a21851b78436501ed6"
+  },
+  {
+    "path": "components/pos/pos-reports.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-reports.tsx",
+    "sha256": "28f17b210a3c622cb293dd00bed706141eb24d55658911390cd7f8d5deed1007"
+  },
+  {
+    "path": "components/pos/pos-return-dialog.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-return-dialog.tsx",
+    "sha256": "fb095a51c109bd61bc46461e27dc819ab206fa6ca6c230e2185df329466cdacd"
+  },
+  {
+    "path": "components/pos/pos-sales-dialog.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-sales-dialog.tsx",
+    "sha256": "fa79e93934d3309b8ae9af349de32e18134305d40a352c4e520326e0d697880c"
+  },
+  {
+    "path": "components/pos/pos-search-bar.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-search-bar.tsx",
+    "sha256": "15c06345387169b49232f75f43dec356e3b65106ba051534adfc030c1f3f4d63"
+  },
+  {
+    "path": "components/pos/pos-skeleton.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-skeleton.tsx",
+    "sha256": "b8fc76a7a0c4f93f5a95abb91602cc279d779a5eaedf6602435c3583cb14c50d"
+  },
+  {
+    "path": "components/pos/pos-terminal.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-terminal.tsx",
+    "sha256": "78536982bb9fb6b8d2bc151c928fda11e1745867fd53fb72d45667ab62cb0330"
+  },
+  {
+    "path": "components/pos/pos-workspace.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-workspace.tsx",
+    "sha256": "8f7216023d1538369db25619d394f26706d9f62f5417c0afc2dd678640eed7f6"
+  },
+  {
+    "path": "components/pos/sale-complete-modal.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/sale-complete-modal.tsx",
+    "sha256": "85cd66e16a7d8e61577ec9b383dfbc923c1a308073ca2d19366957e03c91a4a6"
+  },
+  {
+    "path": "components/pos/take-payment-dialog.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/take-payment-dialog.tsx",
+    "sha256": "c5686653d40d54444b21ad8b81046a62f92430ce96bbc08c8ac02c72db986b47"
+  },
+  {
+    "path": "components/pos/tax-exempt-dialog.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/tax-exempt-dialog.tsx",
+    "sha256": "547377a1028707997671a6fdea7358eb94cd70f428549532842ac3bdc644ef78"
+  },
+  {
+    "path": "components/products/external-video-player.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/products/external-video-player.tsx",
+    "sha256": "20ad40ccc6617aa60946fe47e8f04f99067a4ea237e2e08b23b4f6d481bf1b9e"
+  },
+  {
+    "path": "components/products/product-form.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/product-form.tsx",
+    "sha256": "5e020eae46f672ccff9e8343fba8fd4587f04a5217e77d4ac85d0b33537cbc44"
+  },
+  {
+    "path": "components/products/product-form/category-picker.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/product-form/category-picker.tsx",
+    "sha256": "9cfcce1cac6d017621cba988857f08641fc658918a541e8a7fa7ee452736c41f"
+  },
+  {
+    "path": "components/products/product-form/details-card.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/product-form/details-card.tsx",
+    "sha256": "35e282b6fd772e0811aae31adc98e8611fba3bd9bad2464b55752a05a1714451"
+  },
+  {
+    "path": "components/products/product-form/inventory-card.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/product-form/inventory-card.tsx",
+    "sha256": "06e8ea016a430e77952617d88ef0400c51b8f30a194aca310a4e754261d75feb"
+  },
+  {
+    "path": "components/products/product-form/organization-card.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/product-form/organization-card.tsx",
+    "sha256": "21445ec04c4465a875d46f81a401c47276738faf68ebbe10bac4ec25d2dd5016"
+  },
+  {
+    "path": "components/products/product-form/pricing-card.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/product-form/pricing-card.tsx",
+    "sha256": "fc609b458255158d66e301984f39ae34880303d5c0cb145482178a13bddaf605"
+  },
+  {
+    "path": "components/products/product-form/product-form-skeleton.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/product-form/product-form-skeleton.tsx",
+    "sha256": "46e43eff20f47c59fd9328594f5e35db77c577d95b7087eb70b2eb9df3338e4d"
+  },
+  {
+    "path": "components/products/product-form/schema.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/product-form/schema.ts",
+    "sha256": "b974cf92f7c19198aa51e2b8e549e3cf680da9228d261062956b0a6ba18077b1"
+  },
+  {
+    "path": "components/products/product-import-dialog.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/product-import-dialog.tsx",
+    "sha256": "f56c364d64f88efa25ea2ff641f0fcbd9b0d2f07ead679d8c9d047f807ac0e27"
+  },
+  {
+    "path": "components/products/products-data-table.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/products-data-table.tsx",
+    "sha256": "e44153c2168cddf31c487e32cc39a0480887fc7d6331f2d4a209033c06325d66"
+  },
+  {
+    "path": "components/products/variants-manager/helpers.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/variants-manager/helpers.ts",
+    "sha256": "adee5351689ba5c22b16940d2452ca3a4f1524e88afa64041bf3e3e09abfd26d"
+  },
+  {
+    "path": "components/products/variants-manager/index.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/variants-manager.tsx",
+    "sha256": "5fba4ff8dffb406ed533251eeead5011b0e55a1caba6a200187150b8eee79314"
+  },
+  {
+    "path": "components/products/variants-manager/option-editor.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/variants-manager/option-editor.tsx",
+    "sha256": "ad5341ccbb858bb56cfc349bc18d54b7c1b3cc33e107b5b654a6014d32d92a84"
+  },
+  {
+    "path": "components/products/variants-manager/variant-edit-modal.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/variants-manager/variant-edit-modal.tsx",
+    "sha256": "a35782e2056abb04d1d7d425a4798dfb0b825d4a19b6a88974f932a4f6c39057"
+  },
+  {
+    "path": "components/products/variants-manager/variant-rows.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/variants-manager/variant-rows.tsx",
+    "sha256": "9a41141b609b702d431877fd926c2afb2e27a2008035fda13001f23c1e43b1ce"
+  },
+  {
+    "path": "components/pwa/pwa-lifecycle.tsx",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pwa/pwa-lifecycle.tsx",
+    "sha256": "21952cd4d1faa45d772a0424df75a7d8281d8bc43e1845140377f1f307c75c45"
+  },
+  {
+    "path": "components/reports/report-period-picker.tsx",
+    "from": "storify@90bb016efee996948383fd2d782cef9c31fb1324:components/admin/dashboard-period-picker.tsx",
+    "sha256": "dfa597051c8fceef0fde71a1779297941ab07108d21ed42a6373b90d585b2918"
+  },
+  {
+    "path": "components/settings-applier.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/settings-applier.tsx",
+    "sha256": "7b52fe5a9084445e28fd70d6a3659b270a5e2c9b26d70174980cb43b04f2edc3"
+  },
+  {
+    "path": "components/settings/branding-save.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/branding-save.ts",
+    "sha256": "ec21f67e754febceff26305b7345fe564d45c2162e43018af6f780c7ecb6e743"
+  },
+  {
+    "path": "components/settings/delivery-logs/delivery-log-table.tsx",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:components/admin/settings/delivery-logs.tsx",
+    "sha256": "e76c48811c336701e0a0f46bab562a8dcf016cab62b16786e74d7a5671418fde"
+  },
+  {
+    "path": "components/settings/dirty-sections.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/dirty-sections.ts",
+    "sha256": "9906f0fad5be17329c769d96ca0581239bd9e84be7ee45898cde635bae0e91d1"
+  },
+  {
+    "path": "components/settings/fields/env-source-hint.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/fields/env-source-hint.tsx",
+    "sha256": "1b52e022deb380e3c67b70c785e0f44d0d6fd40a45d9b3694cba37a102db94f4"
+  },
+  {
+    "path": "components/settings/fields/feature-row.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/fields/feature-row.tsx",
+    "sha256": "41c9bfe90cd902aff1693c97020995c465c3da1531273f23ce88f33aac45ed1b"
+  },
+  {
+    "path": "components/settings/fields/image-upload-field.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/fields/image-upload-field.tsx",
+    "sha256": "6ce713115647d14346ac0c1be29cf257a4e212113321f5a69c253bd9338dc738"
+  },
+  {
+    "path": "components/settings/fields/secret-input.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/fields/secret-input.tsx",
+    "sha256": "bd1adcd95570356f5efbd4ee4e65721b78b69155452135d484db28febda8aed0"
+  },
+  {
+    "path": "components/settings/fields/segmented.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/fields/segmented.tsx",
+    "sha256": "c7e32a09990f982919e35bd95b87a0e10ebc2cfdadd8d0c712bddd373f1a3905"
+  },
+  {
+    "path": "components/settings/fields/setting-row.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/fields/setting-row.tsx",
+    "sha256": "05ba86942d8d70f832976225caf04a7972a4fb15f61074497a89e4d2cf7922a7"
+  },
+  {
+    "path": "components/settings/fields/use-credential-meta.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/fields/use-credential-meta.ts",
+    "sha256": "d3afae21e73cc0668aa5a7b3037d9aa2c5c9e215c3b1e3e897b1c83bc4ebfedb"
+  },
+  {
+    "path": "components/settings/general/brand-asset-card.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/general/brand-asset-card.tsx",
+    "sha256": "1ffb7834373f19265ad8049c5acda076bd27cfdbb540402ef8fb5ead93f53780"
+  },
+  {
+    "path": "components/settings/general/brand-asset-fields.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/general/brand-asset-fields.tsx",
+    "sha256": "07b04be4de9bf90af925eccd23e8edef3eeba4d4577cf61f044ca69bde03160d"
+  },
+  {
+    "path": "components/settings/general/constants.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/general/constants.ts",
+    "sha256": "7df233dfd175d5de316df8a36c1fdd9fb24877e31baa879763fee26988d9b17e"
+  },
+  {
+    "path": "components/settings/section-loader.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/section-loader.tsx",
+    "sha256": "ab0e1cbae6749fb6dc57a6b699539c950ddfeeb29f607abae1e5339b403198a5"
+  },
+  {
+    "path": "components/settings/sections/appearance/branding-panel.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/online-store/branding-panel.tsx",
+    "sha256": "28936f18d82971137a64d8633eb3e96eed4e5cbbe7e525704a80f4acd7d18a3e"
+  },
+  {
+    "path": "components/settings/sections/appearance/option-card-group.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/online-store/option-card-group.tsx",
+    "sha256": "d3e4f1d42928018dd10cd9746c498964459251cc5d53accfa89e2a081c8a20e0"
+  },
+  {
+    "path": "components/settings/sections/branches/branch-form-dialog.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/pos/location-form-dialog.tsx",
+    "sha256": "b8150692524f892b65472a093461c40b261d8c5f90053c1bedbb63d299fc258c"
+  },
+  {
+    "path": "components/settings/sections/branches/branches-content.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/pos/locations-content.tsx",
+    "sha256": "061cd514a653d3f6eb293daf255612285c364712632fd9fce422d0965ab2f811"
+  },
+  {
+    "path": "components/settings/sections/email-settings-tab.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/sections/email-settings-tab.tsx",
+    "sha256": "dcedc725668789eee0a40285a6b6b34785400e2d18cd31f09f1a9e95dbe96c2f"
+  },
+  {
+    "path": "components/settings/sections/email/email-setup-guide.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/sections/email/email-setup-guide.tsx",
+    "sha256": "de34dbabb4ebc1d379bc8923cefc2d64f6f84cf175fb00902af3219366d3172d"
+  },
+  {
+    "path": "components/settings/sections/email/mail-server-card.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/sections/email/mail-server-card.tsx",
+    "sha256": "2aad4ff4ebaddd225912c13215c267a49dc87c607769add4773b090d460002ff"
+  },
+  {
+    "path": "components/settings/sections/email/sender-card.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/sections/email/sender-card.tsx",
+    "sha256": "e1c758c3860a8b5c9c1ce5c608e55fad065da29125f7cbdec114566afed9e083"
+  },
+  {
+    "path": "components/settings/sections/email/smtp-hints.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/sections/email/smtp-hints.ts",
+    "sha256": "b0dc36100ec94b84db4f1b04f4a97d4341b5c20156f0ba83e8a59ba80fb4d68f"
+  },
+  {
+    "path": "components/settings/sections/email/stuck-emails-banner.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/sections/email/stuck-emails-banner.tsx",
+    "sha256": "ad12e2fe30cab317b7c561ea2184380bced7f740e98cbfd03a9c897d105ad708"
+  },
+  {
+    "path": "components/settings/sections/email/test-email-popover.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/sections/email/test-email-popover.tsx",
+    "sha256": "57f3bb00f3b6d727fe5ed91ed03a07b2760c4ded414a1d9e077ad1d3fd0a76bc"
+  },
+  {
+    "path": "components/settings/sections/email/use-email-queue.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/sections/email/use-email-queue.ts",
+    "sha256": "a98ee5b8aa0df80655ca1afb9d5e2cbb082ab002148290fbfec484f25c691162"
+  },
+  {
+    "path": "components/settings/sections/general-settings-tab.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/sections/general-settings-tab.tsx",
+    "sha256": "7a926177c0176400e865f5a6e26fcfe671172320bbe09846f208395bdee29994"
+  },
+  {
+    "path": "components/settings/sections/maintenance-settings-tab.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/sections/maintenance-settings-tab.tsx",
+    "sha256": "e45a9d425f4197c28053c9dee3a077671125c5882bb58ed94b0e3f7f36565a0e"
+  },
+  {
+    "path": "components/settings/sections/pos-settings-tab.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/sections/pos-settings-tab.tsx",
+    "sha256": "86603ebfee5c478d826d0edd9c7edd3711557930b02b5e42ec7bc95113b04baf"
+  },
+  {
+    "path": "components/settings/sections/security-settings-tab.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/sections/security-settings-tab.tsx",
+    "sha256": "984a45e617b251b4e9391b433698523e12b4bfbab275729a53b9122088a50104"
+  },
+  {
+    "path": "components/settings/sections/settings-tab-header.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/sections/settings-tab-header.tsx",
+    "sha256": "dcb117c485b9b519732478b055d3309d4697bf2346690e12738739ae21b9f211"
+  },
+  {
+    "path": "components/settings/sections/sms-settings-tab.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/sections/sms-settings-tab.tsx",
+    "sha256": "45231c6dd9f1f6685ff66ed22d809cde44507e53867202547546f4a7aed9a133"
+  },
+  {
+    "path": "components/settings/sections/sticky-save-footer.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/sections/sticky-save-footer.tsx",
+    "sha256": "c0ce06be105a9096ae38f7999a336cf051760dc20f5b1de4d4abed92cbe600e1"
+  },
+  {
+    "path": "components/settings/sections/storage/cloudflare-r2-config-panel.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/cloudflare-r2-config-panel.tsx",
+    "sha256": "6e0245d59d051d8d752ef61b23a57462edc7a9ab29b314b9aa98546c6d34447c"
+  },
+  {
+    "path": "components/settings/sections/storage/media-library-section.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/media-library-section.tsx",
+    "sha256": "fb69ea802ed747791b92b95688aefcfcaaef3bb012f94657b155ec33104764dc"
+  },
+  {
+    "path": "components/settings/sections/storage/s3-compatible-config-panel.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/s3-compatible-config-panel.tsx",
+    "sha256": "78055fcc62d32b660eb85c56ca283dbbc95306b785a0e21bb357eef90e8acfaf"
+  },
+  {
+    "path": "components/settings/sections/storage/storage-provider-toggle.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/storage-provider-toggle.tsx",
+    "sha256": "74c42ac5c1a5c3c3ce979869f5835bbc21481dd4cff1feb589fba1edc7a566cc"
+  },
+  {
+    "path": "components/settings/sections/storage/storage-settings-section.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/storage-settings-section.tsx",
+    "sha256": "70da9457b89b269fec2405ba6209c5c160e3adea8d447073688f2d070c587766"
+  },
+  {
+    "path": "components/settings/sections/storage/storage-setup-guide.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/storage-setup-guide.tsx",
+    "sha256": "6a8153ffc19288b19e1078c41d41775f077b9d6236b0dcdb9bf6a1b8a79f26b0"
+  },
+  {
+    "path": "components/settings/settings-context.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/admin-settings-context.tsx",
+    "sha256": "f1ca578d1383635514e31c259698a341c7d7421dad7bbe5c4365633c1daf9d86"
+  },
+  {
+    "path": "components/settings/settings-leave-check.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/settings-leave-check.ts",
+    "sha256": "6c14416fc10ab4ef8a3845469a97957e3c1ace389e79171a34127610f56c32fd"
+  },
+  {
+    "path": "components/settings/settings-nav-status.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/settings-nav-status.ts",
+    "sha256": "7940cbf4a51031c9a9a83a91e559238f02b909f5d79b3d49fc8b735e315894b8"
+  },
+  {
+    "path": "components/settings/settings-sections.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/settings-sections.tsx",
+    "sha256": "6bc486333443a2e0c2594265cd9560ef41948fd6da474406cb3c8aadf59fae59"
+  },
+  {
+    "path": "components/settings/settings-shell.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/settings-shell.tsx",
+    "sha256": "5f25b4f14ed3981f270b757b88d8a137b842cc97a39864efb241747797919bd3"
+  },
+  {
+    "path": "components/settings/settings-sidebar-nav.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/settings-sidebar-nav.tsx",
+    "sha256": "fea8ac85bc1d6285cd9cc1335c83cded63ece2c1258797903022530ccd77f704"
+  },
+  {
+    "path": "components/settings/setup-guide.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/setup-guide.tsx",
+    "sha256": "802ae8bd334e0d980266996ed7a6b785d3b1c7647c67287b57e6281d3b06df35"
+  },
+  {
+    "path": "components/settings/types.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/types.ts",
+    "sha256": "d746a515f808f7aeb790eeff00e4273c8d502114fd0ffd06c7a2bc9f0eaa0573"
+  },
+  {
+    "path": "components/settings/use-settings.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/use-admin-settings.tsx",
+    "sha256": "41cf5b61eb42566f7b880abf85e20511013fb6b1f3b0312cbf527aa23bdd68a0"
+  },
+  {
+    "path": "components/settings/use-unsaved-navigation.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/use-unsaved-navigation.ts",
+    "sha256": "407c4ea29325d8eb51103278d6b30330f1e73b86f8b82139b422ce49f987d908"
+  },
+  {
+    "path": "components/settings/utils.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/settings/utils.ts",
+    "sha256": "4e81fc0721ee8039193f3572533907f6c7cd6cb4d8e72956a760313b7434fa12"
+  },
+  {
+    "path": "components/staff/role-matrix.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/staff/tabs/permissions-tab.tsx",
+    "sha256": "c4834b173ba4c499707f4df21e39ea365715aaf6ecc6b86b75bd9c198af0ac39"
+  },
+  {
+    "path": "components/staff/scope-picker.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/staff/tabs/scope-tab.tsx",
+    "sha256": "f3754985ad5a185c5fd9ed0159375bc3ca75f4a0c552785a84223dc9465c4db9"
+  },
+  {
+    "path": "components/staff/staff-create-form.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/staff-form.tsx",
+    "sha256": "d6bbb7793ec1c09ec843d80deb944d981dd5207f57ee8e851f23f6fec4f237d5"
+  },
+  {
+    "path": "components/staff/staff-detail.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/staff/staff-detail-shell.tsx",
+    "sha256": "b4d166b71bf7899f4e09c2778e29d0e4821667ba73fcfaf70bfa6b07ac09ae74"
+  },
+  {
+    "path": "components/staff/staff-list-content.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/admin/staff-data-table.tsx",
+    "sha256": "e92b3d50e35976b13085afebf4c8e325159bc2c7b1c237d31547420e902ef92b"
+  },
+  {
+    "path": "components/ui/accordion.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/accordion.tsx",
+    "sha256": "7251e973cc6896411e3348c1e9cd10bb359934b0e766055c9a3439b07b775edc"
+  },
+  {
+    "path": "components/ui/alert-dialog.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/alert-dialog.tsx",
+    "sha256": "5c5061ca282dee7f68e83055607a51f21d306af5189a3b3413552c82f990a5c3"
+  },
+  {
+    "path": "components/ui/alert.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/alert.tsx",
+    "sha256": "63a3f3dd62ac09b340e3ee59d43c67a85cf87857fc957f5394c06822b152b62d"
+  },
+  {
+    "path": "components/ui/app-image.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/app-image.tsx",
+    "sha256": "af9f75b882b34b0c829beb4ea35450f97c94255fd6f2d9fe7c42e1f15407f45e"
+  },
+  {
+    "path": "components/ui/avatar.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/avatar.tsx",
+    "sha256": "e8672934f1c315f36cdae39380454ba8c2da62aca420dfb827d96693091419c4"
+  },
+  {
+    "path": "components/ui/badge.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/badge.tsx",
+    "sha256": "5f71b65a58a7663874c540048485fa70ff76b6705c2c074001a9297450db3b22"
+  },
+  {
+    "path": "components/ui/brand-glyphs.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/brand-glyphs.tsx",
+    "sha256": "1411adf21a3d951dcf522ecb5c7ece12308777140867e5fbb038f8f85f92bd4b"
+  },
+  {
+    "path": "components/ui/breadcrumb.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/breadcrumb.tsx",
+    "sha256": "7364389a01e9e7542efd3835b8ca56491a06b20b31a2319b451870ae4db6033a"
+  },
+  {
+    "path": "components/ui/button.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/button.tsx",
+    "sha256": "a7f86debb6fc9697484aedbcf3968926361a4cd4c86624d8956b72eb615bb048"
+  },
+  {
+    "path": "components/ui/calendar.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/calendar.tsx",
+    "sha256": "dc678bdf6d0163fe8edfb2549f9400fcca81e7543fc862584c843168c0202f92"
+  },
+  {
+    "path": "components/ui/card.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/card.tsx",
+    "sha256": "2040cdff27cd1ed771e0ebbd15abcd73d31f2f1e4be6664bd6816fffd2a87476"
+  },
+  {
+    "path": "components/ui/checkbox.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/checkbox.tsx",
+    "sha256": "d9054a911a8f31609565b51ade578abd9b7062de1ee07ebbb79ff39c029cc277"
+  },
+  {
+    "path": "components/ui/confirm-dialog.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/confirm-dialog.tsx",
+    "sha256": "d3c2eff2ec006f6e8848a68619d30a38577bd8fd670c37323d39ccc90d82d6e0"
+  },
+  {
+    "path": "components/ui/confirmation-dialog.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/confirmation-dialog.tsx",
+    "sha256": "1b846e23210ae07cf5b4dd9ae01de1c65ad617ace82c2c14f62a5e8659c37680"
+  },
+  {
+    "path": "components/ui/currency-input.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/currency-input.tsx",
+    "sha256": "407af232aad2a01e65df5b07d10839ddf13bafa7e358d2cd1ca9dbacc8c49d2f"
+  },
+  {
+    "path": "components/ui/data-table/cell-renderers.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/data-table/cell-renderers.tsx",
+    "sha256": "b0fd066607229ac87cde54049d5d8a6215c76d14267abfc18f3670da0ef6f2aa"
+  },
+  {
+    "path": "components/ui/data-table/data-table-header.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/data-table/data-table-header.tsx",
+    "sha256": "3495b70b83f43d3013bf47992ee04b21348be6d4f049c24175efbae926ce37f2"
+  },
+  {
+    "path": "components/ui/data-table/data-table-pagination.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/data-table/data-table-pagination.tsx",
+    "sha256": "33352b44dfd91e96c0a413a2efaa9cd2083ae15975e1d5667a6a9b9d9d75d2e1"
+  },
+  {
+    "path": "components/ui/data-table/data-table-row-actions.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/data-table/data-table-row-actions.tsx",
+    "sha256": "710f822a0b84ef386fa6e1109192d4bcc9bb538f4066296c72bb26189fced7cd"
+  },
+  {
+    "path": "components/ui/data-table/data-table-toolbar.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/data-table/data-table-toolbar.tsx",
+    "sha256": "0ce0c4c9d0460f3c01a478f4ac31089f901811833a232d09b9a488de8e5a13bc"
+  },
+  {
+    "path": "components/ui/data-table/data-table.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/data-table/data-table.tsx",
+    "sha256": "130fbb59534dba171459fe54065c5c5c50b8328dfec0e7e3be309f06d21ea2ee"
+  },
+  {
+    "path": "components/ui/data-table/index.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/data-table/index.ts",
+    "sha256": "a1a7aa3b4b4559c5f4e02c6d4b05bd100abdaa46c109ff8252033396dc5a58a6"
+  },
+  {
+    "path": "components/ui/data-table/types.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/data-table/types.ts",
+    "sha256": "b23280c9eb4af3d28c57a95fefc12ed0f3f2e77ff132d8f9fcabc6992fa0019a"
+  },
+  {
+    "path": "components/ui/date-field.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/date-field.tsx",
+    "sha256": "7fe2101284c4878cc730629ca58bf58e860040fbd4ea3f7e580b58fbd5339579"
+  },
+  {
+    "path": "components/ui/date-range-picker.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/date-range-picker.tsx",
+    "sha256": "94ca570096cefa0411ab26bdae999abf7ba0d9c50da463a051259ca87ff87d24"
+  },
+  {
+    "path": "components/ui/dialog.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/dialog.tsx",
+    "sha256": "8368dd2f92077996c1495ab035c09b4772d75c9ca49dbfa015e43a5a6ab2cb81"
+  },
+  {
+    "path": "components/ui/dropdown-menu.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/dropdown-menu.tsx",
+    "sha256": "51992231bb3ae3a15f50afeb868ef6e0c6683908c65ed9328c34a27c5734d0ed"
+  },
+  {
+    "path": "components/ui/file-upload-field.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/file-upload-field.tsx",
+    "sha256": "17b1c5cf342f74a0f631c2b9e2e56929ee617283a69b4fd11816ca7bf8daa5af"
+  },
+  {
+    "path": "components/ui/flag-icon.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/flag-icon.tsx",
+    "sha256": "9d124a54c5c8942152d6d4af3ff0aa48ed60c43e3c8aa818d933950359b10f85"
+  },
+  {
+    "path": "components/ui/form.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/form.tsx",
+    "sha256": "2eee93bc99823745d1016fd6f50dacb8e57cd06a8c6f3d7c0fce170a574ba515"
+  },
+  {
+    "path": "components/ui/input.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/input.tsx",
+    "sha256": "baf867917b4d38de57974f6e69a943cb6b20801b9e165599ac6d27f815173c3e"
+  },
+  {
+    "path": "components/ui/label.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/label.tsx",
+    "sha256": "9ec42c8a57e82311118b794318409ee02b2cebfa49ba6cce8457cff6448cd471"
+  },
+  {
+    "path": "components/ui/media-library-picker.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/media-library-picker.tsx",
+    "sha256": "e6b0043b886668b0e320c14245d3c7e9925c1c801c068fd077fb05a97a06b861"
+  },
+  {
+    "path": "components/ui/media-uploader.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/media-uploader.tsx",
+    "sha256": "e1c597af3bc9b23af47dce6496940dbd5b77cdd185fffbc4d03a8919d39fe29a"
+  },
+  {
+    "path": "components/ui/native-select.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/native-select.tsx",
+    "sha256": "887f53d4a75ac59bd1f80e74dc83c493aec2c298a357fb1f6af0e231093a31ee"
+  },
+  {
+    "path": "components/ui/number-input.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/number-input.tsx",
+    "sha256": "18d863364e6fed287dc81bb9198acf5dab38632e9a70da7bbd71eec7a07a71d7"
+  },
+  {
+    "path": "components/ui/popover.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/popover.tsx",
+    "sha256": "20ce7b4ae706e753f4d8294da8be122825ce12afdf193cd195804da0a0248ad5"
+  },
+  {
+    "path": "components/ui/radio-group.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/radio-group.tsx",
+    "sha256": "12d6bb373ccf94708eeb132f46e59d6f6f13e75cfa6bf44479f902c19be08824"
+  },
+  {
+    "path": "components/ui/scroll-area.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/scroll-area.tsx",
+    "sha256": "4a7eb6b47451f0e1a6dd32027897631c051427cf2d5afb38fd71ef1c056beba6"
+  },
+  {
+    "path": "components/ui/searchable-select.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/searchable-select.tsx",
+    "sha256": "08acb12fe95bf869a7e65c7f78ec86c053b4e6bf030b63a87446259ba0a46273"
+  },
+  {
+    "path": "components/ui/select.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/select.tsx",
+    "sha256": "cac772f5d13dd5628492746459fc5860218bff0741c4cc2de1243e3c539c3ec8"
+  },
+  {
+    "path": "components/ui/separator.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/separator.tsx",
+    "sha256": "e9dddbd8dbbc0eccd683306481b0f0bbc8e2b60ea97817416ebb9fe7fbbbdca8"
+  },
+  {
+    "path": "components/ui/sheet.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/sheet.tsx",
+    "sha256": "921c55fa789683ae9dc5527c7099d55d0d1a92220a4d5e7422025529a8a52e2d"
+  },
+  {
+    "path": "components/ui/sidebar.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/sidebar.tsx",
+    "sha256": "c6871813b78a2dae3d49f0bfc97e3cae3298f79c4495b9ea1cb13f862637c486"
+  },
+  {
+    "path": "components/ui/skeleton.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/skeleton.tsx",
+    "sha256": "9ed9488014a6f4bf86374bb746221c77d2409ee1ee970f8e74fc69eb608416e4"
+  },
+  {
+    "path": "components/ui/slider.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/slider.tsx",
+    "sha256": "9c2d97161d3e0747d502e5a3a1810e871fa96051ede9af1b625dcadadfe3f8f5"
+  },
+  {
+    "path": "components/ui/switch.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/switch.tsx",
+    "sha256": "78c9fb3aff81471fcbf2655d003f0f879c3f039ae3dc106c5891a74a4a6a9ae7"
+  },
+  {
+    "path": "components/ui/table.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/table.tsx",
+    "sha256": "e9481e3b8c6745699c5186902085f78b75b0dde9887175629509e92d514d36d9"
+  },
+  {
+    "path": "components/ui/tabs.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/tabs.tsx",
+    "sha256": "e8469e599381cf021ce751c27cca3d8cb06440a45665ca9c2ef2efb0acef1fd9"
+  },
+  {
+    "path": "components/ui/textarea.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/textarea.tsx",
+    "sha256": "68c39a76772f6b572ece656a041b51268d57d09301831e2c66da267fb6d5d330"
+  },
+  {
+    "path": "components/ui/toast-host.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/toast-host.tsx",
+    "sha256": "02807788e652a5d890b8536d52158e1a52f1804facef0100637e7eda0df1114b"
+  },
+  {
+    "path": "components/ui/toast-notification.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/toast-notification.tsx",
+    "sha256": "12ad369360c0260ba9c610ef43bfcf9e0dac76d2d5f3c0180e2cc538c47ac0c9"
+  },
+  {
+    "path": "components/ui/tooltip.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/tooltip.tsx",
+    "sha256": "cbc12f4086448f8a307ed5fbb160f79467c84a44c48ca0dbd2c62e39a2db6f5d"
+  },
+  {
+    "path": "components/ui/warning-banner.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:components/ui/warning-banner.tsx",
+    "sha256": "caeed27ae242b576b5870241fe6900a9b2b8e6a203a80e121af1bb4bd3014456"
+  },
+  {
+    "path": "config/audit.config.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:config/audit.config.ts",
+    "sha256": "8974c47477de2f23a373c966ce4ab67659996fe0ed7ce15d9d99986194184f8f"
+  },
+  {
+    "path": "config/branding.config.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:config/branding.config.ts",
+    "sha256": "eb1189b400a45a64c879ea2e13221a0c7624b75b398f42750a6065c7e9823f5c"
+  },
+  {
+    "path": "config/demo-credentials.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:config/demo-credentials.ts",
+    "sha256": "f2eeec64b6984a15cb7292049e0626a780116b6813a34ea050c1a2ad15aed98b"
+  },
+  {
+    "path": "config/i18n.config.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:config/i18n.config.ts",
+    "sha256": "7e2562755933c685053c204b99c2ebf9952cb31b21a0b1d0168f592daeee9bda"
+  },
+  {
+    "path": "deploy/Dockerfile",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:deploy/Dockerfile",
+    "sha256": "898f450374d1c638c87275c88027e41d5b1ba8cdabffa36b79318f64d1c84f5e"
+  },
+  {
+    "path": "eslint.config.mjs",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:eslint.config.mjs",
+    "sha256": "ee7d7d83c025e0932a094586001c4c2a1eb5470121fbdf8b39f495f4e322c452"
+  },
+  {
+    "path": "hooks/use-apply-on-change.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:hooks/use-apply-on-change.ts",
+    "sha256": "802afbd6d1dd15fbe2f14bb0e4d6f3395c28b878401df7a86d9531b4b790b2ce"
+  },
+  {
+    "path": "hooks/use-client-value.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:hooks/use-client-value.ts",
+    "sha256": "a1675388f46d654681158b491fb5f3a3c5833e2323d6d90636fb3a3a4424ff3c"
+  },
+  {
+    "path": "hooks/use-fallback-translator.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:hooks/use-fallback-translator.ts",
+    "sha256": "63a60fdae72fac818f21f85fa177615d6c6aa64289d88fb38c677be2f56cd53f"
+  },
+  {
+    "path": "hooks/use-fullscreen.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:hooks/use-fullscreen.ts",
+    "sha256": "6998c7301e8e72d83a441bb36e37b44a4ddcbc854b955b38d9b326cb83237910"
+  },
+  {
+    "path": "hooks/use-idle-preload.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:hooks/use-idle-preload.ts",
+    "sha256": "b6a2541582581be0a280cda7975741fea45a419e96ab694513f6314a04337cf2"
+  },
+  {
+    "path": "hooks/use-list-navigation.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:hooks/use-list-navigation.ts",
+    "sha256": "6b70c3e7bc578baa2264d32d1ce9bceafe9281dd96509367636a6b816afeec6c"
+  },
+  {
+    "path": "hooks/use-live-resource.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:hooks/use-live-resource.ts",
+    "sha256": "b5e1d942002e01c07d75ed5548a938b958a4d66551a9d90633fdf88232c8169f"
+  },
+  {
+    "path": "hooks/use-locale-navigation.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:hooks/use-locale-navigation.ts",
+    "sha256": "808478dc34a06b89be60a8e127978f6d9d34206af7079289108c28e1c97d0d3c"
+  },
+  {
+    "path": "hooks/use-media-query.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:hooks/use-media-query.ts",
+    "sha256": "a6577918d6d84f7bb77efd79555b2267a8aab47ae00b158a089dc84374f9a6be"
+  },
+  {
+    "path": "hooks/use-mobile.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:hooks/use-mobile.ts",
+    "sha256": "9e8749c00ccaa6f38dc2489d91859c66ba23973b4fdfd721f141d92a8786dbc7"
+  },
+  {
+    "path": "hooks/use-pos-hardware-scanner.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:hooks/use-pos-hardware-scanner.ts",
+    "sha256": "dd993e3284fd536f58e940dc08bd77449efb26d5714cad6da7c51f9645f2394e"
+  },
+  {
+    "path": "hooks/use-pos-offline.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:hooks/use-pos-offline.ts",
+    "sha256": "810f2a1921a85f66ef984004fa4b671379f0eed4a47339655d49c845514eeb2c"
+  },
+  {
+    "path": "hooks/use-pos-quick-keys.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:hooks/use-pos-quick-keys.ts",
+    "sha256": "ce5f2e53b3bf6fce9c4e7dcf75bdb3c6e5d89337c24108430d0eb1ebbf9546d8"
+  },
+  {
+    "path": "hooks/use-pos-register.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:hooks/use-pos-register.ts",
+    "sha256": "ab75d8c593b5e891ac7c0535af46b6f350548baccc000607cb25e1b78ef0e8c9"
+  },
+  {
+    "path": "lib/access/audit-staff.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/access/audit-staff.ts",
+    "sha256": "ee129dac127cbd1fd59171587679e4ab850116833d4b36b1905392199c053989"
+  },
+  {
+    "path": "lib/access/staff-export.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/access/staff-export.ts",
+    "sha256": "87d26fa7c8fbce23c9b90c558083318a48b8bd9b0d8ad14f5d9b3b004a736a8d"
+  },
+  {
+    "path": "lib/access/staff-list.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/access/staff-list.ts",
+    "sha256": "6b7d6f46e5e07fb591cd552c8e1a7c0f0227d33bcddff05198658da7c15780b4"
+  },
+  {
+    "path": "lib/access/staff-member-status.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/access/staff-member-status.ts",
+    "sha256": "be0946ec0aa073e24081b0a5e149aa61e20b955860ff5760961fc4e94419645b"
+  },
+  {
+    "path": "lib/access/staff-rules.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/access/team-roles.ts",
+    "sha256": "a7f0661adc52e955d80f62fd42612d187271e36da2e3cd05721aa720374c5238"
+  },
+  {
+    "path": "lib/activity-log/date-param.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:lib/activity-log/date-param.ts",
+    "sha256": "95182782ccfa520479794a67a29670622a889617eddeecd0ce5092ac1d71106b"
+  },
+  {
+    "path": "lib/activity-log/diff.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:lib/activity-log/diff.ts",
+    "sha256": "7416e8d1a69986419d5f4c277979164bc20c3bc10f40cdfce7cec1924ce1293a"
+  },
+  {
+    "path": "lib/activity-log/labels.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:lib/activity-log/labels.ts",
+    "sha256": "e6f18dce5b160f02764369ae93303702d59d3badba7692eb4c9ff20766446330"
+  },
+  {
+    "path": "lib/activity-log/list.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:lib/activity-log/list.ts",
+    "sha256": "b1f0174aa15504b59d7214aee4a25240a8aff04dd107d17257bc41621db77140"
+  },
+  {
+    "path": "lib/activity-log/page-size.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:lib/activity-log/page-size.ts",
+    "sha256": "c3fa3f14990abc2540451fc5e61355d6873d39ca923509a0352972a7c0b6a108"
+  },
+  {
+    "path": "lib/activity-log/query.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:lib/activity-log/query.ts",
+    "sha256": "f665ce2dc2ea9eba75f0a45bf1e793de60d534876393a19a18df4034e264d570"
+  },
+  {
+    "path": "lib/activity-log/resource-links.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:lib/activity-log/resource-links.ts",
+    "sha256": "7aa0ed9686bb3089d6d852bd1d38031d4193c8fd7dce31e268fb5f12657fdc94"
+  },
+  {
+    "path": "lib/activity-log/time.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:lib/activity-log/time.ts",
+    "sha256": "c25b174c61c8cffdc37a5723c9660f63c428e8427dfb3d603c17388595249e44"
+  },
+  {
+    "path": "lib/after-response.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/after-response.ts",
+    "sha256": "098a23ed06d206fdcd42f0f611cc073c39eb6360915ae33dc01fdd22ea15adda"
+  },
+  {
+    "path": "lib/api/client-ip.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/api/client-ip.ts",
+    "sha256": "ce61a858bb3faba07c79983f701592d75fdc48bbe215b7553f319ad561a94442"
+  },
+  {
+    "path": "lib/api/client.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/api/client.ts",
+    "sha256": "1067f9cae464c294cae2f4e626ee4356935418b7bb193d3e7bf08139e38e77f1"
+  },
+  {
+    "path": "lib/api/errors.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/api/errors.ts",
+    "sha256": "edf8d8a55e99d771b408dfd50843bb1bcf901dc20664d9eec8a1a5c484c414eb"
+  },
+  {
+    "path": "lib/api/etag.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/api/etag.ts",
+    "sha256": "26d53e1a12cbcbb40f849c2a60281dab3863774197587f35bda12e16f04d7591"
+  },
+  {
+    "path": "lib/api/handler.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/api/handler.ts",
+    "sha256": "3f3d8722084fc92811b1a6b6b9739072fc27b198f1a4e5d859cf2ba0cbec24c3"
+  },
+  {
+    "path": "lib/api/idempotency.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/api-next/idempotency.ts",
+    "sha256": "d4da5e43a1de225b286aa1157e4452e889c5ddc62a074f2c78b2b560ed8c4ac6"
+  },
+  {
+    "path": "lib/api/list-query.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/api/list-query.ts",
+    "sha256": "f302f9943e214b8e783440ad43cf89aa0d1cde1524a9ffa09f78aa88d23e5f18"
+  },
+  {
+    "path": "lib/api/rate-limit-config.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/api/rate-limit-config.ts",
+    "sha256": "bc325163a2f20e732b4f93123c62a972a587538e6dc229d95f54a2d84507a695"
+  },
+  {
+    "path": "lib/api/rate-limit-message.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/api/rate-limit-message.ts",
+    "sha256": "4f622cd673b4c24a4d11f733754779058d52fa056224c118ce1aaf87e4ea715f"
+  },
+  {
+    "path": "lib/api/rate-limit-middleware.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/api/rate-limit-middleware.ts",
+    "sha256": "b93e829ba1c7f6d7180730a94facfd4bf35b1d9f8e19fa57bf3073f9a754dba5"
+  },
+  {
+    "path": "lib/api/request-scope.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/api/request-scope.ts",
+    "sha256": "547546012e649d60e29d60f0c7df158aeb4663339000cbc87c4223cfb8c332a5"
+  },
+  {
+    "path": "lib/api/response.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/api/response.ts",
+    "sha256": "caa0d6ee90b20905a54209f98351a2fa344404dd73754305608af4c95ff1cf97"
+  },
+  {
+    "path": "lib/api/validate.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/api/validate.ts",
+    "sha256": "7903358cd0bf1ad0359a24efe61c0fd483276641d1d1e3c82a37250b03fda079"
+  },
+  {
+    "path": "lib/app-url.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/app-url.ts",
+    "sha256": "1dcac99490567272436041b2b0339bb17dfd1e87484f6b19f6d5439952458a1a"
+  },
+  {
+    "path": "lib/audit.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/audit.ts",
+    "sha256": "94c6e2ef08e662d4bc552062fa97ff4e6016ba9d1a8649dc32391ddae14d8d4b"
+  },
+  {
+    "path": "lib/auth/account-access-token.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/account-access-token.ts",
+    "sha256": "87089641e04663382f01e666a62097e19d57b821c3fc29f1f7b39e891c2bed86"
+  },
+  {
+    "path": "lib/auth/account-access.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/account-access.ts",
+    "sha256": "9c955a50e5502223fd7b29c453dbf02105a8509c63f8e1f5146c80fb5bc27d18"
+  },
+  {
+    "path": "lib/auth/auth-audit.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/auth-audit.ts",
+    "sha256": "c183f608fb52499a0fcf2e14f749fd1f4fb6b88b97c0595acd21864832fb4800"
+  },
+  {
+    "path": "lib/auth/auth-client.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/auth-client.ts",
+    "sha256": "3fe34ff2a74729600d9bb33dc27e8314dc2293199948ad433803e71ce5e4ff27"
+  },
+  {
+    "path": "lib/auth/auth-credentials.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/auth-credentials.ts",
+    "sha256": "b99322ab742b710184cdf82d4f45c9006b71e64c15500e1151decbd648d23ce1"
+  },
+  {
+    "path": "lib/auth/auth-error-message.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/auth-error-message.ts",
+    "sha256": "38d26fe70614abb2a831614f3c194e24cd6d1bc226e76799b0f959b2c51b7c84"
+  },
+  {
+    "path": "lib/auth/auth-request-body.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/auth-request-body.ts",
+    "sha256": "e5b41e244c1c95921efdb102ac57e8972679585602c0d1d146682bf442671429"
+  },
+  {
+    "path": "lib/auth/auth-secret.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/auth-secret.ts",
+    "sha256": "57f703f1420471c8a89dc6528788a796fb5300e1515c37c33541d432ea335f98"
+  },
+  {
+    "path": "lib/auth/auth.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/auth.ts",
+    "sha256": "f2bf310037d4d0b9037e9b8dcfc903812fb93359ac70587fc52bcb15ef5786fd"
+  },
+  {
+    "path": "lib/auth/demo-login.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/demo-login.ts",
+    "sha256": "2de6b1277c39c12f06fedc6689d8fe9413cab0428607984f9dc6b8263b77cc5c"
+  },
+  {
+    "path": "lib/auth/live-session.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/live-session.ts",
+    "sha256": "bef8631c318e0c618afb62b751dc8337206176932311f8e3c50d95d701ab6a86"
+  },
+  {
+    "path": "lib/auth/login-lockout.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/login-lockout.ts",
+    "sha256": "a7db53a89e66def57c1703f57b90cef0e49b5ee0dcf2c6d4bc80135fdf6c5a28"
+  },
+  {
+    "path": "lib/auth/own-password.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/own-password.ts",
+    "sha256": "e5444b92c4bdfbb4017ce6b537ae91127143926d237da69f7334b66a0636f829"
+  },
+  {
+    "path": "lib/auth/password-policy.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/password-policy.ts",
+    "sha256": "cfe59851ea99080225fa34108abefcb57b6557f0bdd2c28e51905ea4c8b0c8ee"
+  },
+  {
+    "path": "lib/auth/post-login-destination.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/post-login-destination.ts",
+    "sha256": "06ca41711e15d3d245b2eaf77e9171362ad592b8dd6465fe3e4e2690b9457602"
+  },
+  {
+    "path": "lib/auth/recent-sign-in.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/recent-sign-in.ts",
+    "sha256": "0776dfef0b807f67c634605e5f4bc02dfc9089ab0da51f7534e2ad1120fd18df"
+  },
+  {
+    "path": "lib/auth/return-path.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/return-path.ts",
+    "sha256": "2739ebc1104ffb1b865540e59c418b0e1d95d68811790c83547efcae6c0a9c64"
+  },
+  {
+    "path": "lib/auth/session-audience.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/session-audience.ts",
+    "sha256": "aa6c5a44e200ea3a443b3c37af99bf66c35f09eaa3fcf40e63e40e321df82eb0"
+  },
+  {
+    "path": "lib/auth/session-revocation.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/session-revocation.ts",
+    "sha256": "116fbae325bfed53e12f7e9014c5374a276d719e5f33185665ba8748ec179a24"
+  },
+  {
+    "path": "lib/auth/two-factor-policy.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/auth/two-factor-policy.ts",
+    "sha256": "89e0540cb8c9322c0ceb4b4da916ee23caf1b13ed59285b4b8b479656b4212eb"
+  },
+  {
+    "path": "lib/barcode/render.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/barcode/render.ts",
+    "sha256": "4d0a8fc27d0660870a6bcf68e222e603694b712ccff87702b20f3f64fb85f57f"
+  },
+  {
+    "path": "lib/barcode/standards.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/barcode/standards.ts",
+    "sha256": "bbeef16f228434a40044645d2ee1279e1decf39c89405cefc8e0f2bf5ca02134"
+  },
+  {
+    "path": "lib/barcode/thermal.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/barcode/thermal.ts",
+    "sha256": "f544bcd02d3c28710d2f61e6a976c2b1d174d66cb3c72e67d3712d1b71f9fe1c"
+  },
+  {
+    "path": "lib/branding/appearance-colors.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/site-config/appearance-colors.ts",
+    "sha256": "9f784cb48258ee1e0621ac340f4399c3576ec21c92f067a9b2c0c9016600efba"
+  },
+  {
+    "path": "lib/branding/brand.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/branding/brand.ts",
+    "sha256": "a29897c62e0de4d470296b7733978ba6edfb7f86a3f578daa1865f081df06aee"
+  },
+  {
+    "path": "lib/catalog/barcodes.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/catalog/barcodes.ts",
+    "sha256": "b85ca1f925f27185540c7579716dd967772d2bc41f4854f92398db41a00f471f"
+  },
+  {
+    "path": "lib/catalog/category-tree.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/catalog/categories.ts",
+    "sha256": "6277211cc1102c329d790a3e6c7ea7a19be7360f7b9f404819c4eb2c92ea3746"
+  },
+  {
+    "path": "lib/catalog/csv.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/catalog/csv.ts",
+    "sha256": "d3a0df2b86e1b19c4ff01a04a9f4794f1f01943610207d82e0cabea6a5d00fe5"
+  },
+  {
+    "path": "lib/catalog/global-variants.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/catalog/global-variants.ts",
+    "sha256": "96e1e02828168fca31c9484edd913132926ac26ec25cffb014fce85b867611ad"
+  },
+  {
+    "path": "lib/cron/cron-auth.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/cron/cron-auth.ts",
+    "sha256": "3dc062deec4ae4df6966586fd965113fa6c0e3cccd71e83d121c4be5155df0dd"
+  },
+  {
+    "path": "lib/cron/health.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/cron/health.ts",
+    "sha256": "4b41abab9444ced969dcbd01aed2a01e596b3d78a3f318dbd8263a88fde77dc8"
+  },
+  {
+    "path": "lib/customers/address-text.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/customers/address-text.ts",
+    "sha256": "3ff7988ece882be739706217ead5c80149be2efae31eabb380b1a329bc1e5834"
+  },
+  {
+    "path": "lib/customers/customer-export.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/customers/customer-export.ts",
+    "sha256": "737afc01632167911d12b1efb2fa91c9ef6d1211d8ebb8f558454d23463ebbc7"
+  },
+  {
+    "path": "lib/customers/customer-import-format.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/customers/customer-import-format.ts",
+    "sha256": "64125db604e3bca74af64259dce948bec20906e9a045401df6461b0ea3e123b2"
+  },
+  {
+    "path": "lib/customers/customer-import.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/customers/customer-import.ts",
+    "sha256": "6b3cf25c9846928b061fdbc12f1ff8bf22668439ebfe947e2f8432e75bfa6733"
+  },
+  {
+    "path": "lib/customers/customer-search.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/pos/pos-customers.ts",
+    "sha256": "8aab1027e8b6310b2b4cc95c7e1fd5e67b99beb1e39c05df1bcb9c0149eb840c"
+  },
+  {
+    "path": "lib/customers/customers.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/customers/customer-upsert.ts",
+    "sha256": "d217d882d12d7091fc262b91c5cf27893fd8da922b04fcc46adcb7ca3729cd77"
+  },
+  {
+    "path": "lib/dates/dashboard-period.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/admin/dashboard-period.ts",
+    "sha256": "4351fd220829364c4ba6e6ac2b6bad4623084de408519b3cb64684de32fc5f56"
+  },
+  {
+    "path": "lib/dates/date-filter.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/date-filter.ts",
+    "sha256": "19c3beea2cdfd8018f22a8dd1bb8b65221948079316eefc8bcadeaf41dfd7e37"
+  },
+  {
+    "path": "lib/demo-mode-shared.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/demo-mode-shared.ts",
+    "sha256": "b0addfdb31d3260a15b7a9c8c7a427cc0e0264620998c7df6cbf5e324d5eaeb0"
+  },
+  {
+    "path": "lib/demo-mode.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/demo-mode.ts",
+    "sha256": "f0a71642ffc13acdc0a693dedd763a894abfd3198662f38a3827ac8c80fba4ab"
+  },
+  {
+    "path": "lib/email/account-access-email.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/email/account-access-email.ts",
+    "sha256": "9f29680e7a1d230446f918903a44d67d1bb45202b58db7a3d05a4918556d2d73"
+  },
+  {
+    "path": "lib/email/email-queue.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/email/email-queue.ts",
+    "sha256": "147a626fdfb05208a721161625edddcf46bacf60be5b44eec678fd537c72f082"
+  },
+  {
+    "path": "lib/email/email.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/email/email.ts",
+    "sha256": "13783e6305c7a0ecffc8bccde1bf1bcfcab325ff11f36c7c5ef29c65f6570896"
+  },
+  {
+    "path": "lib/email/escape-html.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/email/escape-html.ts",
+    "sha256": "ef328c218c4c16896d78df527ac999592e8ffbfcd4cded2cf0cb4f0a42cb2e24"
+  },
+  {
+    "path": "lib/email/smtp-verification.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/email/smtp-verification.ts",
+    "sha256": "c184740cf64ec806d1b00f0ed58d203c9947c46aa5af64c5650173f24e7525f7"
+  },
+  {
+    "path": "lib/expenses/expense-receipts.ts",
+    "from": "storify@90bb016efee996948383fd2d782cef9c31fb1324:lib/finance/expense-receipts.ts",
+    "sha256": "f74d4d367c0ccacd4185cc1792889dc010c566f41d707e80a2129cd145afe5cd"
+  },
+  {
+    "path": "lib/expenses/recurring-schedule.ts",
+    "from": "storify@90bb016efee996948383fd2d782cef9c31fb1324:lib/finance/recurring-schedule.ts",
+    "sha256": "a6b019fd709ffec274562412ef53379b40eacad4b283ddcbd0d65b3c1af18c32"
+  },
+  {
+    "path": "lib/exports/csv.ts",
+    "from": "storify@90bb016efee996948383fd2d782cef9c31fb1324:lib/finance/csv.ts",
+    "sha256": "ef21365d2fbb9b2b433e3cc5b3a219e23223afe36d36937b14ab9d27a7d05d54"
+  },
+  {
+    "path": "lib/http-cache-policy.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/http-cache-policy.ts",
+    "sha256": "9cc56934d06f658ee446ddce29937c5a0fd3cf77215705d6dac07268efcd5d38"
+  },
+  {
+    "path": "lib/i18n/locale-prefix.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/i18n/locale-prefix.ts",
+    "sha256": "9f51ab86a956180e315d67bf6031ffca3b41661fa2440c2234f8b866622adb66"
+  },
+  {
+    "path": "lib/i18n/message-template.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/i18n/message-template.ts",
+    "sha256": "819e1c239d7b7ed21f21d6fc6055aada4416e5ee683104a86935ff6c5b5794de"
+  },
+  {
+    "path": "lib/i18n/request.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/i18n/request.ts",
+    "sha256": "ea6a3e578199ceca41be93589e70815b8e61b333e28be718c2fad7d26f3cd07c"
+  },
+  {
+    "path": "lib/install/install-token.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/install/install-token.ts",
+    "sha256": "464635f161fa91090e7d2a71ce6dbf98197bd456d27090f42324e5ccc0fee52c"
+  },
+  {
+    "path": "lib/install/license-gate.ts",
+    "from": "storify@cde929621483254d9acd3c005612bb1c89674443:lib/install/license-gate.ts",
+    "sha256": "b6fd0bfc14495036bdbc7b0dac6dc86540a6f9b8e571341494ac4cb28411b184"
+  },
+  {
+    "path": "lib/install/license.ts",
+    "from": "storify@cde929621483254d9acd3c005612bb1c89674443:lib/install/license.ts",
+    "sha256": "d9e03f77c2345ae188b398b31d7b780ec7b8550d5631963608fe48d3532f82ab"
+  },
+  {
+    "path": "lib/install/payload.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/install/payload.ts",
+    "sha256": "44a7df8fad51c5ebf1f0327b9fab386e0ee4cb35a3999922a998ebe56a8be208"
+  },
+  {
+    "path": "lib/install/status.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/install/status.ts",
+    "sha256": "bbd91ae11f505e922629f0304330745ffe437a5ed2aeceba17d2bfcb43c78c22"
+  },
+  {
+    "path": "lib/intl/currencies.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/intl/currencies.ts",
+    "sha256": "272facb4440b8312c5dc877c4cacb52ffd07e872c45910ece233e570e4fcabda"
+  },
+  {
+    "path": "lib/intl/currency-codes.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/intl/currency-codes.ts",
+    "sha256": "d8741c9ff344e9edd1d750f2ceeaa57eb66f665a3d8209acd76224569a775849"
+  },
+  {
+    "path": "lib/intl/iso-currencies.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/intl/iso-currencies.ts",
+    "sha256": "cc8542ee6443325d5c70ecbd26b4edb3a7fb2116d36a22b3800a80eea9b9dbed"
+  },
+  {
+    "path": "lib/intl/list.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/intl/list.ts",
+    "sha256": "3d4e53d131b0157334d9be2cc3d78c13383fc06cfb3edd43278e2b3e64dfbfc7"
+  },
+  {
+    "path": "lib/intl/money.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/intl/money.ts",
+    "sha256": "9c49d2247a45d11a9864b32b48bf7470d7cb65d15d580f7a280b05b929d98838"
+  },
+  {
+    "path": "lib/inventory/inventory-list.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/inventory/inventory-list.ts",
+    "sha256": "03fa3c260415f4b60600fc832cd9e2e859b0bafda01b945fad65580097e57487"
+  },
+  {
+    "path": "lib/inventory/low-stock.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/inventory/low-stock.ts",
+    "sha256": "220225a636dd98bb5243771e4473c3f7677a2d243c8dbfd3abe183ec037ed38a"
+  },
+  {
+    "path": "lib/inventory/stock-edit.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/inventory/stock-edit.ts",
+    "sha256": "63fef433175b73e4dd5ac7719934cc49aae76831f01b978fb3ed1a127b3c4075"
+  },
+  {
+    "path": "lib/inventory/stock-movements.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/inventory/stock-movements.ts",
+    "sha256": "60c23d58ae5410ec309e8331ca0b8292dd7122cbb4f8c81182679f74cf13e903"
+  },
+  {
+    "path": "lib/inventory/transfer-rules.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/inventory/transfer-rules.ts",
+    "sha256": "1d4f86eb65419738d6db05cdd9f5d4df2b4d4b63059925657c7fc5950d2d34fa"
+  },
+  {
+    "path": "lib/inventory/transfers.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/inventory/transfers.ts",
+    "sha256": "660205e7b23626cf67d888c1594be7c7f47644718ca926c58b31266f2c3fd137"
+  },
+  {
+    "path": "lib/loyalty/loyalty-rules.ts",
+    "from": "storify@1e93977e1440b95b9671e6700a1fbd12a088ef5c:lib/customers/loyalty.ts",
+    "sha256": "78d554d05082b1e44225c620c68011737b62de1b3f55d26121cc6da918ebdba3"
+  },
+  {
+    "path": "lib/maintenance.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/maintenance.ts",
+    "sha256": "c94265251c89a0163cddd1264f195426d47578373992cc4c2fec3e9b2675f4c0"
+  },
+  {
+    "path": "lib/media-upload/client-webp.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/media-upload/client-webp.ts",
+    "sha256": "e1b2c7568379d84d5d75200af02b5500bbb612e083fa6d434741c095b981ec93"
+  },
+  {
+    "path": "lib/media-upload/direct-upload.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/media-upload/direct-upload.ts",
+    "sha256": "a11fa1418dcc96527caebaa4711d3c40b4d4a1c4b69b770212a404a23a021075"
+  },
+  {
+    "path": "lib/media-upload/upload-file.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/media-upload/upload-file.ts",
+    "sha256": "8ef488d6fb81764c0eae8fa8f838f06271f31a86d3a22e272cbe3a9adb0eac63"
+  },
+  {
+    "path": "lib/media-upload/upload-policy.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/media-upload/upload-policy.ts",
+    "sha256": "3437c91ad2175623225927d118adb052b06d07d3b21b18cdc03681afdb6fa929"
+  },
+  {
+    "path": "lib/media-upload/webp-name.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/media-upload/webp-name.ts",
+    "sha256": "20b778c3de04dcb8d851574ef1eb9e2e5092f6f618cba8204fa28b1e1aa72b84"
+  },
+  {
+    "path": "lib/media-upload/webp-policy.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/media-upload/webp-policy.ts",
+    "sha256": "3241d6d2711babef58f39de02ede4aace896b92c9505a028707020fd3828d710"
+  },
+  {
+    "path": "lib/media-upload/webp.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/media-upload/webp.ts",
+    "sha256": "ecb521062a0d56dbb58fbf7a0668b6a0cd2ef15038bc4b15f15249db25e1bc6c"
+  },
+  {
+    "path": "lib/monitoring/report-error.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/monitoring/report-error.ts",
+    "sha256": "3726a36d66fb91c42b2147191aafab94e1231ce2bd8839dde0a8942d80941f73"
+  },
+  {
+    "path": "lib/navigation/dashboard-path.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/access/role-dashboard.ts",
+    "sha256": "5a801ec2ef44f359850508fc2400bb6bfb4de11fc440bd15ce69eedd94d20fc1"
+  },
+  {
+    "path": "lib/notifications/delivery-log-groups.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:lib/notifications/delivery-log-groups.ts",
+    "sha256": "0a9516807aaadc23c9722be5aed27d20e114e9943e7ef3a3901a1c7e05c473fb"
+  },
+  {
+    "path": "lib/notifications/notification-link.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/notifications/notification-link.ts",
+    "sha256": "e5adbba7b0c6e4f491d04f7fb9110a0d7e8d632e1f8ef7751da28a9b7104b3bd"
+  },
+  {
+    "path": "lib/notifications/notification-version.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/notifications/notification-version.ts",
+    "sha256": "f2843dd4363e1cd202bd29aa20ebb0e7243427dd6f1d84d915d88f29efa7a443"
+  },
+  {
+    "path": "lib/pos/build-pos-settings.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/build-pos-settings.ts",
+    "sha256": "f2c49bbd2729361c93738ace10b6ba09e353c95d9ca4f9008cd20b23a22835fe"
+  },
+  {
+    "path": "lib/pos/cash-drawer.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/cash-drawer.ts",
+    "sha256": "f34a1039166261da649623478c9d1944a27d286b04913286ea41efb2978dfe8a"
+  },
+  {
+    "path": "lib/pos/hardware-scanner.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/hardware-scanner.ts",
+    "sha256": "a84d11a0c02149c4f4525febe7e0732f1fec1e8fb48ce09dd6ad5ebca4de4a7d"
+  },
+  {
+    "path": "lib/pos/held-orders.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/held-orders.ts",
+    "sha256": "bf33cf39578345ac6b19b9e16410d3b3a518b5b7d1c0e1e89b2d840570ea31e0"
+  },
+  {
+    "path": "lib/pos/list-products.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/list-products.ts",
+    "sha256": "5af56645ef01e9eff8a1fd8918e132ad63c454a877d0cdbf32636e9d79765240"
+  },
+  {
+    "path": "lib/pos/offline-catalog.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/offline-catalog.ts",
+    "sha256": "a2261fb622d14d8c95dae0a46812746ed16a1d7e480a505a5e71960f4ccdc8f9"
+  },
+  {
+    "path": "lib/pos/offline-db.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/offline-db.ts",
+    "sha256": "ed634a338aa1bf23a534145b986951cdb5534507497dfd13539dd5ceb30af2ee"
+  },
+  {
+    "path": "lib/pos/offline-images.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/offline-images.ts",
+    "sha256": "1aa391d00ca0ec123c06b0507ffa0b07f91efabec85665d31569e101ab000588"
+  },
+  {
+    "path": "lib/pos/offline-receipt.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/offline-receipt.ts",
+    "sha256": "f8c3d000bfad1af36a1d8ad803ec76dc5921e8712d0bfabd05014e3485a86063"
+  },
+  {
+    "path": "lib/pos/offline-session.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/offline-session.ts",
+    "sha256": "2c0775deffe5e703edbfbaf4aee1b35f1f067cdab468d24bf7a9f975e11330f6"
+  },
+  {
+    "path": "lib/pos/offline-sync.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/offline-sync.ts",
+    "sha256": "eb197b40a2b202ea1a95f0732527f03dbb5d5b8327df3a39f78be2712190bf99"
+  },
+  {
+    "path": "lib/pos/operator.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/pos/operator.ts",
+    "sha256": "4de310320bb5c5a0f6daab1bdea5587b37236c36bde8a77772479e6c80812d21"
+  },
+  {
+    "path": "lib/pos/page-size.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/page-size.ts",
+    "sha256": "2c54d8fc947074d64ff87b9947a8e14e38bf0951bc17d058e6564a66f7d5260b"
+  },
+  {
+    "path": "lib/pos/pos-receipt-delivery.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/pos-receipt-delivery.ts",
+    "sha256": "38eb72f3ba1ce1c75676573d9fb8ee128813d122a4eef44b1560fbc22bf995a3"
+  },
+  {
+    "path": "lib/pos/pos-reports.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/pos-reports.ts",
+    "sha256": "f09ec885329ac4b760ff90f28a03787cceccbd4ae89cf94d92484b2e03d8dbf5"
+  },
+  {
+    "path": "lib/pos/pos-seat-settings.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/pos/pos-seat-settings.ts",
+    "sha256": "828b0b28391684e6d42ac3b880f0b8afed342c6bfc89093013e8695eaf1e5562"
+  },
+  {
+    "path": "lib/pos/pos-sounds.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/pos-sounds.ts",
+    "sha256": "156c810a99d295096f115e4efcc2be1e31cebe3b5e45f3a4baafd0b931f4dea3"
+  },
+  {
+    "path": "lib/pos/pos-types.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:components/pos/pos-types.ts",
+    "sha256": "1c2bbffb1e81b329e97d5e5f935b15e72a840fc9fc5923efc6d2e68f46339513"
+  },
+  {
+    "path": "lib/pos/print-slip.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/print-slip.ts",
+    "sha256": "bb29323ff5cd61cd933e04f960ff528268364af63839169b5339c0932e02bb4b"
+  },
+  {
+    "path": "lib/pos/quick-keys.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/quick-keys.ts",
+    "sha256": "327f83683da973425f6380471f1b007edbadfd2211b19e24e1b6f02764f7be51"
+  },
+  {
+    "path": "lib/pos/register-device.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/register-location.ts",
+    "sha256": "844408c08c285cb9d9f450e227aefd750d007ccf7d2be433748047a47fab1a16"
+  },
+  {
+    "path": "lib/pos/register-session-dto.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/register-session-dto.ts",
+    "sha256": "b626f131d0bb3b9a03738678790969351a704ebb28ef6b0eb67a5fbc9883de9d"
+  },
+  {
+    "path": "lib/pos/register-session.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/register-session.ts",
+    "sha256": "3430621abf81c0ee5ffe46094f755f64eaeb20847d6acd4e93ca0bf00eafd011"
+  },
+  {
+    "path": "lib/pos/revalidate-held-order.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/revalidate-held-order.ts",
+    "sha256": "aa62b25aade22595dafd455cead22e4e25ff76e05aa5d4e373998ff98a42229e"
+  },
+  {
+    "path": "lib/pos/sale-math.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/pos-order-search.ts",
+    "sha256": "d4a6c26e51ec67ad45b116bfc3c8a5192ed4f9e96323d99a783341e3cb88d639"
+  },
+  {
+    "path": "lib/printing/qz-client.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/printing/qz-client.ts",
+    "sha256": "30b4948520d9387cacc7374f8423c06e9920975830d133cc4f4eca1a2f22de1a"
+  },
+  {
+    "path": "lib/products/barcode-candidates.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/pos/barcode-candidates.ts",
+    "sha256": "7d246018ca15b5acbbe63fa712cf2125475343aadd89d5a655370a1d223e15b3"
+  },
+  {
+    "path": "lib/products/barcode-lookup.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/pos/barcode-lookup.ts",
+    "sha256": "7c04f37d845b83489dcf560dbb2fa7fbc5c4432a405db43387ef11d699e0c141"
+  },
+  {
+    "path": "lib/products/barcode-normalization.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/barcode-normalization.ts",
+    "sha256": "ecc0b03ce52516dbf0e8186be29fe52d8823e133afc0e9229a1ae52f679257fd"
+  },
+  {
+    "path": "lib/products/barcode-registry.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/barcode-registry.ts",
+    "sha256": "0f36d8a75d10e9b9921e325c9f11e79187305ddd59b893140f3b32c94581284c"
+  },
+  {
+    "path": "lib/products/codes.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/codes.ts",
+    "sha256": "fce9a9e104eeac2df50dd16761f09fb7b69ecb4f91083e2fd5a455a3f1c273cd"
+  },
+  {
+    "path": "lib/products/color-swatch.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/color-swatch.ts",
+    "sha256": "b6374066748412cf5f069952ac0f1e3ca7f65966e59b371b13a7c412fdc62ca5"
+  },
+  {
+    "path": "lib/products/external-video.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/external-video.ts",
+    "sha256": "6f8c5a254bafcb5f1bdc8fa10367a00b5d04685da7da69324e5dbaf267643170"
+  },
+  {
+    "path": "lib/products/form-options-types.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/form-options-types.ts",
+    "sha256": "58445742e74a8a4948c67c59abd6cf0bb8c6413ca76a5f8af80668869916b8c2"
+  },
+  {
+    "path": "lib/products/form-options.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/form-options.ts",
+    "sha256": "017173b0e3f7aad85302bbc0aac0e01cb21db449f2f521a14abc68efc81eff9e"
+  },
+  {
+    "path": "lib/products/import-export.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/import-export.ts",
+    "sha256": "9d22d1171d38490b858b67e7769320ef80894ad5f49659faf8d797eba5fb5638"
+  },
+  {
+    "path": "lib/products/import-limits.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/import-limits.ts",
+    "sha256": "1cb955f772e7c4e4e4015211c12213a05c1aca67064f9b041a59be80e516d455"
+  },
+  {
+    "path": "lib/products/import-sample.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/import-sample.ts",
+    "sha256": "2fd46817952e0a11a2dbb3e1dfc699ab2e25d9c32eba03ffae46c1f6cd786c9c"
+  },
+  {
+    "path": "lib/products/item-cost.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/item-cost.ts",
+    "sha256": "89f9b4a9101987735b49a69be4210eed3204f9d08a682e262cc1fda38e68b788"
+  },
+  {
+    "path": "lib/products/media-limits.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/media-limits.ts",
+    "sha256": "935d91ef257e3aa977ed30fe2135139effe4db16be6c65083a682fe474bb563d"
+  },
+  {
+    "path": "lib/products/product-after-save.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/product-after-save.ts",
+    "sha256": "51a1c11266e550b71e89ad41e3766da025f283ca35761e59b189c1b694facd93"
+  },
+  {
+    "path": "lib/products/product-quick-edit.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/product-quick-edit.ts",
+    "sha256": "5958503af8d10cbd5124785865d26ef3296e92cd9cc0a376efe3f6cb198643ad"
+  },
+  {
+    "path": "lib/products/sanitize.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/sanitize.ts",
+    "sha256": "6505a6eea66f850f86b06bcde1ef63805f2ad47e927fbd39d4d3a12100a2d4cf"
+  },
+  {
+    "path": "lib/products/stock-policy.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/products/stock-policy.ts",
+    "sha256": "a157d195e90af55ee187204c4a6602292e70018e0911528cb8a93f37221b282f"
+  },
+  {
+    "path": "lib/pwa/pwa-icon-render.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:lib/pwa/pwa-icon-render.ts",
+    "sha256": "ee2911cd1c5279fb0372789f7b970d99a7d508e4da8c60c604855304638a0ccc"
+  },
+  {
+    "path": "lib/pwa/pwa-icons.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:lib/pwa/pwa-icons.ts",
+    "sha256": "253624809d5d1ec33e4a7c10f617fa24c49b72c935ee753bdfc230830013bf7f"
+  },
+  {
+    "path": "lib/pwa/pwa.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pwa/pwa.ts",
+    "sha256": "1c9b399334d5ac04db60f3e6256f9a633cadf6776de1d50649345b2e5bdf1d4b"
+  },
+  {
+    "path": "lib/rate-limit.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/rate-limit.ts",
+    "sha256": "a9bcf9749949aa6361f01c69df6efed7b73b2d2c0ab9e868daff552d8d5e0c09"
+  },
+  {
+    "path": "lib/remote-image-domains.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/remote-image-domains.ts",
+    "sha256": "09116447a3ade12e2b94f01948dda5db479908fbebfa9c2727ad9b982f436471"
+  },
+  {
+    "path": "lib/reports/chart-scale.ts",
+    "from": "storify@90bb016efee996948383fd2d782cef9c31fb1324:lib/admin/dashboard-chart-scale.ts",
+    "sha256": "0837aa00b905d91a22525e6ed134f66036eb5c12b5481994aa88dfca5a5cae10"
+  },
+  {
+    "path": "lib/sales/collect-balance.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/collect-balance.ts",
+    "sha256": "84184dc3c8fc1975b69345f81bcbc06ad6b73d8a939642ee7a4dec86f965f0a2"
+  },
+  {
+    "path": "lib/sales/create-sale.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:app/api/pos/orders/route.ts",
+    "sha256": "46bfbe8f42e6aa39da971d628a160bef243950771a3902142eb39659b2e9e831"
+  },
+  {
+    "path": "lib/sales/offline-sold-at.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/offline-sold-at.ts",
+    "sha256": "0c2905a21818c67f42fda7a6a10d44b858a0018a69041de982b8e17008bdee77"
+  },
+  {
+    "path": "lib/sales/return-sale.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/pos-returns.ts",
+    "sha256": "aa0b70b82513eb54e759747dae6860a5f53bf22bb745f77a1ac3843fdbc4de0c"
+  },
+  {
+    "path": "lib/sales/sale-access.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/pos-order-access.ts",
+    "sha256": "9d64c177e9339bc98edbab082df8c0fc061779187550be86217112a09d5f377d"
+  },
+  {
+    "path": "lib/sales/sale-read.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/pos-order-search.ts",
+    "sha256": "d4a6c26e51ec67ad45b116bfc3c8a5192ed4f9e96323d99a783341e3cb88d639"
+  },
+  {
+    "path": "lib/sales/tenders.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:lib/pos/tenders.ts",
+    "sha256": "979f30b8c008ef2b3a9dfa1b4ffc589a6de82875b19e5f02fe9c215090679b87"
+  },
+  {
+    "path": "lib/security-limits.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/security-limits.ts",
+    "sha256": "37d7d80dd2681b358e29133c98436136a4d95367d6ef86cee179d5825d01845f"
+  },
+  {
+    "path": "lib/settings/credential-fields.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/settings/credential-fields.ts",
+    "sha256": "cd4ee8d62f831088f684ffdc339b592e1a2cc06841c8698344ba420b016ca498"
+  },
+  {
+    "path": "lib/settings/credentials.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/settings/credentials.ts",
+    "sha256": "1ccb1e43884775fe51b30858a2969cc688a529fdc22ad29bede013e67291e5bb"
+  },
+  {
+    "path": "lib/settings/sanitize-settings.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/settings/sanitize-settings.ts",
+    "sha256": "f130649a5a3afaa30fd048690722796b993b9094ee6652b334353e74e8664a42"
+  },
+  {
+    "path": "lib/settings/section-registry.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/settings/section-registry.ts",
+    "sha256": "6ee3f6c7b6ae9b39b3884336600bf2fe8097c6ceaaa3b766842dfede60a0c6d7"
+  },
+  {
+    "path": "lib/settings/section-versions.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/settings/section-versions.ts",
+    "sha256": "6445bd5021d6e985439df21ab6a4cf2e97652e6f2765f0bdfd0b226cfabcd06c"
+  },
+  {
+    "path": "lib/sms/phone.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/sms/phone.ts",
+    "sha256": "91631d4e75157dae9bfc48faa24fb5473c1a5a861e4fb7a8081c5d180e1befd9"
+  },
+  {
+    "path": "lib/sms/sms-format.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/sms/sms-format.ts",
+    "sha256": "635653b86c936c2eb8d7a04d5e938a6ab3c1e3399f4b8b939b0285007e5fb1ed"
+  },
+  {
+    "path": "lib/sms/sms-settings.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/sms/sms-settings.ts",
+    "sha256": "5f25694fc1c2ca5f089dfa9324fbb38c9c9a9832381715b03c749f52507b4e6f"
+  },
+  {
+    "path": "lib/sms/sms-text.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/sms/sms-text.ts",
+    "sha256": "79250b3fea7671d1f7d30987d31ac1cc1af6c4602e9348423cc51f1f7cb9a068"
+  },
+  {
+    "path": "lib/sms/sms.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/sms/sms.ts",
+    "sha256": "f8201d0ebd8a071a3f520375a363ca8bbff376a830f3f30bf892e3e7826eb81c"
+  },
+  {
+    "path": "lib/sms/twilio.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/sms/twilio.ts",
+    "sha256": "3feb01fcd81cf5734de6de662754dfdb61e2ea71c59c355b757890eec3186766"
+  },
+  {
+    "path": "lib/storage/content-type.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/storage/content-type.ts",
+    "sha256": "4bb89fd92270099e263f4c8a72177d48e2c07d94c4984b30dc035a5e22bd5781"
+  },
+  {
+    "path": "lib/storage/endpoint.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/storage/endpoint.ts",
+    "sha256": "a23c234576a6eddd0fe7a3b807afd516ddceb9e4ad683babee25d68c60ef9b5f"
+  },
+  {
+    "path": "lib/storage/fetch-stored-file.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:lib/storage/fetch-stored-file.ts",
+    "sha256": "dc791390834be9027f725f7f259668409b21cbe7ee0398fc7071842f5ef58d1b"
+  },
+  {
+    "path": "lib/storage/index.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/storage/index.ts",
+    "sha256": "a51cbbb21b1a4a9720e955b76855cd625e43667a1704dfe7b95b437153d75399"
+  },
+  {
+    "path": "lib/storage/key.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/storage/key.ts",
+    "sha256": "84f5d85cd67a5cddbc51c07cc8592fa874077b0416137caf7e3b2b2b9927f57b"
+  },
+  {
+    "path": "lib/storage/media-library.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/storage/media-library.ts",
+    "sha256": "980dddbf4fb524dcfbf24e69cf08c5eb0c055b3b311c83cc2f9c08d20e4be58c"
+  },
+  {
+    "path": "lib/storage/providers/s3-compatible.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/storage/providers/s3-compatible.ts",
+    "sha256": "2edb09330bc2e6f0c475f43e9ffac9983decd0e22275e1b89a7f5f0b6e06c5a3"
+  },
+  {
+    "path": "lib/storage/storage-readiness.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/storage/storage-readiness.ts",
+    "sha256": "710a2d6fab6286257d46258b3ac6a732b605ba1128b3644d5e216ad824e932ed"
+  },
+  {
+    "path": "lib/storage/types.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/storage/types.ts",
+    "sha256": "31317b401d8cc5b4a99733583fbe122a4fab99a8abe02a1fba0447023e974312"
+  },
+  {
+    "path": "lib/store-credit/refund-to-credit.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/store-credit/refund-to-credit.ts",
+    "sha256": "517f950651b3c0754c6323a13f22c0531f66651fb1553e3a567a26edc7ada588"
+  },
+  {
+    "path": "lib/store-credit/store-credit-rules.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/store-credit/order-credit.ts",
+    "sha256": "208055abea140a76eff8afb8444f5eaa3705de98d8834ec349abe2d3e5ba1cba"
+  },
+  {
+    "path": "lib/store-credit/store-credit.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/store-credit/store-credit.ts",
+    "sha256": "7d966a225ec0666af518c545e1548c4bb09ace8800a15373d4a7ce42dccdfce7"
+  },
+  {
+    "path": "lib/store-credit/tender.ts",
+    "from": "storify@1e93977e1440b95b9671e6700a1fbd12a088ef5c:lib/pos/sale-payment.ts",
+    "sha256": "92c62a1a2f9700cc883dcaef7f74634f7727061217864ace31246ff45523cd96"
+  },
+  {
+    "path": "lib/tax/document-tax.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/tax/checkout-tax.ts",
+    "sha256": "e30ded1977f5f6465d0072fc87222325c75ea8c7e99b0c863d4e06e7053f2e2b"
+  },
+  {
+    "path": "lib/tax/sale-tax.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/pos/sale-tax.ts",
+    "sha256": "62e6bd425277720afe9b097a870a628251c1629d1eecb6d439447d11762d3d26"
+  },
+  {
+    "path": "lib/tax/sale-totals.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/pos/order-totals.ts",
+    "sha256": "6df87262e1a2f3911d942f4fa809f2f40cf5e739610fa7dcdd4a24629f888d60"
+  },
+  {
+    "path": "lib/tax/tax-engine.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/tax/tax-engine.ts",
+    "sha256": "cfcc50ccc8ddada6f24668485fd0ceec85be49bd8af3c13beea77a40faefde14"
+  },
+  {
+    "path": "lib/tax/tax-resolution.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/tax/tax-rates.ts",
+    "sha256": "d3a614d24424a0f488f347c0bbd95ab1f5032a6fe9d5899a5c59f8069f9258da"
+  },
+  {
+    "path": "lib/utils.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/utils.ts",
+    "sha256": "cc473c9528619c1d97d52acc8086f8dcc299d69d83bc77a85e757fd1261337f9"
+  },
+  {
+    "path": "lib/validations/auth.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:lib/validations/auth.ts",
+    "sha256": "b4f46980064972f63fcc3e832a6c07b09508ec28708f04530cabbb4c3b6bd7c9"
+  },
+  {
+    "path": "next.config.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:next.config.ts",
+    "sha256": "8bb32258b928864d622d6518bd286457cafe95cfb0ab4025d1e53d538053f9b9"
+  },
+  {
+    "path": "pnpm-workspace.yaml",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:pnpm-workspace.yaml",
+    "sha256": "a435d81bf39b6cf1ac89d7a77f7a02b63582d62ce07de8a933ae067658e825ed"
+  },
+  {
+    "path": "postcss.config.mjs",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:postcss.config.mjs",
+    "sha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde"
+  },
+  {
+    "path": "providers/app-providers.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:providers/app-providers.tsx",
+    "sha256": "dd1d90945af5cbeda68b11eb8d2ae7fc19c517196c5eab32cc2b18f72c86dce4"
+  },
+  {
+    "path": "providers/app-settings-provider.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:providers/app-settings-provider.tsx",
+    "sha256": "3e4f7235c02015dddd7ca67ebeb25ab7040503759388af37fc51287f33c40547"
+  },
+  {
+    "path": "providers/currency-provider.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:providers/currency-provider.tsx",
+    "sha256": "c01225ab90c79ab21650bcd1d4526b46bd400dcd1cbd375d6091719d23e3e77b"
+  },
+  {
+    "path": "providers/language-provider.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:providers/language-provider.tsx",
+    "sha256": "dc15e13e7379757ae07e293fcf7ddc187c9e68fba01284ee6317d0abc02073f0"
+  },
+  {
+    "path": "providers/theme-provider.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:providers/theme-provider.tsx",
+    "sha256": "e92fe9d859d0c4ea26c5f31a93c6dc14e172cabde2a7de96b998097097a71889"
+  },
+  {
+    "path": "proxy.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:proxy.ts",
+    "sha256": "04af83d9b667a5ca676cde94f72f9e54c71cc6aad0aa9c4ac2b26d0c73a0a057"
+  },
+  {
+    "path": "public/fonts/inter/OFL.txt",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:public/fonts/inter/OFL.txt",
+    "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+  },
+  {
+    "path": "public/fonts/inter/inter-400.ttf",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:public/fonts/inter/inter-400.ttf",
+    "sha256": "a414b48aa577ef2c62ebb135341ddeef33ee26a4f5dc9f787f93c1aab08ebb50"
+  },
+  {
+    "path": "public/fonts/inter/inter-500.ttf",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:public/fonts/inter/inter-500.ttf",
+    "sha256": "f1738576525e86db1d5cf63a6c1b56e0a7e2a2898b499ac93db95f2e7a9f9cd5"
+  },
+  {
+    "path": "public/fonts/inter/inter-600.ttf",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:public/fonts/inter/inter-600.ttf",
+    "sha256": "f30e9d2574c3bec5144347ff965f9841c8f06857f0b7383000f8c9489a161841"
+  },
+  {
+    "path": "public/fonts/inter/inter-700.ttf",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:public/fonts/inter/inter-700.ttf",
+    "sha256": "c1c6ba111e8d04d392b741d194ab548186ec3c006ed7cc134be0525402520339"
+  },
+  {
+    "path": "public/sw.js",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:public/sw.js",
+    "sha256": "1c746ed585ec243c0d1b7f9f92d1989ab3f030ebfa2caecf8ab621445a66e457"
+  },
+  {
+    "path": "scripts/check-dynamic-chunks.mjs",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:scripts/check-dynamic-chunks.mjs",
+    "sha256": "4370cabd25362e8de7d1dd877920ef2aad088da8fb0ffa44c74b3bbc3cc98b4a"
+  },
+  {
+    "path": "scripts/i18n/check-locales.mjs",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:scripts/i18n/check-locales.mjs",
+    "sha256": "b9568e585256aed83a4cea0ee72196ed2d7559f8364b2c542cc09a8561ace20b"
+  },
+  {
+    "path": "scripts/i18n/messages.mjs",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:scripts/i18n/messages.mjs",
+    "sha256": "75624a09f1d5622ac7c04f25cc5f3dd9b6bb8d5e4289142cde7964bbf0b1e882"
+  },
+  {
+    "path": "scripts/migrate.mjs",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:scripts/migrate.mjs",
+    "sha256": "f5f490a334a0768176bf96c151747b4f78ada9adac9192561138e306d41faad6"
+  },
+  {
+    "path": "scripts/migrations.mjs",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:scripts/migrations.mjs",
+    "sha256": "3eaaa7ed5c4c2267acef4fe9e5c05127829b28b37fd84411d6797a1b05014f93"
+  },
+  {
+    "path": "scripts/reset.mjs",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:scripts/reset.mjs",
+    "sha256": "68c93d907275e8f4e4addc67c4e80e5666bd6d7794916d3ef6ac11e2827a58ba"
+  },
+  {
+    "path": "stores/app-settings.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:stores/app-settings.ts",
+    "sha256": "be08571abaf9533b7f0788a216ee1fdb57b0065d14ceec56b6c7509c3c617639"
+  },
+  {
+    "path": "tests/activity-log-auth-events.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/activity-log-auth-events.test.ts",
+    "sha256": "c4b1f7273d49a8092367aac9fda91d00ebbd220da86e09008e1ee313b428a556"
+  },
+  {
+    "path": "tests/activity-log-auth-plugin.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/activity-log-auth-plugin.test.ts",
+    "sha256": "84287116b052f79b06104f74e0f3e560a21d826e3aba37e4bf1518a58ca4c42b"
+  },
+  {
+    "path": "tests/activity-log-better-auth-order.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/activity-log-better-auth-order.test.ts",
+    "sha256": "b88e5166326c00a99c21579c840c397f57693883581cc711c530126df0c7959d"
+  },
+  {
+    "path": "tests/activity-log-data-table.test.tsx",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:tests/activity-log-data-table.test.tsx",
+    "sha256": "bffe7530e2506ffc3e6d54a4ba8c18d4faa863ae3a834647fcee9c6b76fdee15"
+  },
+  {
+    "path": "tests/activity-log-date-time.test.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:tests/activity-log-date-time.test.ts",
+    "sha256": "fcd225ddef83c78b37d43cb0cfef8d4dcb3114c604f3d36043d4422dc7a0ebc4"
+  },
+  {
+    "path": "tests/activity-log-detail-sheet.test.tsx",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:tests/activity-log-detail-sheet.test.tsx",
+    "sha256": "4eebda1f587d453d7b93cd0c8af1d18178d2168d5efd3366c7c83e01b4e44413"
+  },
+  {
+    "path": "tests/activity-log-diff.test.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:tests/activity-log-diff.test.ts",
+    "sha256": "6bdfafa791f8854b21e15a0159ca8ee440f382a122911ec188506c9aeb7d2975"
+  },
+  {
+    "path": "tests/activity-log-labels.test.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:tests/activity-log-labels.test.ts",
+    "sha256": "b647bb9b4006fb0eca309cae07f11b193ebaf401c60ae4da5c3770e460307777"
+  },
+  {
+    "path": "tests/activity-log-list-view.test.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:tests/activity-log-list-view.test.ts",
+    "sha256": "a3b1485f008f2f8c42fe5e856b8efab92cfe3accaa831cfb05241f9ab4014ffc"
+  },
+  {
+    "path": "tests/activity-log-list.test.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:tests/activity-log-list.test.ts",
+    "sha256": "73b29339b5e3b95484d69bf4a55de99b879fbb322f005cc07b95e3bc7ec51520"
+  },
+  {
+    "path": "tests/activity-log-pages.test.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:tests/activity-log-pages.test.ts",
+    "sha256": "a9b921563761614c96efcc94006d56a5e2c3e6a13ac398f2d3b069bb6df13d7c"
+  },
+  {
+    "path": "tests/activity-log-resource-links.test.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:tests/activity-log-resource-links.test.ts",
+    "sha256": "d2fa20498394a83acec94871879678c75fd25484cbad31319fdd5df8b2498ff9"
+  },
+  {
+    "path": "tests/api-errors-internal.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/api-errors-internal.test.ts",
+    "sha256": "f442f95d4d6d549fad910821a96277eaaed9c6f9ac6b67e89e20414e2aefb497"
+  },
+  {
+    "path": "tests/appearance-colors.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/appearance-colors.test.ts",
+    "sha256": "cf73eb717581e3920c39278bdacb6ed7147715463b5ab856898b21950760947a"
+  },
+  {
+    "path": "tests/audit-redaction.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/audit-redaction.test.ts",
+    "sha256": "322689e1ab9e09c69432357b03ba634097bfc05e3ed1d1cba695a3b40e5ec657"
+  },
+  {
+    "path": "tests/audit-system-actor.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/audit-system-actor.test.ts",
+    "sha256": "a5cc8b0e1e227ce63909607f8043b2ab26571b52d0f4930a83e3a793365f7775"
+  },
+  {
+    "path": "tests/auth-error-message.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/auth-error-message.test.ts",
+    "sha256": "873a8ea72275c2aa18f417b058218874b1aafb8e1697a755b1b526abc05b108e"
+  },
+  {
+    "path": "tests/auth-hardening.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/auth-hardening.test.ts",
+    "sha256": "773fa6925c5229d3cf286aa00019cc58fd62b8cddb00dd149d7433884741ae3e"
+  },
+  {
+    "path": "tests/auth-request-body.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/auth-request-body.test.ts",
+    "sha256": "e251022cdb6cb5ddfa221c39a8bd80ec3e115946d6ba00c2c4cc9f42f7418bb2"
+  },
+  {
+    "path": "tests/barcode-standards.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/barcode-standards.test.ts",
+    "sha256": "2b72a075e1e323f8e4d531bcf13e086fcd022060e4a79c96c107678b3d13a8f6"
+  },
+  {
+    "path": "tests/brand.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/brand.test.ts",
+    "sha256": "db9f7f72785022b94daf82f1c7ab2e83e6b7d13d4a972a925215d06a572d0443"
+  },
+  {
+    "path": "tests/catalog-csv.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/catalog-csv.test.ts",
+    "sha256": "e79d6511fa1aaed4eb0998b1cb6c955b038a06528e3e1ccebb33fc985b2dd413"
+  },
+  {
+    "path": "tests/change-password-policy.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/change-password-policy.test.ts",
+    "sha256": "9e2adfa9062319ba917228a3a341b90167ca9b4b9cb665e78ab08b3f3fdc67a4"
+  },
+  {
+    "path": "tests/client-ip.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/client-ip.test.ts",
+    "sha256": "15bc2e44ac80d3e5b9d80662161f4e44a85e771993b2ba11fa85aa62f08639b4"
+  },
+  {
+    "path": "tests/confirmation-dialog.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/confirmation-dialog.test.tsx",
+    "sha256": "0dc0bb015b014cfbc69844e6065edfa8a054fbd5120cc9eb4181ba43755c1a58"
+  },
+  {
+    "path": "tests/cron-health.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/cron-health.test.ts",
+    "sha256": "a624a512e36e306154ce4fdfcbb0fa118ac7efbf47d4cbfedff862835c1cc400"
+  },
+  {
+    "path": "tests/customer-import-format.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/customer-import-format.test.ts",
+    "sha256": "61fbc41d74ec89a64155a0e2ed8b59f8483aaa98733182a55d7f036e4f5adfed"
+  },
+  {
+    "path": "tests/customers-services.pg.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/pos-customers.test.ts",
+    "sha256": "cfe048eef2da8da55c42c60371ed6d5c78c0f6991c7cbce9f08f8dd598afd390"
+  },
+  {
+    "path": "tests/dashboard-preferences.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/dashboard-preferences.test.ts",
+    "sha256": "b840b7e6160a9bc0a3ff908801661552719fde1fcfc29233fc6b2cfe7c728987"
+  },
+  {
+    "path": "tests/data-table-date-filter.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/data-table-date-filter.test.tsx",
+    "sha256": "189c6116206614bf37e40a43c39d401b3c1c79d336da09428bed8d0ab30d0858"
+  },
+  {
+    "path": "tests/date-filter.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/date-filter.test.ts",
+    "sha256": "9d040023a9a5de0605272fa4c4a4847ad166f34d013bd9d24f01bc9031e53dcb"
+  },
+  {
+    "path": "tests/delivery-log-groups.test.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:tests/delivery-log-groups.test.ts",
+    "sha256": "8a85f18fbf989cd52bcdaa3870a6de32227be1e6f8cd03a4f22d01be254a89c8"
+  },
+  {
+    "path": "tests/delivery-log-table.test.tsx",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:tests/delivery-logs.test.tsx",
+    "sha256": "1576716ed255f41ebb857969332da1a192891c4fa5947641fb8c12883edd4fa4"
+  },
+  {
+    "path": "tests/demo-mode-policy.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/demo-mode-policy.test.ts",
+    "sha256": "9252ac7dcdfebc87d7f4073ad40920352e99ae174a31d2ce0b58b8965ea71db4"
+  },
+  {
+    "path": "tests/direct-upload.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/direct-upload.test.ts",
+    "sha256": "27e18c178754f0d6979a38ab743553ab4262629195eb163395d253a30d18834b"
+  },
+  {
+    "path": "tests/email-settings-status.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/email-settings-status.test.ts",
+    "sha256": "b623d931fdc0cecc19510599d53f3e43523648411b577f52f8e5b94702a9981c"
+  },
+  {
+    "path": "tests/email-settings-tab.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/email-settings-tab.test.tsx",
+    "sha256": "ebb8c8c67211e48a8104ee7e03967afb31c57e8be3d47aca05968e81a66530b5"
+  },
+  {
+    "path": "tests/email-smtp-config.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/email-smtp-config.test.ts",
+    "sha256": "13c4616cc4de761243f180b244867800a30ed8a8e0e4afdf5c8155a98d7de978"
+  },
+  {
+    "path": "tests/email-smtp-hints.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/email-smtp-hints.test.ts",
+    "sha256": "09ea3f0f3fcb08d13813eddb967adcff8482d1198ca861ee7b432c36bd961887"
+  },
+  {
+    "path": "tests/email-test-send.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/email-test-send.test.ts",
+    "sha256": "ac44c07e22470c8a73c4649779f76480a9d567bdd4365bbd40bc38a2bfcccabc"
+  },
+  {
+    "path": "tests/expense-receipts.test.ts",
+    "from": "storify@90bb016efee996948383fd2d782cef9c31fb1324:tests/expense-receipts.test.ts",
+    "sha256": "03ae5c7b73d68564f567a405836316312eb7754a18eb009717eab4c89c55f17c"
+  },
+  {
+    "path": "tests/expense-schedule.test.ts",
+    "from": "storify@90bb016efee996948383fd2d782cef9c31fb1324:tests/expense-schedule.test.ts",
+    "sha256": "077e0a434205054c9980d881bd06c1881fa65901f4b3fe7d48b5f3308e03fed1"
+  },
+  {
+    "path": "tests/general-settings-language.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/general-settings-language.test.tsx",
+    "sha256": "6d0fec4220105aae4e235df6a245b2d6c0af451445ae5598b2a2dbb12968169a"
+  },
+  {
+    "path": "tests/helpers/webp-switch.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/helpers/webp-switch.ts",
+    "sha256": "a3970f262cead47017b86254b62eaf014f57ad3cb82fabca31ae351957066d13"
+  },
+  {
+    "path": "tests/install-handoff.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/install-handoff.test.tsx",
+    "sha256": "408283eb4b3db9841e32a934c2ec6fded6beb99892a97bcdcb80d9d9e78228c7"
+  },
+  {
+    "path": "tests/install-license.test.ts",
+    "from": "storify@cde929621483254d9acd3c005612bb1c89674443:tests/install-license.test.ts",
+    "sha256": "999ef2b44f20b48cb8d9d0d0a875ccef93565682029afcbd638d3b5b0ed20994"
+  },
+  {
+    "path": "tests/install-proxy-snapshot.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/install-proxy-snapshot.test.ts",
+    "sha256": "930f03890da910ec2f9277f0cc7d549c548bc1106187f115727d53a7af14f7f4"
+  },
+  {
+    "path": "tests/install-status-route.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/install-status-route.test.ts",
+    "sha256": "bc428aeee0c877679a98e57ac39704cc200df21869dcbf1ccc5a0e59de981f9d"
+  },
+  {
+    "path": "tests/install-token.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/install-token.test.ts",
+    "sha256": "92ac35656f760c7834a9e673a2c6f079c97d05a43ff3a875734d5b87dc59aa2d"
+  },
+  {
+    "path": "tests/install-wizard.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/install-wizard.test.ts",
+    "sha256": "96924f651be8ff3561479c95d719b7e3c291dc1e361ffbb8207276d91b5cddb3"
+  },
+  {
+    "path": "tests/live-resource.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/live-resource.test.tsx",
+    "sha256": "08c6c732948ac0cdfa09d31fbfe35461bdf72f61c488809f3ea6428c92175942"
+  },
+  {
+    "path": "tests/locale-cookie.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/locale-cookie.test.tsx",
+    "sha256": "4a256f4df771decbf15eb0be0af969f41796f399d53d671c5d1b592e1fce1c4a"
+  },
+  {
+    "path": "tests/locale-prefix.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/locale-prefix.test.ts",
+    "sha256": "92a0d988e3546b4aff004404a08e98fd8194d4dc5c41277c6513cb459020179e"
+  },
+  {
+    "path": "tests/locale-proxy.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/locale-proxy.test.ts",
+    "sha256": "9a6862791095001cf3b3feb69eaecbd71b50bde4451d9615f4afccf5ee67735a"
+  },
+  {
+    "path": "tests/login-lockout.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/login-lockout.test.ts",
+    "sha256": "78b35b480b74c116235b73760455f7125e0bb59da0972d0aacfa58e5718c49b6"
+  },
+  {
+    "path": "tests/loyalty-rules.test.ts",
+    "from": "storify@1e93977e1440b95b9671e6700a1fbd12a088ef5c:tests/customer-loyalty.test.ts",
+    "sha256": "4db5d2be77d78dd59d2e90599955f612ea686ad08dd882cdc6b5c0e457e68c92"
+  },
+  {
+    "path": "tests/media-delete-authority.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/media-delete-authority.test.ts",
+    "sha256": "1488768d623a0ab89db0298303d834ecb7c0d46fb25e343b6ea48160371518ba"
+  },
+  {
+    "path": "tests/media-library.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/media-library.test.ts",
+    "sha256": "788987dd30154f96294c864cef6aa6a5d1179f0910441e9f089e101821c7b678"
+  },
+  {
+    "path": "tests/media-upload-file.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/media-upload-file.test.ts",
+    "sha256": "6fac882b6a635f6b59a70fae9684a23c78c1121a091559320f09a45fdaf7ef79"
+  },
+  {
+    "path": "tests/media-upload-webp.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/media-upload-webp.test.ts",
+    "sha256": "2fdec2298147eccbc98feef63c429d16e6242cb387b01a1d022b39b9296cb204"
+  },
+  {
+    "path": "tests/media-uploader-library.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/media-uploader-library.test.tsx",
+    "sha256": "3910661d2140dc20c315ebb13cb1a8c78a7a0d17be8eb73c5788e906ba6148eb"
+  },
+  {
+    "path": "tests/media-uploader-multi-upload.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/media-uploader-multi-upload.test.tsx",
+    "sha256": "bb42005403f9c1807fb3b41fdce720d91b6ecfdb2a521ac58c6d680712298400"
+  },
+  {
+    "path": "tests/migrations-registry.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/migrations-registry.test.ts",
+    "sha256": "e7e80fac9bb58a2fe3ea1d66ee36df02cb64a31be5ad8ac9c70e844c115fefde"
+  },
+  {
+    "path": "tests/money-rounding.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/money-rounding.test.ts",
+    "sha256": "be57a3e386fe6276ba3507158271f9cef9121ba83dc751f81673726b0cade1b1"
+  },
+  {
+    "path": "tests/number-input.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/number-input.test.tsx",
+    "sha256": "fbce40e6380f4083c23fb10cfe21173e1f6ebaee8a5dbd11ba686e83a595a9df"
+  },
+  {
+    "path": "tests/page-cache-handler.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/page-cache-handler.test.ts",
+    "sha256": "286f1d3d900e8e6811369c5ad77af672631851be41f789c4b0eade52d1ad5c3e"
+  },
+  {
+    "path": "tests/password-pages-refusal.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/password-pages-refusal.test.tsx",
+    "sha256": "964b99b1e3dae2f5cda19a9aa4c69963fac4fe29e01349705d6952c8842442db"
+  },
+  {
+    "path": "tests/password-reset-consume.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/password-reset-consume.test.ts",
+    "sha256": "05c42a97a1ea4fd9a57886f35cc95f29fd09ad31654f3b9fa8aa2bc00d72471e"
+  },
+  {
+    "path": "tests/pos-operator.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/pos-operator.test.ts",
+    "sha256": "1b2dc19064f4d171e4e4903a9802a57988fc034a67857195d6d54a33eddd53d7"
+  },
+  {
+    "path": "tests/post-login-destination.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/post-login-destination.test.ts",
+    "sha256": "0477c0ecf970aab21f26345f8f0a502fad9e6df920c37d1f9692db6b2e37ffea"
+  },
+  {
+    "path": "tests/product-category-picker.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/product-category-picker.test.tsx",
+    "sha256": "4ce63555b89469f70180c5280c047458ba332241ae93addfa861b9dab5d7fb1a"
+  },
+  {
+    "path": "tests/product-form-enter-submit.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/product-form-enter-submit.test.tsx",
+    "sha256": "187549d61a33a34c3e1f654afc9c0d2581f8b14d077594f87d5b01dd7bac2f04"
+  },
+  {
+    "path": "tests/products-variants-manager.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/variants-manager.test.ts",
+    "sha256": "61f97235ae49d42510ae7070a642dbfbb9daed88c0239060f5c97c9529875ec4"
+  },
+  {
+    "path": "tests/pwa-icons.test.ts",
+    "from": "storify@549d69012c45097ff822ab83414bb6586bf5ea2a:tests/pwa-icons.test.ts",
+    "sha256": "cbc2241d9d8c37ab81e4e38b2269d85119dcbe143b01ae76821a5c26ecabfd40"
+  },
+  {
+    "path": "tests/rate-limit-message.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/rate-limit-message.test.ts",
+    "sha256": "ab5d0c4340a116b0923f2f9868dc82855640c385cc521311887920844bd97121"
+  },
+  {
+    "path": "tests/sales-flow.pg.test.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:tests/pos-register-session.test.ts",
+    "sha256": "b66b74587af607c52aa83cbcd945529b9dab3f49a7631275fbbb66260721508a"
+  },
+  {
+    "path": "tests/sales-routes.pg.test.ts",
+    "from": "storify@de72508e56510707fe52331fe8aca50581c95186:tests/pos-orders-route-replay.test.ts",
+    "sha256": "968ce18af33be9b452d7fbfb78c170a1b68861fbe1f02fb2974f31dded571802"
+  },
+  {
+    "path": "tests/sanitize-settings.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/sanitize-settings.test.ts",
+    "sha256": "e4e51a521409275d9826550c3de36259f27518dd9bcb8d9434e0e09ebec4b112"
+  },
+  {
+    "path": "tests/searchable-select-matching.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/searchable-select-matching.test.tsx",
+    "sha256": "9bbe5f08974d07a0bc19977191d280759d33613573a54a622d4e37d8521edbb2"
+  },
+  {
+    "path": "tests/security-settings-limits.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/security-settings-limits.test.ts",
+    "sha256": "235e05409826220f007c0a515f412222ee8a3c85aff3913b35ebe7a5d67b072b"
+  },
+  {
+    "path": "tests/session-revocation.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/session-revocation.test.ts",
+    "sha256": "a934cab8b359b9fb5f8860812c99cecc13eb487a0c99b724bb0801fbfd39938f"
+  },
+  {
+    "path": "tests/settings-dirty.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/admin-settings-dirty.test.ts",
+    "sha256": "aa359174b4b0afc2c421191ffdfe4ef427ffc506bc5d8b975f7225f2f5f5937d"
+  },
+  {
+    "path": "tests/settings-keep-edits.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/admin-settings-keep-edits.test.tsx",
+    "sha256": "a41b52eb0ac6d2cbc842ec979561b26e51ff4ffbf8260ab44ea26550de7cbb0b"
+  },
+  {
+    "path": "tests/settings-nav.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/admin-settings-nav.test.ts",
+    "sha256": "9be277fd5d52ddc8b756923f8ec9b807d46d12b1ba45747da952ef1994da07b6"
+  },
+  {
+    "path": "tests/settings-section-registry.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/settings-section-registry.test.ts",
+    "sha256": "481cdf7332871adaeb85840df2603f4a574c4e3f94d8696f683d567ed2b6c11b"
+  },
+  {
+    "path": "tests/settings-section-versions.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/settings-section-versions.test.ts",
+    "sha256": "bfb44d8d9a7956fab5370375c12368ffa8f55c7585739c797c5d97030c8c8fb1"
+  },
+  {
+    "path": "tests/settings-single-read.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/settings-single-read.test.ts",
+    "sha256": "2786f4fbff62227aa7d18248cd2fed0033016b43f02f55ac6c3faffaf1d8d670"
+  },
+  {
+    "path": "tests/sms-format.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/sms-format.test.ts",
+    "sha256": "2237a9b0968c274cd284ce61b7b04125e48487e34da73c4e1fb14223385fcd05"
+  },
+  {
+    "path": "tests/sms-phone.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/sms-phone.test.ts",
+    "sha256": "8907a97ec553cbd870b34ebcbb1bcf3b6b7f08554576fe3d7a013a927d7f108e"
+  },
+  {
+    "path": "tests/sms-settings-tab.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/sms-settings-tab.test.tsx",
+    "sha256": "22731bc8b15a63b66d07c22f44a65cf2afbfd31a8bb75303d37f5a0cf6a39ce6"
+  },
+  {
+    "path": "tests/sms-settings.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/sms-settings.test.ts",
+    "sha256": "5472a0dfe220d466da276acf18a0036c57d0b2a9947a975e86d5d884918983b9"
+  },
+  {
+    "path": "tests/sms-text.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/sms-text.test.ts",
+    "sha256": "2edc178afe68b70bc808b6a14b13827aa9567a05813d4ea113cf55271d874c4f"
+  },
+  {
+    "path": "tests/sms-twilio.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/sms-twilio.test.ts",
+    "sha256": "4eff86f6901fe9ffc47ffd1f3acc9fbe36795e1636e81cdad3891e19fdcba4f4"
+  },
+  {
+    "path": "tests/storage-credential-blocks.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/storage-credential-blocks.test.ts",
+    "sha256": "9186f1146a0cf4ab00384f4ef9c57d57792d0d386bd744472f36ee9da8387a47"
+  },
+  {
+    "path": "tests/storage-key.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/storage-key.test.ts",
+    "sha256": "b94b6543b10d690ce2bb70bd6b3515da58456238101041fbb17fd428d39b4ef3"
+  },
+  {
+    "path": "tests/storage-public-url.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/storage-public-url.test.ts",
+    "sha256": "2dbbea9af13e96f82a4fefca4433cc8b1d7674d0da0ce05a1e8bd3dc61802712"
+  },
+  {
+    "path": "tests/storage-settings-draft.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/storage-settings-draft.test.tsx",
+    "sha256": "bf1eec35989e67edfa6530edc17aa3488d1e2555bdae9e4f5abdefa59d30c9c6"
+  },
+  {
+    "path": "tests/storage-settings-status.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/storage-settings-status.test.ts",
+    "sha256": "ee421ad71b32bb66001813b13669c4408ea9586cf57beff0312f6db06f57f6f7"
+  },
+  {
+    "path": "tests/storage-setup-guide.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/storage-setup-guide.test.tsx",
+    "sha256": "7dc3b205d022a4dd2d3c949b1c37fa1a59cd4996a177639633a137b0fa4f5d68"
+  },
+  {
+    "path": "tests/storage-uploads.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/storage-uploads.test.ts",
+    "sha256": "eff79b724c3a207f2a5c163aea67aa8ce4ef34731254929aaef268483a637c05"
+  },
+  {
+    "path": "tests/store-credit-rules.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/store-credit-r8.test.ts",
+    "sha256": "371f2e49b1b158b393cdf4ad21d1c7e14e846f187f95b20b00e8945f5ceed466"
+  },
+  {
+    "path": "tests/store-credit.pg.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/store-credit-ownership-db.test.ts",
+    "sha256": "6696642afed6ff64c1867bea32f5fd03a35431c1dd708eac2577a24795f9f31d"
+  },
+  {
+    "path": "tests/stubs/server-only.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/stubs/server-only.ts",
+    "sha256": "40902649cd5d04b2a7f74799701a34a15544fdaf06c991912e6affcf1c03a6d3"
+  },
+  {
+    "path": "tests/tax-model.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/tax-model.test.ts",
+    "sha256": "c377fe4368b1f35fdf5ccada671f6b8a6da4ade6143c1c8e9821c3fb7a071443"
+  },
+  {
+    "path": "tests/theme-mode.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/theme-mode.test.ts",
+    "sha256": "a8dba3c8422419380290ee0bf4e023bec8bb96eb1be22c431d7fbfad93d59662"
+  },
+  {
+    "path": "tests/transfer-rules.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/transfer-rules.test.ts",
+    "sha256": "16b76a14aefc414d8e066700a871e138fdf05853fe7bc105e83d2efd8d57f296"
+  },
+  {
+    "path": "tests/ui-data-slot.test.tsx",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/ui-data-slot.test.tsx",
+    "sha256": "c5386808660fbec8042a3e2d1b53e1cf1d21bb4ec28a159a35cce429cff05511"
+  },
+  {
+    "path": "tests/upload-routes-policy.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/upload-routes-policy.test.ts",
+    "sha256": "af236ea254fb6181aef1224146d2e4f368c59d82db8feb6ff788d21923988424"
+  },
+  {
+    "path": "tests/upload-vector.test.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tests/upload-vector.test.ts",
+    "sha256": "78e6f29400c03c85270ce3b02e3ab2f969b6947355aafe36ab63b9ae6787539d"
+  },
+  {
+    "path": "tsconfig.json",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:tsconfig.json",
+    "sha256": "81f861f2dbc6977c3fea2e803a1e98defb2608c80e4664c6260678fa7ada2aa7"
+  },
+  {
+    "path": "vitest.config.ts",
+    "from": "storify@bafdb06849f4aac7c7cee76d955f613c2690d701:vitest.config.ts",
+    "sha256": "d75b69aa9254e19ef6f2c2e775fee8c3525265e1d0c2a7bea1efe481b1577e3e"
+  }
+]

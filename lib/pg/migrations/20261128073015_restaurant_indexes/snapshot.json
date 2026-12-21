@@ -1,0 +1,204 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "b62f8e7e-58a9-4e51-8dd9-17241319d629",
+  "prevIds": [
+    "1defd952-bc0b-4740-bb31-21ee29e23253"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "settings",
+        "restaurant"
+      ],
+      "writes": [
+        "s|col|public.settings.restaurant",
+        "n|col|public.settings.restaurant",
+        "e|col|public.settings.restaurant"
+      ],
+      "reads": [
+        "n|tbl|public.settings",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_kitchen_item_sales",
+        "rst_kitchen_item_sales_sale_line_idx"
+      ],
+      "writes": [
+        "s|idx|public.rst_kitchen_item_sales_sale_line_idx",
+        "n|idx|public.rst_kitchen_item_sales_sale_line_idx",
+        "e|idx|public.rst_kitchen_item_sales_sale_line_idx",
+        "n|rel|public.rst_kitchen_item_sales_sale_line_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rst_kitchen_item_sales",
+        "n|sch|public",
+        "n|col|public.rst_kitchen_item_sales.sale_line_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_tabs",
+        "rst_tabs_table_idx"
+      ],
+      "writes": [
+        "s|idx|public.rst_tabs_table_idx",
+        "n|idx|public.rst_tabs_table_idx",
+        "e|idx|public.rst_tabs_table_idx",
+        "n|rel|public.rst_tabs_table_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tabs",
+        "n|sch|public",
+        "n|col|public.rst_tabs.table_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rst_tabs",
+        "rst_tabs_server_idx"
+      ],
+      "writes": [
+        "s|idx|public.rst_tabs_server_idx",
+        "n|idx|public.rst_tabs_server_idx",
+        "e|idx|public.rst_tabs_server_idx",
+        "n|rel|public.rst_tabs_server_idx"
+      ],
+      "reads": [
+        "n|tbl|public.rst_tabs",
+        "n|sch|public",
+        "n|col|public.rst_tabs.server_id"
+      ]
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "audit_logs"
+      ],
+      "writes": [
+        "s|ck|public.audit_logs.audit_logs_resource_check"
+      ],
+      "reads": [
+        "n|tbl|public.audit_logs",
+        "n|sch|public",
+        "n|col|public.audit_logs.resource",
+        "e|col|public.audit_logs.resource"
+      ],
+      "sqlHash": "ee598edd018290cf"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "settings",
+        "name": "restaurant",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_kitchen_item_sales",
+        "name": "rst_kitchen_item_sales_sale_line_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "sale_line_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tabs",
+        "name": "rst_tabs_table_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "table_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"table_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "rst_tabs",
+        "name": "rst_tabs_server_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "server_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"server_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"audit_logs\",\"audit_logs_resource_check\"]",
+      "set": {
+        "value": "\"resource\" in ('user', 'role', 'settings', 'session', 'location', 'register', 'unit', 'media', 'notification', 'product', 'category', 'sale', 'purchase', 'customer', 'supplier', 'inventory', 'transfer', 'payment', 'refund', 'expense', 'journal', 'account', 'fiscalPeriod', 'report', 'brand', 'taxRate', 'taxGroup', 'customerGroup', 'storeCredit', 'saleReturn', 'registerSession', 'loyalty', 'giftCard', 'customerReceipt', 'fundTransfer', 'openingBalance', 'openingDue', 'invoiceTemplate', 'fixedAsset', 'ownerMoney', 'loan', 'taxSettlement', 'quotation', 'employee', 'hrDepartment', 'employeeDocument', 'employeeNote', 'timeEntry', 'timesheet', 'hrShift', 'shiftTemplate', 'shiftSwap', 'leaveType', 'leaveRequest', 'leaveBalance', 'holiday', 'employeePay', 'payTemplate', 'commissionRule', 'payRun', 'payRunPayment', 'payrollLiabilityPayment', 'employeeAdvance', 'hrApproval', 'attendanceWaiver', 'variablePayType', 'variablePayEntry', 'bonusTemplate', 'taxYear', 'taxDeclaration', 'providentFund', 'gratuity', 'payChange', 'letterTemplate', 'employeeLetter', 'appraisalForm', 'appraisalCycle', 'appraisal', 'training', 'employeeTraining', 'jobOpening', 'candidate', 'openShift', 'availability', 'expenseClaim', 'campaign', 'messageTemplate', 'segment', 'automation', 'coupon', 'promotion', 'customerTask', 'customerFeedback', 'reportSchedule', 'stockSerial', 'restaurantTab', 'restaurantFloor', 'kitchenStation', 'modifierGroup')"
+      }
+    }
+  ]
+}

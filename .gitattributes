@@ -1,0 +1,57 @@
+# Left out of `git archive`, the CodeCanyon zip (docs/PACKAGING.md section 2).
+# The packaging checklist is the author's, not the buyer's.
+docs/PACKAGING.md export-ignore
+# So is the MongoDB → PostgreSQL migration plan.
+docs/POSTGRESQL_MIGRATION.md export-ignore
+docs/POSTGRESQL_IMPLEMENTATION.md export-ignore
+# So is the CRM / marketing plan (docs/CRM_PLAN.md, the author's tabs).
+docs/CRM_PLAN.md export-ignore
+# So is the combo plan (docs/COMBO_PLAN.md), the author's and the build tabs'.
+docs/COMBO_PLAN.md export-ignore
+# So are the author's plans (in Bengali) for modules not built yet.
+docs/HRM_PLAN.md export-ignore
+docs/HRM2_PLAN.md export-ignore
+docs/KIOSK_PLAN.md export-ignore
+docs/KIOSK_EXECUTION.md export-ignore
+docs/KIOSK_PROGRESS.md export-ignore
+docs/QUOTATION_PLAN.md export-ignore
+# So are the invoice template builder's port notes.
+docs/INVOICE_TEMPLATE_BUILDER.md export-ignore
+docs/invoice-builder/ export-ignore
+# So is everything of the 1.1 port from Posmic: its plan, context, resync and
+# UI-spec notes, the English-only string fragments (already merged into
+# locales/en.json) and the port's own tools and guards, with their tests. The
+# one tool that stays is the design check, which `pnpm check:slop` runs. No
+# shipped file may import one left out (tests/zip-contents.test.ts).
+docs/port-v1.1/ export-ignore
+scripts/port/** export-ignore
+scripts/port/design-slop-check.mjs -export-ignore
+scripts/i18n/merge-fragments.mjs export-ignore
+tests/port-guards.test.ts export-ignore
+tests/port-look-only.test.ts export-ignore
+tests/i18n-merge-fragments.test.ts export-ignore
+# So are the business-type port's notes: its plan and log (docs/CLOUD_PORT.md),
+# the type estimates copied from Posmic (in Bengali), the restaurant port's
+# hand-offs and the hotel port's lane notes and draft SQL. The hotel's cron note
+# stays: Hotel › Today and the night audit panel send the buyer to it.
+docs/CLOUD_PORT.md export-ignore
+docs/business-types/ export-ignore
+docs/handoff/ export-ignore
+docs/hotel-port/** export-ignore
+docs/hotel-port/cron.md -export-ignore
+# The port's provenance records (src-map/SOURCE.json, the 1.0 records, stays:
+# `pnpm source:verify` and tests/source-map.test.ts read it).
+src-map/POSMIC.json export-ignore
+src-map/posmic/ export-ignore
+# (scripts/seed-restaurant.mjs and its test stay: `pnpm seed:restaurant` runs it,
+# and it refuses any database but a local one.)
+# Any plan, brief or review file, wherever it sits (a name with no slash
+# matches in every folder).
+PLAN*.md export-ignore
+*_PLAN.md export-ignore
+*BRIEF*.md export-ignore
+*REVIEW*.md export-ignore
+
+# Generated migration SQL is checksumed by the project runner; it must not
+# acquire Windows CRLF line endings after it has been reviewed and applied.
+lib/pg/migrations/**/*.sql text eol=lf

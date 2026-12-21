@@ -1,0 +1,4446 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "5dc3da4f-42af-4c6f-be6c-09df421eab2a",
+  "prevIds": [
+    "13c25a55-f223-4283-b139-e362751bc0a8"
+  ],
+  "footprints": [
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "push_devices"
+      ],
+      "writes": [
+        "s|tbl|public.push_devices",
+        "n|tbl|public.push_devices",
+        "e|tbl|public.push_devices",
+        "n|rel|public.push_devices",
+        "n|type|public.push_devices",
+        "n|rel|public.push_devices_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "report_schedules"
+      ],
+      "writes": [
+        "s|tbl|public.report_schedules",
+        "n|tbl|public.report_schedules",
+        "e|tbl|public.report_schedules",
+        "n|rel|public.report_schedules",
+        "n|type|public.report_schedules",
+        "n|rel|public.report_schedules_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "stock_serial_events"
+      ],
+      "writes": [
+        "s|tbl|public.stock_serial_events",
+        "n|tbl|public.stock_serial_events",
+        "e|tbl|public.stock_serial_events",
+        "n|rel|public.stock_serial_events",
+        "n|type|public.stock_serial_events",
+        "n|rel|public.stock_serial_events_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "stock_serials"
+      ],
+      "writes": [
+        "s|tbl|public.stock_serials",
+        "n|tbl|public.stock_serials",
+        "e|tbl|public.stock_serials",
+        "n|rel|public.stock_serials",
+        "n|type|public.stock_serials",
+        "n|rel|public.stock_serials_pkey",
+        "n|rel|public.stock_serials_product_id_serial_key"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_feedback"
+      ],
+      "writes": [
+        "s|tbl|public.customer_feedback",
+        "n|tbl|public.customer_feedback",
+        "e|tbl|public.customer_feedback",
+        "n|rel|public.customer_feedback",
+        "n|type|public.customer_feedback",
+        "n|rel|public.customer_feedback_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_tasks"
+      ],
+      "writes": [
+        "s|tbl|public.customer_tasks",
+        "n|tbl|public.customer_tasks",
+        "e|tbl|public.customer_tasks",
+        "n|rel|public.customer_tasks",
+        "n|type|public.customer_tasks",
+        "n|rel|public.customer_tasks_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "promotions"
+      ],
+      "writes": [
+        "s|tbl|public.promotions",
+        "n|tbl|public.promotions",
+        "e|tbl|public.promotions",
+        "n|rel|public.promotions",
+        "n|type|public.promotions",
+        "n|rel|public.promotions_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "products",
+        "track_serials"
+      ],
+      "writes": [
+        "s|col|public.products.track_serials",
+        "n|col|public.products.track_serials",
+        "e|col|public.products.track_serials"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "products",
+        "warranty_months"
+      ],
+      "writes": [
+        "s|col|public.products.warranty_months",
+        "n|col|public.products.warranty_months",
+        "e|col|public.products.warranty_months"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "products",
+        "scale_code"
+      ],
+      "writes": [
+        "s|col|public.products.scale_code",
+        "n|col|public.products.scale_code",
+        "e|col|public.products.scale_code"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "due_reminders_off"
+      ],
+      "writes": [
+        "s|col|public.customers.due_reminders_off",
+        "n|col|public.customers.due_reminders_off",
+        "e|col|public.customers.due_reminders_off"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "loyalty_last_activity_at"
+      ],
+      "writes": [
+        "s|col|public.customers.loyalty_last_activity_at",
+        "n|col|public.customers.loyalty_last_activity_at",
+        "e|col|public.customers.loyalty_last_activity_at"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "portal_token_version"
+      ],
+      "writes": [
+        "s|col|public.customers.portal_token_version",
+        "n|col|public.customers.portal_token_version",
+        "e|col|public.customers.portal_token_version"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "customers",
+        "feedback_opt_out"
+      ],
+      "writes": [
+        "s|col|public.customers.feedback_opt_out",
+        "n|col|public.customers.feedback_opt_out",
+        "e|col|public.customers.feedback_opt_out"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "coupons",
+        "exclude_promoted"
+      ],
+      "writes": [
+        "s|col|public.coupons.exclude_promoted",
+        "n|col|public.coupons.exclude_promoted",
+        "e|col|public.coupons.exclude_promoted"
+      ],
+      "reads": [
+        "n|tbl|public.coupons",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "push_devices",
+        "push_devices_endpoint_key"
+      ],
+      "writes": [
+        "s|idx|public.push_devices_endpoint_key",
+        "n|idx|public.push_devices_endpoint_key",
+        "e|idx|public.push_devices_endpoint_key",
+        "n|rel|public.push_devices_endpoint_key"
+      ],
+      "reads": [
+        "n|tbl|public.push_devices",
+        "n|sch|public",
+        "n|col|public.push_devices.endpoint"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "push_devices",
+        "push_devices_user_id_is_active_idx"
+      ],
+      "writes": [
+        "s|idx|public.push_devices_user_id_is_active_idx",
+        "n|idx|public.push_devices_user_id_is_active_idx",
+        "e|idx|public.push_devices_user_id_is_active_idx",
+        "n|rel|public.push_devices_user_id_is_active_idx"
+      ],
+      "reads": [
+        "n|tbl|public.push_devices",
+        "n|sch|public",
+        "n|col|public.push_devices.user_id",
+        "n|col|public.push_devices.is_active"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "push_devices",
+        "push_devices_session_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.push_devices_session_id_idx",
+        "n|idx|public.push_devices_session_id_idx",
+        "e|idx|public.push_devices_session_id_idx",
+        "n|rel|public.push_devices_session_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.push_devices",
+        "n|sch|public",
+        "n|col|public.push_devices.session_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "report_schedules",
+        "report_schedules_is_active_hour_idx"
+      ],
+      "writes": [
+        "s|idx|public.report_schedules_is_active_hour_idx",
+        "n|idx|public.report_schedules_is_active_hour_idx",
+        "e|idx|public.report_schedules_is_active_hour_idx",
+        "n|rel|public.report_schedules_is_active_hour_idx"
+      ],
+      "reads": [
+        "n|tbl|public.report_schedules",
+        "n|sch|public",
+        "n|col|public.report_schedules.is_active",
+        "n|col|public.report_schedules.hour"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "products",
+        "products_scale_code_key"
+      ],
+      "writes": [
+        "s|idx|public.products_scale_code_key",
+        "n|idx|public.products_scale_code_key",
+        "e|idx|public.products_scale_code_key",
+        "n|rel|public.products_scale_code_key"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.products.scale_code"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customers",
+        "customers_loyalty_last_activity_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.customers_loyalty_last_activity_at_idx",
+        "n|idx|public.customers_loyalty_last_activity_at_idx",
+        "e|idx|public.customers_loyalty_last_activity_at_idx",
+        "n|rel|public.customers_loyalty_last_activity_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.customers.loyalty_last_activity_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "stock_serial_events",
+        "stock_serial_events_serial_id_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.stock_serial_events_serial_id_at_idx",
+        "n|idx|public.stock_serial_events_serial_id_at_idx",
+        "e|idx|public.stock_serial_events_serial_id_at_idx",
+        "n|rel|public.stock_serial_events_serial_id_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.stock_serial_events",
+        "n|sch|public",
+        "n|col|public.stock_serial_events.serial_id",
+        "n|col|public.stock_serial_events.at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "stock_serial_events",
+        "stock_serial_events_ref_type_ref_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.stock_serial_events_ref_type_ref_id_idx",
+        "n|idx|public.stock_serial_events_ref_type_ref_id_idx",
+        "e|idx|public.stock_serial_events_ref_type_ref_id_idx",
+        "n|rel|public.stock_serial_events_ref_type_ref_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.stock_serial_events",
+        "n|sch|public",
+        "n|col|public.stock_serial_events.ref_type",
+        "n|col|public.stock_serial_events.ref_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "stock_serials",
+        "stock_serials_serial_idx"
+      ],
+      "writes": [
+        "s|idx|public.stock_serials_serial_idx",
+        "n|idx|public.stock_serials_serial_idx",
+        "e|idx|public.stock_serials_serial_idx",
+        "n|rel|public.stock_serials_serial_idx"
+      ],
+      "reads": [
+        "n|tbl|public.stock_serials",
+        "n|sch|public",
+        "n|col|public.stock_serials.serial"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "stock_serials",
+        "stock_serials_serial2_idx"
+      ],
+      "writes": [
+        "s|idx|public.stock_serials_serial2_idx",
+        "n|idx|public.stock_serials_serial2_idx",
+        "e|idx|public.stock_serials_serial2_idx",
+        "n|rel|public.stock_serials_serial2_idx"
+      ],
+      "reads": [
+        "n|tbl|public.stock_serials",
+        "n|sch|public",
+        "n|col|public.stock_serials.serial2"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "stock_serials",
+        "stock_serials_location_id_status_idx"
+      ],
+      "writes": [
+        "s|idx|public.stock_serials_location_id_status_idx",
+        "n|idx|public.stock_serials_location_id_status_idx",
+        "e|idx|public.stock_serials_location_id_status_idx",
+        "n|rel|public.stock_serials_location_id_status_idx"
+      ],
+      "reads": [
+        "n|tbl|public.stock_serials",
+        "n|sch|public",
+        "n|col|public.stock_serials.location_id",
+        "n|col|public.stock_serials.status"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "stock_serials",
+        "stock_serials_flagged_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.stock_serials_flagged_at_idx",
+        "n|idx|public.stock_serials_flagged_at_idx",
+        "e|idx|public.stock_serials_flagged_at_idx",
+        "n|rel|public.stock_serials_flagged_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.stock_serials",
+        "n|sch|public",
+        "n|col|public.stock_serials.flagged_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customer_feedback",
+        "customer_feedback_sale_id_key"
+      ],
+      "writes": [
+        "s|idx|public.customer_feedback_sale_id_key",
+        "n|idx|public.customer_feedback_sale_id_key",
+        "e|idx|public.customer_feedback_sale_id_key",
+        "n|rel|public.customer_feedback_sale_id_key"
+      ],
+      "reads": [
+        "n|tbl|public.customer_feedback",
+        "n|sch|public",
+        "n|col|public.customer_feedback.sale_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customer_feedback",
+        "customer_feedback_customer_id_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.customer_feedback_customer_id_at_idx",
+        "n|idx|public.customer_feedback_customer_id_at_idx",
+        "e|idx|public.customer_feedback_customer_id_at_idx",
+        "n|rel|public.customer_feedback_customer_id_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customer_feedback",
+        "n|sch|public",
+        "n|col|public.customer_feedback.customer_id",
+        "n|col|public.customer_feedback.at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customer_feedback",
+        "customer_feedback_location_id_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.customer_feedback_location_id_at_idx",
+        "n|idx|public.customer_feedback_location_id_at_idx",
+        "e|idx|public.customer_feedback_location_id_at_idx",
+        "n|rel|public.customer_feedback_location_id_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customer_feedback",
+        "n|sch|public",
+        "n|col|public.customer_feedback.location_id",
+        "n|col|public.customer_feedback.at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customer_tasks",
+        "customer_tasks_open_source_key"
+      ],
+      "writes": [
+        "s|idx|public.customer_tasks_open_source_key",
+        "n|idx|public.customer_tasks_open_source_key",
+        "e|idx|public.customer_tasks_open_source_key",
+        "n|rel|public.customer_tasks_open_source_key"
+      ],
+      "reads": [
+        "n|tbl|public.customer_tasks",
+        "n|sch|public",
+        "n|col|public.customer_tasks.source",
+        "n|col|public.customer_tasks.source_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customer_tasks",
+        "customer_tasks_assigned_to_status_due_on_idx"
+      ],
+      "writes": [
+        "s|idx|public.customer_tasks_assigned_to_status_due_on_idx",
+        "n|idx|public.customer_tasks_assigned_to_status_due_on_idx",
+        "e|idx|public.customer_tasks_assigned_to_status_due_on_idx",
+        "n|rel|public.customer_tasks_assigned_to_status_due_on_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customer_tasks",
+        "n|sch|public",
+        "n|col|public.customer_tasks.assigned_to",
+        "n|col|public.customer_tasks.status",
+        "n|col|public.customer_tasks.due_on"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customer_tasks",
+        "customer_tasks_status_due_on_idx"
+      ],
+      "writes": [
+        "s|idx|public.customer_tasks_status_due_on_idx",
+        "n|idx|public.customer_tasks_status_due_on_idx",
+        "e|idx|public.customer_tasks_status_due_on_idx",
+        "n|rel|public.customer_tasks_status_due_on_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customer_tasks",
+        "n|sch|public",
+        "n|col|public.customer_tasks.status",
+        "n|col|public.customer_tasks.due_on"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customer_tasks",
+        "customer_tasks_customer_id_created_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.customer_tasks_customer_id_created_at_idx",
+        "n|idx|public.customer_tasks_customer_id_created_at_idx",
+        "e|idx|public.customer_tasks_customer_id_created_at_idx",
+        "n|rel|public.customer_tasks_customer_id_created_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customer_tasks",
+        "n|sch|public",
+        "n|col|public.customer_tasks.customer_id",
+        "n|col|public.customer_tasks.created_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "promotions",
+        "promotions_is_active_created_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.promotions_is_active_created_at_idx",
+        "n|idx|public.promotions_is_active_created_at_idx",
+        "e|idx|public.promotions_is_active_created_at_idx",
+        "n|rel|public.promotions_is_active_created_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.promotions",
+        "n|sch|public",
+        "n|col|public.promotions.is_active",
+        "n|col|public.promotions.created_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "promotions",
+        "promotions_is_active_ends_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.promotions_is_active_ends_at_idx",
+        "n|idx|public.promotions_is_active_ends_at_idx",
+        "e|idx|public.promotions_is_active_ends_at_idx",
+        "n|rel|public.promotions_is_active_ends_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.promotions",
+        "n|sch|public",
+        "n|col|public.promotions.is_active",
+        "n|col|public.promotions.ends_at"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "push_devices"
+      ],
+      "writes": [
+        "s|fk|public.push_devices.push_devices_user_id_fkey",
+        "n|fk|public.push_devices.push_devices_user_id_fkey",
+        "e|fk|public.push_devices.push_devices_user_id_fkey",
+        "n|con|public.push_devices.push_devices_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.push_devices",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.push_devices.user_id",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "report_schedules"
+      ],
+      "writes": [
+        "s|fk|public.report_schedules.report_schedules_created_by_fkey",
+        "n|fk|public.report_schedules.report_schedules_created_by_fkey",
+        "e|fk|public.report_schedules.report_schedules_created_by_fkey",
+        "n|con|public.report_schedules.report_schedules_created_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.report_schedules",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.report_schedules.created_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "stock_serial_events"
+      ],
+      "writes": [
+        "s|fk|public.stock_serial_events.stock_serial_events_serial_id_fkey",
+        "n|fk|public.stock_serial_events.stock_serial_events_serial_id_fkey",
+        "e|fk|public.stock_serial_events.stock_serial_events_serial_id_fkey",
+        "n|con|public.stock_serial_events.stock_serial_events_serial_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.stock_serial_events",
+        "n|sch|public",
+        "n|tbl|public.stock_serials",
+        "n|sch|public",
+        "n|col|public.stock_serial_events.serial_id",
+        "n|col|public.stock_serials.id",
+        "e|uniqueness|public.stock_serials.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "stock_serial_events"
+      ],
+      "writes": [
+        "s|fk|public.stock_serial_events.stock_serial_events_from_location_id_fkey",
+        "n|fk|public.stock_serial_events.stock_serial_events_from_location_id_fkey",
+        "e|fk|public.stock_serial_events.stock_serial_events_from_location_id_fkey",
+        "n|con|public.stock_serial_events.stock_serial_events_from_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.stock_serial_events",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.stock_serial_events.from_location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "stock_serial_events"
+      ],
+      "writes": [
+        "s|fk|public.stock_serial_events.stock_serial_events_to_location_id_fkey",
+        "n|fk|public.stock_serial_events.stock_serial_events_to_location_id_fkey",
+        "e|fk|public.stock_serial_events.stock_serial_events_to_location_id_fkey",
+        "n|con|public.stock_serial_events.stock_serial_events_to_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.stock_serial_events",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.stock_serial_events.to_location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "stock_serial_events"
+      ],
+      "writes": [
+        "s|fk|public.stock_serial_events.stock_serial_events_by_user_id_fkey",
+        "n|fk|public.stock_serial_events.stock_serial_events_by_user_id_fkey",
+        "e|fk|public.stock_serial_events.stock_serial_events_by_user_id_fkey",
+        "n|con|public.stock_serial_events.stock_serial_events_by_user_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.stock_serial_events",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.stock_serial_events.by_user_id",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "stock_serials"
+      ],
+      "writes": [
+        "s|fk|public.stock_serials.stock_serials_product_id_fkey",
+        "n|fk|public.stock_serials.stock_serials_product_id_fkey",
+        "e|fk|public.stock_serials.stock_serials_product_id_fkey",
+        "n|con|public.stock_serials.stock_serials_product_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.stock_serials",
+        "n|sch|public",
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.stock_serials.product_id",
+        "n|col|public.products.id",
+        "e|uniqueness|public.products.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "stock_serials"
+      ],
+      "writes": [
+        "s|fk|public.stock_serials.stock_serials_variant_id_fkey",
+        "n|fk|public.stock_serials.stock_serials_variant_id_fkey",
+        "e|fk|public.stock_serials.stock_serials_variant_id_fkey",
+        "n|con|public.stock_serials.stock_serials_variant_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.stock_serials",
+        "n|sch|public",
+        "n|tbl|public.product_variants",
+        "n|sch|public",
+        "n|col|public.stock_serials.variant_id",
+        "n|col|public.product_variants.id",
+        "e|uniqueness|public.product_variants.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "stock_serials"
+      ],
+      "writes": [
+        "s|fk|public.stock_serials.stock_serials_location_id_fkey",
+        "n|fk|public.stock_serials.stock_serials_location_id_fkey",
+        "e|fk|public.stock_serials.stock_serials_location_id_fkey",
+        "n|con|public.stock_serials.stock_serials_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.stock_serials",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.stock_serials.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "stock_serials"
+      ],
+      "writes": [
+        "s|fk|public.stock_serials.stock_serials_customer_id_fkey",
+        "n|fk|public.stock_serials.stock_serials_customer_id_fkey",
+        "e|fk|public.stock_serials.stock_serials_customer_id_fkey",
+        "n|con|public.stock_serials.stock_serials_customer_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.stock_serials",
+        "n|sch|public",
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.stock_serials.customer_id",
+        "n|col|public.customers.id",
+        "e|uniqueness|public.customers.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "stock_serials"
+      ],
+      "writes": [
+        "s|fk|public.stock_serials.stock_serials_sale_id_fkey",
+        "n|fk|public.stock_serials.stock_serials_sale_id_fkey",
+        "e|fk|public.stock_serials.stock_serials_sale_id_fkey",
+        "n|con|public.stock_serials.stock_serials_sale_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.stock_serials",
+        "n|sch|public",
+        "n|tbl|public.sales",
+        "n|sch|public",
+        "n|col|public.stock_serials.sale_id",
+        "n|col|public.sales.id",
+        "e|uniqueness|public.sales.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_feedback"
+      ],
+      "writes": [
+        "s|fk|public.customer_feedback.customer_feedback_sale_id_fkey",
+        "n|fk|public.customer_feedback.customer_feedback_sale_id_fkey",
+        "e|fk|public.customer_feedback.customer_feedback_sale_id_fkey",
+        "n|con|public.customer_feedback.customer_feedback_sale_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_feedback",
+        "n|sch|public",
+        "n|tbl|public.sales",
+        "n|sch|public",
+        "n|col|public.customer_feedback.sale_id",
+        "n|col|public.sales.id",
+        "e|uniqueness|public.sales.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_feedback"
+      ],
+      "writes": [
+        "s|fk|public.customer_feedback.customer_feedback_customer_id_fkey",
+        "n|fk|public.customer_feedback.customer_feedback_customer_id_fkey",
+        "e|fk|public.customer_feedback.customer_feedback_customer_id_fkey",
+        "n|con|public.customer_feedback.customer_feedback_customer_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_feedback",
+        "n|sch|public",
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.customer_feedback.customer_id",
+        "n|col|public.customers.id",
+        "e|uniqueness|public.customers.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_feedback"
+      ],
+      "writes": [
+        "s|fk|public.customer_feedback.customer_feedback_location_id_fkey",
+        "n|fk|public.customer_feedback.customer_feedback_location_id_fkey",
+        "e|fk|public.customer_feedback.customer_feedback_location_id_fkey",
+        "n|con|public.customer_feedback.customer_feedback_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_feedback",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.customer_feedback.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_feedback"
+      ],
+      "writes": [
+        "s|fk|public.customer_feedback.customer_feedback_cashier_id_fkey",
+        "n|fk|public.customer_feedback.customer_feedback_cashier_id_fkey",
+        "e|fk|public.customer_feedback.customer_feedback_cashier_id_fkey",
+        "n|con|public.customer_feedback.customer_feedback_cashier_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_feedback",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.customer_feedback.cashier_id",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_feedback"
+      ],
+      "writes": [
+        "s|fk|public.customer_feedback.customer_feedback_handled_by_fkey",
+        "n|fk|public.customer_feedback.customer_feedback_handled_by_fkey",
+        "e|fk|public.customer_feedback.customer_feedback_handled_by_fkey",
+        "n|con|public.customer_feedback.customer_feedback_handled_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_feedback",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.customer_feedback.handled_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_tasks"
+      ],
+      "writes": [
+        "s|fk|public.customer_tasks.customer_tasks_customer_id_fkey",
+        "n|fk|public.customer_tasks.customer_tasks_customer_id_fkey",
+        "e|fk|public.customer_tasks.customer_tasks_customer_id_fkey",
+        "n|con|public.customer_tasks.customer_tasks_customer_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_tasks",
+        "n|sch|public",
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.customer_tasks.customer_id",
+        "n|col|public.customers.id",
+        "e|uniqueness|public.customers.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_tasks"
+      ],
+      "writes": [
+        "s|fk|public.customer_tasks.customer_tasks_assigned_to_fkey",
+        "n|fk|public.customer_tasks.customer_tasks_assigned_to_fkey",
+        "e|fk|public.customer_tasks.customer_tasks_assigned_to_fkey",
+        "n|con|public.customer_tasks.customer_tasks_assigned_to_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_tasks",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.customer_tasks.assigned_to",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_tasks"
+      ],
+      "writes": [
+        "s|fk|public.customer_tasks.customer_tasks_location_id_fkey",
+        "n|fk|public.customer_tasks.customer_tasks_location_id_fkey",
+        "e|fk|public.customer_tasks.customer_tasks_location_id_fkey",
+        "n|con|public.customer_tasks.customer_tasks_location_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_tasks",
+        "n|sch|public",
+        "n|tbl|public.locations",
+        "n|sch|public",
+        "n|col|public.customer_tasks.location_id",
+        "n|col|public.locations.id",
+        "e|uniqueness|public.locations.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "customer_tasks"
+      ],
+      "writes": [
+        "s|fk|public.customer_tasks.customer_tasks_created_by_fkey",
+        "n|fk|public.customer_tasks.customer_tasks_created_by_fkey",
+        "e|fk|public.customer_tasks.customer_tasks_created_by_fkey",
+        "n|con|public.customer_tasks.customer_tasks_created_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.customer_tasks",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.customer_tasks.created_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "promotions"
+      ],
+      "writes": [
+        "s|fk|public.promotions.promotions_created_by_fkey",
+        "n|fk|public.promotions.promotions_created_by_fkey",
+        "e|fk|public.promotions.promotions_created_by_fkey",
+        "n|con|public.promotions.promotions_created_by_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.promotions",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.promotions.created_by",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "products"
+      ],
+      "writes": [
+        "s|ck|public.products.products_track_serials_check",
+        "n|ck|public.products.products_track_serials_check",
+        "e|ck|public.products.products_track_serials_check",
+        "n|con|public.products.products_track_serials_check"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.products.track_serials",
+        "n|col|public.products.kind",
+        "n|col|public.products.stock",
+        "n|col|public.products.track_stock",
+        "n|col|public.products.track_batches"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "products"
+      ],
+      "writes": [
+        "s|ck|public.products.products_warranty_months_check",
+        "n|ck|public.products.products_warranty_months_check",
+        "e|ck|public.products.products_warranty_months_check",
+        "n|con|public.products.products_warranty_months_check"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.products.warranty_months"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "products"
+      ],
+      "writes": [
+        "s|ck|public.products.products_scale_code_check",
+        "n|ck|public.products.products_scale_code_check",
+        "e|ck|public.products.products_scale_code_check",
+        "n|con|public.products.products_scale_code_check"
+      ],
+      "reads": [
+        "n|tbl|public.products",
+        "n|sch|public",
+        "n|col|public.products.scale_code"
+      ]
+    },
+    {
+      "statementType": "add_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "customers"
+      ],
+      "writes": [
+        "s|ck|public.customers.customers_portal_token_version_check",
+        "n|ck|public.customers.customers_portal_token_version_check",
+        "e|ck|public.customers.customers_portal_token_version_check",
+        "n|con|public.customers.customers_portal_token_version_check"
+      ],
+      "reads": [
+        "n|tbl|public.customers",
+        "n|sch|public",
+        "n|col|public.customers.portal_token_version"
+      ]
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "audit_logs"
+      ],
+      "writes": [
+        "s|ck|public.audit_logs.audit_logs_resource_check"
+      ],
+      "reads": [
+        "n|tbl|public.audit_logs",
+        "n|sch|public",
+        "n|col|public.audit_logs.resource",
+        "e|col|public.audit_logs.resource"
+      ],
+      "sqlHash": "5205c7c9ea23a63c"
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "notifications"
+      ],
+      "writes": [
+        "s|ck|public.notifications.notifications_type_check"
+      ],
+      "reads": [
+        "n|tbl|public.notifications",
+        "n|sch|public",
+        "n|col|public.notifications.type",
+        "e|col|public.notifications.type"
+      ],
+      "sqlHash": "9f2e7f5c972f6e7f"
+    },
+    {
+      "statementType": "alter_check",
+      "statementTarget": [
+        "table",
+        "public",
+        "loyalty_transactions"
+      ],
+      "writes": [
+        "s|ck|public.loyalty_transactions.loyalty_transactions_kind_check"
+      ],
+      "reads": [
+        "n|tbl|public.loyalty_transactions",
+        "n|sch|public",
+        "n|col|public.loyalty_transactions.kind",
+        "e|col|public.loyalty_transactions.kind"
+      ],
+      "sqlHash": "62f753ddc78c6c51"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "push_devices",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "report_schedules",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "stock_serial_events",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "stock_serials",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "customer_feedback",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "customer_tasks",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "promotions",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "user_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "endpoint",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "p256dh",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "auth",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "expiration_time",
+        "type": "bigint",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "session_id",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "locale",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "user_agent",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "is_active",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "true",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "last_seen_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "failed_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "failure_reason",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "report_key",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "filters",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "period",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "frequency",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "hour",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "recipient_user_ids",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 1,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "format",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "is_active",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "true",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "last_sent_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "created_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "track_serials",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "false",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "warranty_months",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "scale_code",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "due_reminders_off",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "false",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "loyalty_last_activity_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "portal_token_version",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "0",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "feedback_opt_out",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "false",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "serial_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "kind",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "ref_type",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "ref_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "ref_line_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "from_location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "to_location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "by_user_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "note",
+        "type": "varchar(300)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "product_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "variant_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "serial",
+        "type": "varchar(80)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "serial2",
+        "type": "varchar(80)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'in_stock'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "unit_cost",
+        "type": "numeric(21,6)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "customer_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "sale_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "sold_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "warranty_until",
+        "type": "date",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "flagged_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "coupons",
+        "name": "exclude_promoted",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "false",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "sale_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "customer_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "cashier_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "rating",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "comment",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "handled_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "handled_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "customer_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "title",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "note",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "due_on",
+        "type": "date",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "assigned_to",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "location_id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "status",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'open'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "source",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "source_id",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "created_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "done_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "id",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "name",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "type",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "rules",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "targets",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "excludes",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "location_ids",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 1,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "eligibility",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'{\"everyone\":true}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "starts_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "ends_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "schedule",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "receipt_label",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "is_active",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "true",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "created_by",
+        "type": "varchar(24)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "push_devices_endpoint_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "endpoint",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "push_devices_user_id_is_active_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "user_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "is_active",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "push_devices_session_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "session_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"session_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "report_schedules_is_active_hour_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "is_active",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "hour",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "products_scale_code_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "scale_code",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"scale_code\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "customers_loyalty_last_activity_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "loyalty_last_activity_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"balance_loyalty_points\" > 0",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "stock_serial_events_serial_id_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "serial_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "stock_serial_events_ref_type_ref_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "ref_type",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "ref_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "stock_serials_serial_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "serial",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "stock_serials_serial2_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "serial2",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"serial2\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "stock_serials_location_id_status_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "stock_serials_flagged_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "flagged_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"flagged_at\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "customer_feedback_sale_id_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "sale_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "customer_feedback_customer_id_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "customer_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "customer_feedback_location_id_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "customer_tasks_open_source_key",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "source",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "source_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": true,
+        "where": "\"status\" = 'open' and \"source\" <> 'manual'",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "customer_tasks_assigned_to_status_due_on_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "assigned_to",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "due_on",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "customer_tasks_status_due_on_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "due_on",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "customer_tasks_customer_id_created_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "customer_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "promotions_is_active_created_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "is_active",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "promotions_is_active_ends_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "is_active",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "ends_at",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "push_devices_user_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "user_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "CASCADE",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "report_schedules_created_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "created_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "stock_serial_events_serial_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "serial_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "stock_serials",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "stock_serial_events_from_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "from_location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "stock_serial_events_to_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "to_location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "stock_serial_events_by_user_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "by_user_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "stock_serials_product_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "product_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "products",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "stock_serials_variant_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "variant_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "product_variants",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "stock_serials_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "stock_serials_customer_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "customer_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "stock_serials_sale_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "sale_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sales",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "customer_feedback_sale_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "sale_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "sales",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "customer_feedback_customer_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "customer_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "customer_feedback_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "customer_feedback_cashier_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "cashier_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "customer_feedback_handled_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "handled_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "customer_tasks_customer_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "customer_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "customers",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "customer_tasks_assigned_to_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "assigned_to"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "customer_tasks_location_id_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "location_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "locations",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "customer_tasks_created_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "created_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "promotions_created_by_fkey",
+        "nameExplicit": true,
+        "columns": [
+          "created_by"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "push_devices_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "report_schedules_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "stock_serial_events_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "stock_serials_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "customer_feedback_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "customer_tasks_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "promotions_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "stock_serials_product_id_serial_key",
+        "nameExplicit": true,
+        "columns": [
+          "product_id",
+          "serial"
+        ],
+        "nullsNotDistinct": false,
+        "entityType": "uniques"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "push_devices",
+        "name": "push_devices_failure_reason_check",
+        "value": "\"failure_reason\" is null or char_length(\"failure_reason\") <= 500",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "report_schedules_period_check",
+        "value": "\"period\" in ('yesterday', 'last_week', 'last_month')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "report_schedules_format_check",
+        "value": "\"format\" in ('pdf', 'csv')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "report_schedules",
+        "name": "report_schedules_hour_check",
+        "value": "\"hour\" between 0 and 23",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "products_track_serials_check",
+        "value": "not \"track_serials\" or (\"kind\" = 'stock' and \"track_stock\" and not \"track_batches\")",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "products_warranty_months_check",
+        "value": "\"warranty_months\" is null or \"warranty_months\" between 1 and 600",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "products",
+        "name": "products_scale_code_check",
+        "value": "\"scale_code\" ~ '^[0-9]{1,6}$'",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customers",
+        "name": "customers_portal_token_version_check",
+        "value": "\"portal_token_version\" >= 0",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "stock_serial_events_kind_check",
+        "value": "\"kind\" in ('in_stock', 'in_transit', 'sold', 'returned_to_supplier', 'written_off', 'flagged', 'unflagged', 'edited')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "stock_serial_events_ref_type_check",
+        "value": "\"ref_type\" in ('receipt', 'sale', 'sale_return', 'void', 'transfer_out', 'transfer_in', 'supplier_return', 'adjustment', 'count', 'manual')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serial_events",
+        "name": "stock_serial_events_ref_id_check",
+        "value": "\"ref_type\" = 'manual' or \"ref_id\" is not null",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "stock_serials_status_check",
+        "value": "\"status\" in ('in_stock', 'in_transit', 'sold', 'returned_to_supplier', 'written_off')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "stock_serials_serial_check",
+        "value": "\"serial\" <> '' and (\"serial2\" is null or \"serial2\" <> '')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "stock_serials_in_stock_check",
+        "value": "\"status\" <> 'in_stock' or \"location_id\" is not null",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "stock_serials",
+        "name": "stock_serials_sold_check",
+        "value": "\"status\" <> 'sold' or \"sold_at\" is not null",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "customer_feedback_rating_check",
+        "value": "\"rating\" between 1 and 5",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "customer_feedback_comment_check",
+        "value": "\"comment\" is null or char_length(\"comment\") <= 500",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_feedback",
+        "name": "customer_feedback_handled_check",
+        "value": "\"handled_by\" is null or \"handled_at\" is not null",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "customer_tasks_status_check",
+        "value": "\"status\" in ('open', 'done', 'cancelled')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "customer_tasks_source_check",
+        "value": "\"source\" in ('manual', 'feedback', 'due', 'quotation')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "customer_tasks_title_check",
+        "value": "\"title\" <> ''",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "customer_tasks_source_id_check",
+        "value": "\"source\" = 'manual' or \"source_id\" is not null",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "customer_tasks",
+        "name": "customer_tasks_done_check",
+        "value": "(\"status\" = 'done') = (\"done_at\" is not null)",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "promotions_type_check",
+        "value": "\"type\" in ('buy_x_get_y', 'quantity', 'spend', 'price')",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "promotions_dates_check",
+        "value": "\"starts_at\" is null or \"ends_at\" is null or \"ends_at\" > \"starts_at\"",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "promotions",
+        "name": "promotions_names_check",
+        "value": "\"name\" <> '' and \"receipt_label\" <> ''",
+        "entityType": "checks"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"audit_logs\",\"audit_logs_resource_check\"]",
+      "set": {
+        "value": "\"resource\" in ('user', 'role', 'settings', 'session', 'location', 'register', 'unit', 'media', 'notification', 'product', 'category', 'sale', 'purchase', 'customer', 'supplier', 'inventory', 'transfer', 'payment', 'refund', 'expense', 'journal', 'account', 'fiscalPeriod', 'report', 'brand', 'taxRate', 'taxGroup', 'customerGroup', 'storeCredit', 'saleReturn', 'registerSession', 'loyalty', 'giftCard', 'customerReceipt', 'fundTransfer', 'openingBalance', 'openingDue', 'invoiceTemplate', 'fixedAsset', 'ownerMoney', 'loan', 'taxSettlement', 'quotation', 'employee', 'hrDepartment', 'employeeDocument', 'employeeNote', 'timeEntry', 'timesheet', 'hrShift', 'shiftTemplate', 'shiftSwap', 'leaveType', 'leaveRequest', 'leaveBalance', 'holiday', 'employeePay', 'payTemplate', 'commissionRule', 'payRun', 'payRunPayment', 'payrollLiabilityPayment', 'employeeAdvance', 'hrApproval', 'attendanceWaiver', 'variablePayType', 'variablePayEntry', 'bonusTemplate', 'taxYear', 'taxDeclaration', 'providentFund', 'gratuity', 'payChange', 'letterTemplate', 'employeeLetter', 'appraisalForm', 'appraisalCycle', 'appraisal', 'training', 'employeeTraining', 'jobOpening', 'candidate', 'openShift', 'availability', 'expenseClaim', 'campaign', 'messageTemplate', 'segment', 'automation', 'coupon', 'promotion', 'customerTask', 'customerFeedback', 'reportSchedule', 'stockSerial')"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"notifications\",\"notifications_type_check\"]",
+      "set": {
+        "value": "\"type\" in ('low_stock', 'purchase_due', 'bill_due', 'customer_due', 'register_left_open', 'oversold', 'sync_needs_review', 'cron_stale', 'system', 'store_credit_expiring', 'recurring_expense', 'out_of_stock', 'batch_expiring', 'hr_roster_published', 'hr_shift_changed', 'hr_leave_requested', 'hr_leave_decided', 'hr_missing_clock_out', 'hr_offline_punches', 'hr_document_expiring', 'hr_payslip_ready', 'hr_swap_requested', 'hr_swap_decided', 'hr_approval_needed', 'hr_approval_decided', 'hr_approval_reminder', 'hr_approval_escalated', 'hr_pay_run_returned', 'hr_probation_ending', 'hr_training_expiring', 'hr_open_shift_posted', 'hr_open_shift_assigned', 'hr_availability_decided', 'hr_appraisal_due', 'hr_appraisal_shared', 'hr_letter_issued', 'payment_received', 'points_expiring', 'feedback_request', 'low_feedback', 'customer_task_due', 'serial_conflict')"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "checks\u0000[\"public\",\"loyalty_transactions\",\"loyalty_transactions_kind_check\"]",
+      "set": {
+        "value": "\"kind\" in ('earn', 'redeem', 'reverse', 'adjust', 'expire')"
+      }
+    }
+  ]
+}

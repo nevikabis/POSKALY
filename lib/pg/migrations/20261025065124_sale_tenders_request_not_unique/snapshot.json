@@ -1,0 +1,91 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "0f14361b-3381-4c6a-867e-713f5b17bdab",
+  "prevIds": [
+    "a0714968-ac9a-4202-92b0-22f70c978e67"
+  ],
+  "footprints": [
+    {
+      "statementType": "drop_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "sale_tenders",
+        "sale_tenders_sale_request_key"
+      ],
+      "writes": [
+        "s|idx|public.sale_tenders_sale_request_key",
+        "n|idx|public.sale_tenders_sale_request_key",
+        "e|idx|public.sale_tenders_sale_request_key",
+        "n|rel|public.sale_tenders_sale_request_key"
+      ],
+      "reads": [
+        "e|tbl|public.sale_tenders",
+        "n|sch|public",
+        "e|col|public.sale_tenders.sale_id",
+        "e|col|public.sale_tenders.request_id"
+      ],
+      "sharedWrites": []
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "sale_tenders",
+        "sale_tenders_sale_request_idx"
+      ],
+      "writes": [
+        "s|idx|public.sale_tenders_sale_request_idx",
+        "n|idx|public.sale_tenders_sale_request_idx",
+        "e|idx|public.sale_tenders_sale_request_idx",
+        "n|rel|public.sale_tenders_sale_request_idx"
+      ],
+      "reads": [
+        "n|tbl|public.sale_tenders",
+        "n|sch|public",
+        "n|col|public.sale_tenders.sale_id",
+        "n|col|public.sale_tenders.request_id"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sale_tenders",
+        "name": "sale_tenders_sale_request_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "sale_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "request_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"request_id\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "drop",
+      "key": "indexes\u0000[\"public\",\"sale_tenders_sale_request_key\"]"
+    }
+  ]
+}

@@ -1,0 +1,1064 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "43f01f4e-c1a6-4f50-9b43-69cbc0a3499b",
+  "prevIds": [
+    "4848b19a-89e3-404b-9f5c-0bdb8b3952ee"
+  ],
+  "footprints": [
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "clinical_encounters",
+        "clinical_encounters_customer_visit_idx"
+      ],
+      "writes": [
+        "s|idx|public.clinical_encounters_customer_visit_idx",
+        "n|idx|public.clinical_encounters_customer_visit_idx",
+        "e|idx|public.clinical_encounters_customer_visit_idx",
+        "n|rel|public.clinical_encounters_customer_visit_idx"
+      ],
+      "reads": [
+        "n|tbl|public.clinical_encounters",
+        "n|sch|public",
+        "n|col|public.clinical_encounters.customer_id",
+        "n|col|public.clinical_encounters.visit_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "1c421dca9fbe2a84"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "clinical_encounters",
+        "clinical_encounters_doctor_visit_idx"
+      ],
+      "writes": [
+        "s|idx|public.clinical_encounters_doctor_visit_idx",
+        "n|idx|public.clinical_encounters_doctor_visit_idx",
+        "e|idx|public.clinical_encounters_doctor_visit_idx",
+        "n|rel|public.clinical_encounters_doctor_visit_idx"
+      ],
+      "reads": [
+        "n|tbl|public.clinical_encounters",
+        "n|sch|public",
+        "n|col|public.clinical_encounters.doctor_employee_id",
+        "n|col|public.clinical_encounters.visit_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "6d0b2db08e61145e"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "lab_orders",
+        "lab_orders_customer_idx"
+      ],
+      "writes": [
+        "s|idx|public.lab_orders_customer_idx",
+        "n|idx|public.lab_orders_customer_idx",
+        "e|idx|public.lab_orders_customer_idx",
+        "n|rel|public.lab_orders_customer_idx"
+      ],
+      "reads": [
+        "n|tbl|public.lab_orders",
+        "n|sch|public",
+        "n|col|public.lab_orders.customer_id",
+        "n|col|public.lab_orders.created_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "0853d5e77c25e6ac"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "sales_orders",
+        "sales_orders_customer_idx"
+      ],
+      "writes": [
+        "s|idx|public.sales_orders_customer_idx",
+        "n|idx|public.sales_orders_customer_idx",
+        "e|idx|public.sales_orders_customer_idx",
+        "n|rel|public.sales_orders_customer_idx"
+      ],
+      "reads": [
+        "n|tbl|public.sales_orders",
+        "n|sch|public",
+        "n|col|public.sales_orders.customer_id",
+        "n|col|public.sales_orders.created_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "15041fd0d950ca52"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "cut_jobs",
+        "cut_jobs_product_idx"
+      ],
+      "writes": [
+        "s|idx|public.cut_jobs_product_idx",
+        "n|idx|public.cut_jobs_product_idx",
+        "e|idx|public.cut_jobs_product_idx",
+        "n|rel|public.cut_jobs_product_idx"
+      ],
+      "reads": [
+        "n|tbl|public.cut_jobs",
+        "n|sch|public",
+        "n|col|public.cut_jobs.product_id",
+        "n|col|public.cut_jobs.created_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "c873d4613e918440"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "delivery_vehicle_assignments",
+        "delivery_vehicle_assignments_vehicle_idx"
+      ],
+      "writes": [
+        "s|idx|public.delivery_vehicle_assignments_vehicle_idx",
+        "n|idx|public.delivery_vehicle_assignments_vehicle_idx",
+        "e|idx|public.delivery_vehicle_assignments_vehicle_idx",
+        "n|rel|public.delivery_vehicle_assignments_vehicle_idx"
+      ],
+      "reads": [
+        "n|tbl|public.delivery_vehicle_assignments",
+        "n|sch|public",
+        "n|col|public.delivery_vehicle_assignments.vehicle_id",
+        "n|col|public.delivery_vehicle_assignments.created_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "d337aed920908c91"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "trade_ins",
+        "trade_ins_taken_at_index"
+      ],
+      "writes": [
+        "s|idx|public.trade_ins_taken_at_index",
+        "n|idx|public.trade_ins_taken_at_index",
+        "e|idx|public.trade_ins_taken_at_index",
+        "n|rel|public.trade_ins_taken_at_index"
+      ],
+      "reads": [
+        "n|tbl|public.trade_ins",
+        "n|sch|public",
+        "n|col|public.trade_ins.taken_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "c198eb29bcf5ff36"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "trade_ins",
+        "trade_ins_location_id_taken_at_index"
+      ],
+      "writes": [
+        "s|idx|public.trade_ins_location_id_taken_at_index",
+        "n|idx|public.trade_ins_location_id_taken_at_index",
+        "e|idx|public.trade_ins_location_id_taken_at_index",
+        "n|rel|public.trade_ins_location_id_taken_at_index"
+      ],
+      "reads": [
+        "n|tbl|public.trade_ins",
+        "n|sch|public",
+        "n|col|public.trade_ins.location_id",
+        "n|col|public.trade_ins.taken_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "4eddac6dfb60e507"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "warranty_claims",
+        "warranty_claims_status_created_at_index"
+      ],
+      "writes": [
+        "s|idx|public.warranty_claims_status_created_at_index",
+        "n|idx|public.warranty_claims_status_created_at_index",
+        "e|idx|public.warranty_claims_status_created_at_index",
+        "n|rel|public.warranty_claims_status_created_at_index"
+      ],
+      "reads": [
+        "n|tbl|public.warranty_claims",
+        "n|sch|public",
+        "n|col|public.warranty_claims.status",
+        "n|col|public.warranty_claims.created_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "62cdcbbcc77f711e"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "warranty_claims",
+        "warranty_claims_location_id_created_at_index"
+      ],
+      "writes": [
+        "s|idx|public.warranty_claims_location_id_created_at_index",
+        "n|idx|public.warranty_claims_location_id_created_at_index",
+        "e|idx|public.warranty_claims_location_id_created_at_index",
+        "n|rel|public.warranty_claims_location_id_created_at_index"
+      ],
+      "reads": [
+        "n|tbl|public.warranty_claims",
+        "n|sch|public",
+        "n|col|public.warranty_claims.location_id",
+        "n|col|public.warranty_claims.created_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "36a7b94b779e3741"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "tag_events",
+        "tag_events_tag_idx"
+      ],
+      "writes": [
+        "s|idx|public.tag_events_tag_idx",
+        "n|idx|public.tag_events_tag_idx",
+        "e|idx|public.tag_events_tag_idx",
+        "n|rel|public.tag_events_tag_idx"
+      ],
+      "reads": [
+        "n|tbl|public.tag_events",
+        "n|sch|public",
+        "n|col|public.tag_events.tag_id",
+        "n|col|public.tag_events.created_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "deaa8bfd2bc8c4b5"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "tags",
+        "tags_kind_status_idx"
+      ],
+      "writes": [
+        "s|idx|public.tags_kind_status_idx",
+        "n|idx|public.tags_kind_status_idx",
+        "e|idx|public.tags_kind_status_idx",
+        "n|rel|public.tags_kind_status_idx"
+      ],
+      "reads": [
+        "n|tbl|public.tags",
+        "n|sch|public",
+        "n|col|public.tags.kind",
+        "n|col|public.tags.status",
+        "n|col|public.tags.created_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "6f05c5dbcb4950a6"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "asset_downtimes",
+        "asset_downtimes_asset_idx"
+      ],
+      "writes": [
+        "s|idx|public.asset_downtimes_asset_idx",
+        "n|idx|public.asset_downtimes_asset_idx",
+        "e|idx|public.asset_downtimes_asset_idx",
+        "n|rel|public.asset_downtimes_asset_idx"
+      ],
+      "reads": [
+        "n|tbl|public.asset_downtimes",
+        "n|sch|public",
+        "n|col|public.asset_downtimes.asset_id",
+        "n|col|public.asset_downtimes.starts_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "41d1d76cce5a6ff7"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "asset_maintenance_tickets",
+        "asset_maintenance_tickets_asset_idx"
+      ],
+      "writes": [
+        "s|idx|public.asset_maintenance_tickets_asset_idx",
+        "n|idx|public.asset_maintenance_tickets_asset_idx",
+        "e|idx|public.asset_maintenance_tickets_asset_idx",
+        "n|rel|public.asset_maintenance_tickets_asset_idx"
+      ],
+      "reads": [
+        "n|tbl|public.asset_maintenance_tickets",
+        "n|sch|public",
+        "n|col|public.asset_maintenance_tickets.asset_id",
+        "n|col|public.asset_maintenance_tickets.created_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "718017d4b7490445"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "asset_maintenance_tickets",
+        "asset_maintenance_tickets_status_idx"
+      ],
+      "writes": [
+        "s|idx|public.asset_maintenance_tickets_status_idx",
+        "n|idx|public.asset_maintenance_tickets_status_idx",
+        "e|idx|public.asset_maintenance_tickets_status_idx",
+        "n|rel|public.asset_maintenance_tickets_status_idx"
+      ],
+      "reads": [
+        "n|tbl|public.asset_maintenance_tickets",
+        "n|sch|public",
+        "n|col|public.asset_maintenance_tickets.status",
+        "n|col|public.asset_maintenance_tickets.created_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "cd2b14a53e7c2734"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "asset_warranties",
+        "asset_warranties_asset_idx"
+      ],
+      "writes": [
+        "s|idx|public.asset_warranties_asset_idx",
+        "n|idx|public.asset_warranties_asset_idx",
+        "e|idx|public.asset_warranties_asset_idx",
+        "n|rel|public.asset_warranties_asset_idx"
+      ],
+      "reads": [
+        "n|tbl|public.asset_warranties",
+        "n|sch|public",
+        "n|col|public.asset_warranties.asset_id",
+        "n|col|public.asset_warranties.created_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "afb69a706ce0430a"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "moq_flags",
+        "moq_flags_open_idx"
+      ],
+      "writes": [
+        "s|idx|public.moq_flags_open_idx",
+        "n|idx|public.moq_flags_open_idx",
+        "e|idx|public.moq_flags_open_idx",
+        "n|rel|public.moq_flags_open_idx"
+      ],
+      "reads": [
+        "n|tbl|public.moq_flags",
+        "n|sch|public",
+        "n|col|public.moq_flags.created_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "d0afb791fccb3e19"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "credit_hold_overrides",
+        "credit_hold_overrides_customer_idx"
+      ],
+      "writes": [
+        "s|idx|public.credit_hold_overrides_customer_idx",
+        "n|idx|public.credit_hold_overrides_customer_idx",
+        "e|idx|public.credit_hold_overrides_customer_idx",
+        "n|rel|public.credit_hold_overrides_customer_idx"
+      ],
+      "reads": [
+        "n|tbl|public.credit_hold_overrides",
+        "n|sch|public",
+        "n|col|public.credit_hold_overrides.customer_id",
+        "n|col|public.credit_hold_overrides.overridden_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "af562a0183fa7302"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "customer_credit_blocks",
+        "customer_credit_blocks_customer_idx"
+      ],
+      "writes": [
+        "s|idx|public.customer_credit_blocks_customer_idx",
+        "n|idx|public.customer_credit_blocks_customer_idx",
+        "e|idx|public.customer_credit_blocks_customer_idx",
+        "n|rel|public.customer_credit_blocks_customer_idx"
+      ],
+      "reads": [
+        "n|tbl|public.customer_credit_blocks",
+        "n|sch|public",
+        "n|col|public.customer_credit_blocks.customer_id",
+        "n|col|public.customer_credit_blocks.blocked_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "a90b1616d65b5427"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "wholesale_notes",
+        "wholesale_notes_party_idx"
+      ],
+      "writes": [
+        "s|idx|public.wholesale_notes_party_idx",
+        "n|idx|public.wholesale_notes_party_idx",
+        "e|idx|public.wholesale_notes_party_idx",
+        "n|rel|public.wholesale_notes_party_idx"
+      ],
+      "reads": [
+        "n|tbl|public.wholesale_notes",
+        "n|sch|public",
+        "n|col|public.wholesale_notes.party",
+        "n|col|public.wholesale_notes.party_id",
+        "n|col|public.wholesale_notes.issued_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "22882f01e589a2a6"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "b2b_requests",
+        "b2b_requests_customer_idx"
+      ],
+      "writes": [
+        "s|idx|public.b2b_requests_customer_idx",
+        "n|idx|public.b2b_requests_customer_idx",
+        "e|idx|public.b2b_requests_customer_idx",
+        "n|rel|public.b2b_requests_customer_idx"
+      ],
+      "reads": [
+        "n|tbl|public.b2b_requests",
+        "n|sch|public",
+        "n|col|public.b2b_requests.customer_id",
+        "n|col|public.b2b_requests.status",
+        "n|col|public.b2b_requests.created_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "63e594b4d1ddeef3"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "hotel_housekeeping_tasks",
+        "hotel_housekeeping_tasks_room_idx"
+      ],
+      "writes": [
+        "s|idx|public.hotel_housekeeping_tasks_room_idx",
+        "n|idx|public.hotel_housekeeping_tasks_room_idx",
+        "e|idx|public.hotel_housekeeping_tasks_room_idx",
+        "n|rel|public.hotel_housekeeping_tasks_room_idx"
+      ],
+      "reads": [
+        "n|tbl|public.hotel_housekeeping_tasks",
+        "n|sch|public",
+        "n|col|public.hotel_housekeeping_tasks.room_id",
+        "n|col|public.hotel_housekeeping_tasks.created_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "9e4ad3df6b3ea4ec"
+    },
+    {
+      "statementType": "recreate_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "hotel_lost_items",
+        "hotel_lost_items_location_idx"
+      ],
+      "writes": [
+        "s|idx|public.hotel_lost_items_location_idx",
+        "n|idx|public.hotel_lost_items_location_idx",
+        "e|idx|public.hotel_lost_items_location_idx",
+        "n|rel|public.hotel_lost_items_location_idx"
+      ],
+      "reads": [
+        "n|tbl|public.hotel_lost_items",
+        "n|sch|public",
+        "n|col|public.hotel_lost_items.location_id",
+        "n|col|public.hotel_lost_items.status",
+        "n|col|public.hotel_lost_items.found_at"
+      ],
+      "sharedWrites": [],
+      "sqlHash": "cca867e44a690a30"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"clinical_encounters_customer_visit_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "customer_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "visit_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"clinical_encounters_doctor_visit_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "doctor_employee_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "visit_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"lab_orders_customer_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "customer_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"sales_orders_customer_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "customer_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"cut_jobs_product_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "product_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"delivery_vehicle_assignments_vehicle_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "vehicle_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"trade_ins_taken_at_index\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "taken_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"trade_ins_location_id_taken_at_index\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "taken_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"warranty_claims_status_created_at_index\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"warranty_claims_location_id_created_at_index\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"tag_events_tag_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "tag_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"tags_kind_status_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "kind",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"asset_downtimes_asset_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "asset_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "starts_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"asset_maintenance_tickets_asset_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "asset_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"asset_maintenance_tickets_status_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"asset_warranties_asset_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "asset_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"moq_flags_open_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"credit_hold_overrides_customer_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "customer_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "overridden_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"customer_credit_blocks_customer_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "customer_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "blocked_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"wholesale_notes_party_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "party",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "party_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "issued_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"b2b_requests_customer_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "customer_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"hotel_housekeeping_tasks_room_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "room_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "created_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    },
+    {
+      "op": "alter",
+      "key": "indexes\u0000[\"public\",\"hotel_lost_items_location_idx\"]",
+      "set": {
+        "columns": [
+          {
+            "value": "location_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "status",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "found_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": true,
+            "opclass": null
+          }
+        ]
+      }
+    }
+  ]
+}
