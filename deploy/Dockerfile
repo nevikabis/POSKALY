@@ -12,9 +12,8 @@
 # panel's own Node build (see README → Deployment).
 FROM node:26-bookworm-slim
 
-ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0
-# corepack picks up the pinned pnpm version from package.json's packageManager
-RUN corepack enable
+# Node 26 no longer bundles corepack; install the pinned pnpm version directly.
+RUN npm install -g pnpm@10.24.0
 
 WORKDIR /app
 
