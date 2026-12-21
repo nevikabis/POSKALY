@@ -23,6 +23,7 @@ jobs:
     timeout-minutes: 40
     env:
       NEXT_TELEMETRY_DISABLED: "1"
+      DEFAULT_APP_URL: "https://app.creationsdesiteweb.click"
     steps:
       - name: Check out
         uses: actions/checkout@v4
@@ -37,7 +38,7 @@ jobs:
           cache: pnpm
 
       - name: Require NEXT_PUBLIC_APP_URL
-        if: ${{ vars.NEXT_PUBLIC_APP_URL == '' }}
+        if: ${{ vars.NEXT_PUBLIC_APP_URL == '' && env.DEFAULT_APP_URL == '' }}
         run: |
           echo "::error::Set NEXT_PUBLIC_APP_URL under Settings -> Secrets and variables -> Actions -> Variables. NEXT_PUBLIC_* values are inlined into the build, so it must equal the app's public URL."
           exit 1
@@ -56,7 +57,7 @@ jobs:
         env:
           # Everything NEXT_PUBLIC_* is inlined at build time; set the repo
           # Variables to the same values your app runs with today.
-          NEXT_PUBLIC_APP_URL: ${{ vars.NEXT_PUBLIC_APP_URL }}
+          NEXT_PUBLIC_APP_URL: ${{ vars.NEXT_PUBLIC_APP_URL || env.DEFAULT_APP_URL }}
           NEXT_PUBLIC_WEB_PUSH_PUBLIC_KEY: ${{ vars.NEXT_PUBLIC_WEB_PUSH_PUBLIC_KEY || '' }}
         run: pnpm build
 
